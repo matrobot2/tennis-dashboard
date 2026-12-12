@@ -1,0 +1,16 @@
+name: Test PropLine API
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test connection
+        env:
+          API_KEY: ${{ secrets.PROPLINE_API_KEY }}
+        run: |
+          curl --fail --silent --show-error \
+            -H "X-API-Key: $API_KEY" \
+            https://api.prop-line.com/v1/sports
