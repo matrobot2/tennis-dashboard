@@ -1,18 +1,41 @@
-name: Test PropLine API
+name: Update Tennis Odds
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tennis-odds
+  cancel-in-progress: false
 
 jobs:
-  test:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch DraftKings tennis odds
+      - uses: actions/checkout@v4
+
+      - name: Fetch DraftKings odds
         env:
           API_KEY: ${{ secrets.PROPLINE_API_KEY }}
         run: |
           curl --fail --silent --show-error --compressed \
             -H "X-API-Key: $API_KEY" \
             "https://api.prop-line.com/v1/sports/tennis/odds?bookmakers=draftkings&markets=h2h" \
-            -o odds.json
-          python -m json.tool odds.json
+            -o odds.tmp
+
+          python -c 'import json; assert isinstance(json.load(open("odds.tmp")), list)'
+          mv odds.tmp odds.json
+
+      - name: Save odds
+        run: |
+          git config user.name "Tennis Analytics"
+          git config user.email "actions@users.noreply.github.com"
+          git add odds.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update tennis odds"
+            git push
+          fi
