@@ -15,7 +15,9 @@ for tour,repo,prefix in [('ATP','tennis_atp','atp_matches'),('WTA','tennis_wta',
         try:
             with urllib.request.urlopen(url,timeout=30) as r: data=r.read().decode('utf-8-sig')
         except Exception as e:
-            missing.append(f'{prefix}_{year}: {type(e).__name__}'); continue
+    print(f"Download failed: {url} - {e}")
+    missing.append(f'{prefix}_{year}: {type(e).__name__}')
+    continue
         sources.append(url)
         for row in csv.DictReader(io.StringIO(data)):
             try:
