@@ -1,4 +1,6 @@
 import json, unicodedata, math
+from collections import Counter
+reasons=Counter()
 from pathlib import Path
 from datetime import datetime, timezone
 now=datetime.now(timezone.utc)
@@ -10,20 +12,27 @@ model=read('model.json',{}); players=model.get('players',{})
 if not players: raise SystemExit('No model data; existing history unchanged')
 history=read('predictions.json',{}); results=read('verified-results.json',{})
 for m in read('odds.json',[]):
+    reasons['examined']+=1
     try:
         key=str(m['id']); start=dt(m['commence_time']); a=m['home_team']; b=m['away_team']
-        if key in history or m.get('live') or m.get('is_outright') or start<=now: continue
-        if not 0 <= (now-dt(m['last_update'])).total_seconds() <= 900: continue
+        if key in history or m.get('live') or m.get('is_outright') or start<=now:
+            reasons['already recorded or not upcoming singles']+=1; continue
+        if not 0 <= (now-dt(m['last_update'])).total_seconds() <= 900:
+            reasons['stale event odds']+=1; continue
         x,y=players.get(norm(a)),players.get(norm(b))
-        if not x or not y or norm(a)==norm(b): continue
+        if not x or not y or norm(a)==norm(b):
+            reasons['missing or ambiguous player ratings']+=1; continue
         book=next(z for z in m['bookmakers'] if z['key']=='draftkings')
         market=next(z for z in book['markets'] if z['key']=='h2h' and not z.get('suspended_at') and not z.get('period') and z.get('line_type')=='main')
-        if not 0 <= (now-dt(market['last_update'])).total_seconds() <= 900: continue
+        if not 0 <= (now-dt(market['last_update'])).total_seconds() <= 900:
+            reasons['stale market odds']+=1; continue
         prices={z['name']:z['price'] for z in market['outcomes']}
         if not all(isinstance(prices[n],(int,float)) and math.isfinite(prices[n]) and abs(prices[n])>=100 for n in (a,b)): continue
         p=1/(1+10**((y['elo']-x['elo'])/400)); pick=a if p>=.5 else b
         history[key]={'id':key,'home':a,'away':b,'pick':pick,'probability':max(p,1-p),'odds':prices[pick],'marketFavorite':min((a,b),key=lambda n:prices[n]),'start':m['commence_time'],'recorded':now.isoformat(),'tour':m.get('tour',''),'tournament':m.get('tournament',''),'model':model.get('version','unknown'),'result':'Pending'}
-    except (KeyError,ValueError,TypeError,StopIteration): continue
+    except (KeyError,ValueError,TypeError,StopIteration) as e:
+        reasons['invalid or missing field: '+type(e).__name__+': '+str(e)[:100]]+=1; continue
+print('Tracking diagnostics:', json.dumps(dict(reasons),indent=2), flush=True)
 for key,r in history.items():
     v=results.get(key,{})
     if r['result']!='Pending' or dt(r['start'])>now or not v.get('source'): continue
