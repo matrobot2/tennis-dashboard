@@ -1,0 +1,40 @@
+name: Test Tennis Scores
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check tennis results coverage
+        env:
+          PROPLINE_API_KEY: ${{ secrets.PROPLINE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request
+          from collections import Counter
+          key = os.environ['PROPLINE_API_KEY']
+          if not key:
+              raise SystemExit('Missing API secret')
+          req = urllib.request.Request('https://api.prop-line.com/v1/sports/tennis/scores?days_from=3', headers={'X-API-Key': key})
+          with urllib.request.urlopen(req, timeout=60) as response:
+              data = json.load(response)
+              print('HTTP status:', response.status)
+              print('Daily limit:', response.headers.get('X-Daily-Limit', 'not reported'))
+          if not isinstance(data, list) or any(not isinstance(x, dict) for x in data):
+              raise SystemExit('Unexpected scores response structure')
+          print('Total events:', len(data))
+          print('Status counts:', dict(Counter(x.get('status', 'unknown') for x in data)))
+          counts = Counter()
+          for x in data:
+              tour = x.get('tour') or 'Unknown'
+              status = x.get('status') or 'unknown'
+              counts[tour, status] += 1
+          for (tour, status), count in sorted(counts.items()):
+              print(tour, status, count)
+          finals = [x for x in data if x.get('status') == 'final' and isinstance(x.get('home_score'), (int,float)) and isinstance(x.get('away_score'), (int,float)) and x['home_score'] != x['away_score']]
+          print('Final events with unequal numeric scores:', len(finals))
+          if data:
+              print('Available fields:', ', '.join(sorted(data[0])))
+          PY
