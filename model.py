@@ -14,7 +14,7 @@ for tour,repo,prefix in [('ATP','tennis_atp','atp_matches'),('WTA','tennis_wta',
         url=f'https://raw.githubusercontent.com/JeffSackmann/{repo}/master/{prefix}_{year}.csv'
         try:
             with urllib.request.urlopen(url,timeout=30) as r: data=r.read().decode('utf-8-sig')
-        except Exception as e:
+except Exception as e:
     print(f"Download failed: {url} - {e}")
     missing.append(f'{prefix}_{year}: {type(e).__name__}')
     continue
