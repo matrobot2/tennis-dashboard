@@ -17,8 +17,7 @@ for m in read('odds.json',[]):
         key=str(m['id']); start=dt(m['commence_time']); a=m['home_team']; b=m['away_team']
         if key in history or m.get('live') or m.get('is_outright') or start<=now:
             reasons['already recorded or not upcoming singles']+=1; continue
-        if not 0 <= (now-dt(m['last_update'])).total_seconds() <= 900:
-            reasons['stale event odds']+=1; continue
+        # Use the actual selected market timestamp for freshness.
         x,y=players.get(norm(a)),players.get(norm(b))
         if not x or not y or norm(a)==norm(b):
             reasons['missing or ambiguous player ratings']+=1; continue
@@ -28,8 +27,9 @@ for m in read('odds.json',[]):
             reasons['stale market odds']+=1; continue
         prices={z['name']:z['price'] for z in market['outcomes']}
         if not all(isinstance(prices[n],(int,float)) and math.isfinite(prices[n]) and abs(prices[n])>=100 for n in (a,b)): continue
+        reasons['eligible']+=1
         p=1/(1+10**((y['elo']-x['elo'])/400)); pick=a if p>=.5 else b
-        history[key]={'id':key,'home':a,'away':b,'pick':pick,'probability':max(p,1-p),'odds':prices[pick],'marketFavorite':min((a,b),key=lambda n:prices[n]),'start':m['commence_time'],'recorded':now.isoformat(),'tour':m.get('tour',''),'tournament':m.get('tournament',''),'model':model.get('version','unknown'),'result':'Pending'}
+        history[key]={'id':key,'home':a,'away':b,'pick':pick,'probability':max(p,1-p),'odds':prices[pick],'marketFavorite':min((a,b),key=lambda n:prices[n]),'start':m['commence_time'],'recorded':now.isoformat(),'tour':m.get('tour',''),'tournament':m.get('tournament',''),'model':model.get('version','unknown'),'result':'Pending','confidence':'Low' if min(x['matches'],y['matches'])<15 else 'Moderate' if min(x['matches'],y['matches'])<50 else 'High'}
     except (KeyError,ValueError,TypeError,StopIteration) as e:
         reasons['invalid or missing field: '+type(e).__name__+': '+str(e)[:100]]+=1; continue
 print('Tracking diagnostics:', json.dumps(dict(reasons),indent=2), flush=True)

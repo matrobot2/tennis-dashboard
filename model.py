@@ -35,12 +35,14 @@ for date,t,num,w,l,wn,ln in sorted(matches):
     if key in seen: continue
     seen.add(key)
     for k,n in [(w,wn),(l,ln)]: names[norm(n)].add(k)
+    for k,n in [(w,wn),(l,ln)]:
+        if len(n.split())==2: names[norm(" ".join(reversed(n.split())))].add(k)
     delta=24*(1-prob(ratings[w],ratings[l])); ratings[w]+=delta; ratings[l]-=delta
     counts[w]+=1; counts[l]+=1; recent[w].append(1); recent[l].append(0)
 players={}
 for n,ids in names.items():
     if len(ids)!=1: continue
     k=next(iter(ids))
-    if counts[k]>=15: players[n]={'elo':round(ratings[k],2),'matches':counts[k],'last10':sum(recent[k]),'recentN':len(recent[k])}
-Path('model.json').write_text(json.dumps({'version':'elo-v2-expanded-archive','attribution':'Jeff Sackmann; Aneeshers archival mirror; CC BY-NC-SA 4.0; noncommercial research only; https://github.com/Aneeshers/tennis-sackmann-archive','generated':now.isoformat(),'latestTournamentStart':max(m[0] for m in matches).isoformat(),'sources':sources,'missing':missing,'players':players},separators=(',',':')))
+    if counts[k]>=5: players[n]={'elo':round(1500+(ratings[k]-1500)*min(1,counts[k]/15),2),'matches':counts[k],'last10':sum(recent[k]),'recentN':len(recent[k])}
+Path('model.json').write_text(json.dumps({'version':'elo-v3-shrunk-expanded-archive','attribution':'Jeff Sackmann; Aneeshers archival mirror; CC BY-NC-SA 4.0; noncommercial research only; https://github.com/Aneeshers/tennis-sackmann-archive','generated':now.isoformat(),'latestTournamentStart':max(m[0] for m in matches).isoformat(),'sources':sources,'missing':missing,'players':players},separators=(',',':')))
 print(f'{len(players)} eligible player names; {len(seen)} historical matches; {len(missing)} unavailable files')
