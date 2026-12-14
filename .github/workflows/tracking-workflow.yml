@@ -15,6 +15,10 @@ jobs:
       - uses: actions/checkout@v5
       - name: Record predictions
         run: python3 track.py
+      - name: Settle completed predictions
+        env:
+          PROPLINE_API_KEY: ${{ secrets.PROPLINE_API_KEY }}
+        run: python3 settle.py
       - name: Save prediction history
         run: |
           git config user.name 'github-actions[bot]'
