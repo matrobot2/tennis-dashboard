@@ -1022,5 +1022,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1029102": {
+    "id": "1029102",
+    "home": "Arthur Weber",
+    "away": "Yua Taka",
+    "pick": "Arthur Weber",
+    "probability": 0.7719159099365378,
+    "odds": -575,
+    "marketFavorite": "Arthur Weber",
+    "start": "2026-12-15T01:30:00Z",
+    "recorded": "2026-12-14T13:52:19.052842+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1029104": {
+    "id": "1029104",
+    "home": "Kazuki Nishiwaki",
+    "away": "Shu Matsuoka",
+    "pick": "Shu Matsuoka",
+    "probability": 0.6309179717862676,
+    "odds": -400,
+    "marketFavorite": "Shu Matsuoka",
+    "start": "2026-12-15T01:30:00Z",
+    "recorded": "2026-12-14T13:52:19.052842+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1025457": {
+    "id": "1025457",
+    "home": "Sara Sorribes Tormo",
+    "away": "Elsa Jacquemot",
+    "pick": "Sara Sorribes Tormo",
+    "probability": 0.607729681653672,
+    "odds": 167,
+    "marketFavorite": "Elsa Jacquemot",
+    "start": "2026-12-15T09:00:00Z",
+    "recorded": "2026-12-14T13:52:19.052842+00:00",
+    "tour": "WTA",
+    "tournament": "WTA 125K Limoges, France Women Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
