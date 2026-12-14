@@ -1,0 +1,26 @@
+name: Track Tennis Predictions
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tennis-prediction-tracking
+  cancel-in-progress: false
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Record predictions
+        run: python3 track.py
+      - name: Save prediction history
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add predictions.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update prediction history'
+          git pull --rebase origin main
+          git push origin HEAD:main
