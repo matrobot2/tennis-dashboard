@@ -10,14 +10,13 @@ def prob(a,b): return 1/(1+10**((b-a)/400))
 now=datetime.now(timezone.utc)
 ratings=defaultdict(lambda:1500.0); counts=defaultdict(int); recent=defaultdict(lambda:deque(maxlen=10)); names=defaultdict(set); matches=[]; sources=[]; missing=[]
 for tour,repo,prefix in [('ATP','tennis_atp','atp_matches'),('WTA','tennis_wta','wta_matches'),('ATP','tennis_atp','atp_matches_qual_chall')]:
-    for year in range(now.year-3,now.year+1):
-        url=f'https://raw.githubusercontent.com/JeffSackmann/{repo}/master/{prefix}_{year}.csv'
+    for year in range(2023, min(now.year, 2026)+1):
+        url=f'https://raw.githubusercontent.com/Aneeshers/tennis-sackmann-archive/main/{tour.lower()}/{prefix}_{year}.csv'
         try:
             with urllib.request.urlopen(url,timeout=30) as r: data=r.read().decode('utf-8-sig')
-except Exception as e:
-    print(f"Download failed: {url} - {e}")
-    missing.append(f'{prefix}_{year}: {type(e).__name__}')
-    continue
+        except Exception as e:
+            print(f'Download failed: {url}: {e}', flush=True)
+            missing.append(f'{prefix}_{year}: {type(e).__name__}'); continue
         sources.append(url)
         for row in csv.DictReader(io.StringIO(data)):
             try:
@@ -42,5 +41,5 @@ for n,ids in names.items():
     if len(ids)!=1: continue
     k=next(iter(ids))
     if counts[k]>=15: players[n]={'elo':round(ratings[k],2),'matches':counts[k],'last10':sum(recent[k]),'recentN':len(recent[k])}
-Path('model.json').write_text(json.dumps({'version':'elo-v1','generated':now.isoformat(),'latestTournamentStart':max(m[0] for m in matches).isoformat(),'sources':sources,'missing':missing,'players':players},separators=(',',':')))
+Path('model.json').write_text(json.dumps({'version':'elo-v1-archive','attribution':'Jeff Sackmann; Aneeshers archival mirror; CC BY-NC-SA 4.0; noncommercial research only; https://github.com/Aneeshers/tennis-sackmann-archive','generated':now.isoformat(),'latestTournamentStart':max(m[0] for m in matches).isoformat(),'sources':sources,'missing':missing,'players':players},separators=(',',':')))
 print(f'{len(players)} eligible player names; {len(seen)} historical matches; {len(missing)} unavailable files')
