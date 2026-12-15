@@ -12,8 +12,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T00:32:59.618224+00:00",
+    "winner": "Sun Min Ha",
+    "score": "Sun Min Ha 2–0 Ekaterina Kuznetsova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T00:32:59.618289+00:00"
   },
   "1027249": {
     "id": "1027249",
@@ -28,8 +33,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T00:32:59.792013+00:00",
+    "winner": "Fang An Lin",
+    "score": "Fang An Lin 2–1 Xiran Lan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T00:32:59.792201+00:00"
   },
   "1026923": {
     "id": "1026923",
@@ -44,8 +54,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T00:33:07.224628+00:00",
+    "winner": "Josip Simundza",
+    "score": "Naoya Honda 0–2 Josip Simundza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T00:33:07.224684+00:00"
   },
   "1026966": {
     "id": "1026966",
@@ -92,8 +107,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T00:33:07.731472+00:00",
+    "winner": "Yuka Matsumoto",
+    "score": "Yashaswini Panwar 0–2 Yuka Matsumoto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T00:33:07.731525+00:00"
   },
   "1027029": {
     "id": "1027029",
@@ -109,7 +129,8 @@
     "tournament": "ITF Women Qual. Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T00:33:08.165234+00:00"
   },
   "1027229": {
     "id": "1027229",
