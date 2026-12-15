@@ -978,8 +978,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T20:54:59.651542+00:00",
+    "winner": "Alice Tubello",
+    "score": "Alice Tubello 3–1 Jil Teichmann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T20:54:59.651637+00:00"
   },
   "1025459": {
     "id": "1025459",
@@ -2188,8 +2193,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Chile - Qualifying",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T20:54:59.788878+00:00",
+    "winner": "Lautaro Correa Beguerie",
+    "score": "Lautaro Correa Beguerie 2–0 Tomas Tischner (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T20:54:59.788956+00:00"
   },
   "1030311": {
     "id": "1030311",
@@ -2205,7 +2215,8 @@
     "tournament": "ITF Men Chile - Qualifying",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T20:54:59.963205+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -2241,8 +2252,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T20:55:00.093538+00:00",
+    "winner": "Arantxa Rus",
+    "score": "Arantxa Rus 2–0 Nahia Berecoechea (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T20:55:00.093589+00:00"
   },
   "1030585": {
     "id": "1030585",
@@ -2257,8 +2273,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T20:55:00.275181+00:00",
+    "winner": "Daria Yesypchuk",
+    "score": "Daria Yesypchuk 2–0 Tessa Johanna Brockmann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T20:55:00.275235+00:00"
   },
   "1029645": {
     "id": "1029645",
