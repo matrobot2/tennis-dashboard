@@ -225,8 +225,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T03:13:37.005231+00:00",
+    "winner": "Maria Sara Popa",
+    "score": "Maria Sara Popa 2–1 Marianna Argyrokastriti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T03:13:37.005287+00:00"
   },
   "1024712": {
     "id": "1024712",
@@ -262,8 +267,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T03:13:37.177207+00:00",
+    "winner": "Alec Deckers",
+    "score": "Robin Catry 0–2 Alec Deckers (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T03:13:37.177246+00:00"
   },
   "1027703": {
     "id": "1027703",
@@ -278,8 +288,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T03:13:37.589456+00:00",
+    "winner": "Kai Wehnelt",
+    "score": "Theo Papamalamis 1–2 Kai Wehnelt (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T03:13:37.589514+00:00"
   },
   "1027952": {
     "id": "1027952",
@@ -310,8 +325,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T03:13:39.803655+00:00",
+    "winner": "Maria Timofeeva",
+    "score": "Emma Lene 0–2 Maria Timofeeva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T03:13:39.803732+00:00"
   },
   "1025455": {
     "id": "1025455",
@@ -326,8 +346,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T03:13:39.978362+00:00",
+    "winner": "Jenny Lim",
+    "score": "Jenny Lim 2–0 Lucrezia Stefanini (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T03:13:39.978389+00:00"
   },
   "1028057": {
     "id": "1028057",
