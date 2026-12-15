@@ -1170,8 +1170,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T10:25:29.777077+00:00",
+    "winner": "Arthur Weber",
+    "score": "Arthur Weber 2–0 Yua Taka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T10:25:29.777174+00:00"
   },
   "1029104": {
     "id": "1029104",
@@ -1186,8 +1191,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T10:25:29.889039+00:00",
+    "winner": "Shu Matsuoka",
+    "score": "Kazuki Nishiwaki 0–2 Shu Matsuoka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T10:25:29.889087+00:00"
   },
   "1025457": {
     "id": "1025457",
@@ -1218,8 +1228,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T10:25:29.836656+00:00",
+    "winner": "Vignesh Gogineni",
+    "score": "Vignesh Gogineni 2–0 Arjun Mehrotra (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T10:25:29.836709+00:00"
   },
   "1020794": {
     "id": "1020794",
@@ -1266,8 +1281,13 @@
     "tour": "ITF",
     "tournament": "ITF Men - Singapore (SGP)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T10:25:29.933397+00:00",
+    "winner": "Ryotaro Taguchi",
+    "score": "Ryotaro Taguchi 2–0 Yan Cheng Chen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T10:25:29.933440+00:00"
   },
   "1029179": {
     "id": "1029179",
@@ -1283,7 +1303,8 @@
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T10:25:29.989307+00:00"
   },
   "1029185": {
     "id": "1029185",
