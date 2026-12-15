@@ -1147,8 +1147,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T23:33:26.533041+00:00",
+    "winner": "Federico Aguilar Cardozo",
+    "score": "Federico Aguilar Cardozo 2–0 Juan Estevez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T23:33:26.533095+00:00"
   },
   "1026013": {
     "id": "1026013",
@@ -1979,8 +1984,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T23:33:26.450793+00:00",
+    "winner": "Oliver Bonding",
+    "score": "Oliver Bonding 2–1 Kai Wehnelt (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T23:33:26.450894+00:00"
   },
   "1030125": {
     "id": "1030125",
@@ -1995,8 +2005,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T23:33:26.489280+00:00",
+    "winner": "Federico Iannaccone",
+    "score": "Hugo Grenier 0–2 Federico Iannaccone (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T23:33:26.489328+00:00"
   },
   "1030136": {
     "id": "1030136",
@@ -2064,8 +2079,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T23:33:25.748996+00:00",
+    "winner": "Lorenzo Claverie",
+    "score": "Nicolas Hollender 0–2 Lorenzo Claverie (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T23:33:25.749070+00:00"
   },
   "1030207": {
     "id": "1030207",
@@ -2383,8 +2403,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T23:33:26.580700+00:00",
+    "winner": "Antoni Fabre",
+    "score": "Antoni Fabre 2–0 Adam Lynch (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T23:33:26.580753+00:00"
   },
   "1030842": {
     "id": "1030842",
