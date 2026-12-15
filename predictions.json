@@ -1541,7 +1541,8 @@
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T19:45:31.474393+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -1774,8 +1775,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T19:45:31.319865+00:00",
+    "winner": "Yassine Smiej",
+    "score": "Yassine Smiej 3–1 Sven Corbinais (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T19:45:31.319925+00:00"
   },
   "1029711": {
     "id": "1029711",
@@ -1895,8 +1901,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T19:45:31.640613+00:00",
+    "winner": "Sapfo Sakellaridi",
+    "score": "Ela Nala Milic 0–2 Sapfo Sakellaridi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T19:45:31.640669+00:00"
   },
   "1030003": {
     "id": "1030003",
@@ -1911,8 +1922,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T19:45:31.159952+00:00",
+    "winner": "Lavinia Luciano",
+    "score": "Meriem Ben Ezzedine 0–2 Lavinia Luciano (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T19:45:31.160014+00:00"
   },
   "1030128": {
     "id": "1030128",
@@ -2204,8 +2220,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T19:45:31.785244+00:00",
+    "winner": "Walid Ahouda",
+    "score": "Leyton Rivera 0–2 Walid Ahouda (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T19:45:31.785298+00:00"
   },
   "1030584": {
     "id": "1030584",
