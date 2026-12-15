@@ -485,8 +485,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T08:42:01.339990+00:00",
+    "winner": "Giorgio Tabacco",
+    "score": "Leonid Sheyngezikht 0–2 Giorgio Tabacco (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T08:42:01.340057+00:00"
   },
   "1027979": {
     "id": "1027979",
@@ -596,8 +601,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T08:42:01.528605+00:00",
+    "winner": "Santiago Lora",
+    "score": "Stefan Cooper 1–2 Santiago Lora (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T08:42:01.528663+00:00"
   },
   "1026166": {
     "id": "1026166",
@@ -612,8 +622,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T08:42:01.714303+00:00",
+    "winner": "Juan Pablo Ficovich",
+    "score": "Juan Pablo Ficovich 2–1 Juan Sebastian Gomez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T08:42:01.714359+00:00"
   },
   "1026172": {
     "id": "1026172",
@@ -665,8 +680,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T08:42:05.969243+00:00",
+    "winner": "Bruno Fernandez",
+    "score": "Bruno Fernandez 2–1 Tomas Farjat (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T08:42:05.969296+00:00"
   },
   "1026165": {
     "id": "1026165",
@@ -681,8 +701,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T08:42:01.885655+00:00",
+    "winner": "Andrey Chepelev",
+    "score": "Andrey Chepelev 2–0 Agustin Eduardo Cuellar Lorberg (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T08:42:01.885728+00:00"
   },
   "1026009": {
     "id": "1026009",
