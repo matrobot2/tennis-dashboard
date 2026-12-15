@@ -75,8 +75,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Qual. Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T01:30:53.514510+00:00",
+    "winner": "Yuichiro Inui",
+    "score": "Yuichiro Inui 2–1 Ryo Minakata (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T01:30:53.514557+00:00"
   },
   "1027002": {
     "id": "1027002",
@@ -91,8 +96,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T01:30:54.003506+00:00",
+    "winner": "S D Prajwal Dev",
+    "score": "Parth Aggarwal 0–2 S D Prajwal Dev (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T01:30:54.003547+00:00"
   },
   "1027016": {
     "id": "1027016",
@@ -146,7 +156,8 @@
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T01:30:53.745199+00:00"
   },
   "1026779": {
     "id": "1026779",
@@ -193,8 +204,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T01:30:57.867786+00:00",
+    "winner": "Thijs Boogaard",
+    "score": "Florent Bax 1–2 Thijs Boogaard (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T01:30:57.867824+00:00"
   },
   "1024697": {
     "id": "1024697",
@@ -225,8 +241,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T01:31:03.989814+00:00",
+    "winner": "Manuel Mazza",
+    "score": "Alessandro Spadola 0–2 Manuel Mazza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T01:31:03.989874+00:00"
   },
   "1027485": {
     "id": "1027485",
