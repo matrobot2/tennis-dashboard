@@ -3,7 +3,9 @@ from pathlib import Path
 from collections import Counter
 from datetime import datetime, timezone
 import unicodedata
+
 def norm(s): return "".join(c for c in unicodedata.normalize("NFKD",s.casefold()) if c.isalnum())
+
 def settle(history, events):
     counts=Counter(); by_id={}
     for e in events:
@@ -23,7 +25,10 @@ def settle(history, events):
             actual_start=datetime.fromisoformat(e['commence_time'].replace('Z','+00:00'))
             if recorded>=min(start,actual_start) or actual_start>datetime.now(timezone.utc): counts['invalid timing']+=1; continue
             x,y=e['home_score'],e['away_score']
-            if not all(type(v) in (int,float) and math.isfinite(v) and v>=0 and int(v)==v for v in (x,y)) or (max(x,y),min(x,y)) not in {(2,0),(2,1),(3,0),(3,1),(3,2)}: counts['ambiguous set score']+=1; continue
+            if not all(type(v) in (int,float) and math.isfinite(v) and v>=0 and int(v)==v for v in (x,y)) or (max(x,y),min(x,y)) not in {(2,0),(2,1),(3,0),(3,1),(3,2)}:
+                counts['ambiguous set score']+=1
+                print('Rejected score:', json.dumps({k:e.get(k) for k in ('id','tour','tournament','home_team','away_team','home_score','away_score','status','period','situation','last_play')},ensure_ascii=True), 'types:',type(x).__name__,type(y).__name__)
+                continue
             winner=names[a if x>y else b]
             if r['pick'] not in names.values(): counts['invalid pick']+=1; continue
             r.update(result='Win' if winner==r['pick'] else 'Loss',winner=winner,score=f'{e["home_team"]} {x}–{y} {e["away_team"]}',source='PropLine final score',settled=datetime.now(timezone.utc).isoformat())
