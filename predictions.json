@@ -310,7 +310,8 @@
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T04:56:14.374886+00:00"
   },
   "1025839": {
     "id": "1025839",
@@ -368,7 +369,8 @@
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T04:56:14.250902+00:00"
   },
   "1028532": {
     "id": "1028532",
@@ -399,8 +401,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T04:56:14.768731+00:00",
+    "winner": "Matisse Bobichon",
+    "score": "Matisse Bobichon 2–1 Millen Hurrion (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T04:56:14.768771+00:00"
   },
   "1025382": {
     "id": "1025382",
@@ -431,8 +438,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T04:56:14.651760+00:00",
+    "winner": "Joanna Garland",
+    "score": "Joanna Garland 2–0 Lucie Nguyen Tan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T04:56:14.651805+00:00"
   },
   "1028142": {
     "id": "1028142",
@@ -447,8 +459,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T04:56:14.524821+00:00",
+    "winner": "Giulio Perego",
+    "score": "Yanaki Milev 1–2 Giulio Perego (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T04:56:14.524867+00:00"
   },
   "1025380": {
     "id": "1025380",
