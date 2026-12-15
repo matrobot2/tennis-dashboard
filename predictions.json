@@ -1068,8 +1068,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T22:10:50.031407+00:00",
+    "winner": "Daniel Rincon",
+    "score": "Oleksii Krutykh 0–2 Daniel Rincon (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T22:10:50.031472+00:00"
   },
   "1027473": {
     "id": "1027473",
@@ -1105,8 +1110,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T22:10:50.224382+00:00",
+    "winner": "Alejo Sanchez Quilez",
+    "score": "Izan Almazan Valiente 1–2 Alejo Sanchez Quilez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T22:10:50.224436+00:00"
   },
   "1027981": {
     "id": "1027981",
@@ -2033,8 +2043,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Chile",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T22:10:50.777534+00:00",
+    "winner": "Tadeo Meneo",
+    "score": "Dillon Beckles 1–2 Tadeo Meneo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T22:10:50.777585+00:00"
   },
   "1030458": {
     "id": "1030458",
@@ -2310,8 +2325,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T22:10:50.604606+00:00",
+    "winner": "Dune Vaissaud",
+    "score": "Kallista Liu 1–2 Dune Vaissaud (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T22:10:50.604653+00:00"
   },
   "1030586": {
     "id": "1030586",
@@ -2326,8 +2346,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T22:10:50.403707+00:00",
+    "winner": "Ana Carmen Zamburek",
+    "score": "Ana Carmen Zamburek 2–1 Ann Akasha Ceuca (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T22:10:50.403758+00:00"
   },
   "1030713": {
     "id": "1030713",
