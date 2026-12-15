@@ -422,8 +422,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T06:36:28.631821+00:00",
+    "winner": "Benjamin Willwerth",
+    "score": "Federico Arnaboldi 0–2 Benjamin Willwerth (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T06:36:28.631880+00:00"
   },
   "1025454": {
     "id": "1025454",
@@ -512,8 +517,13 @@
     "tour": "WTA",
     "tournament": "WTA Limoges",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T06:36:28.180657+00:00",
+    "winner": "Lisa Pigato",
+    "score": "Lisa Pigato 2–1 Aneta Laboutkova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T06:36:28.180721+00:00"
   },
   "1028215": {
     "id": "1028215",
@@ -528,8 +538,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T06:36:27.963786+00:00",
+    "winner": "Nicolas Hollender",
+    "score": "Valentin Basel 1–2 Nicolas Hollender (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T06:36:27.963858+00:00"
   },
   "1028427": {
     "id": "1028427",
@@ -544,8 +559,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T06:36:28.408112+00:00",
+    "winner": "Manuel Mouilleron Salvo",
+    "score": "Victor Bini 1–2 Manuel Mouilleron Salvo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T06:36:28.408195+00:00"
   },
   "1026007": {
     "id": "1026007",
@@ -608,8 +628,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T06:36:28.856155+00:00",
+    "winner": "Preston Brown",
+    "score": "Samuel Heredia 0–2 Preston Brown (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T06:36:28.856237+00:00"
   },
   "1025369": {
     "id": "1025369",
