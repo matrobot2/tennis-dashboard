@@ -877,8 +877,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T18:17:40.253423+00:00",
+    "winner": "Ognjen Milic",
+    "score": "Ognjen Milic 2–0 Moerani Bouzige (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T18:17:40.253499+00:00"
   },
   "1027375": {
     "id": "1027375",
@@ -1827,8 +1832,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-15T18:17:40.647411+00:00",
+    "winner": "Isabel Pascual Montalvo",
+    "score": "Isabel Pascual Montalvo 2–0 Polina Skopintseva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T18:17:40.647468+00:00"
   },
   "1030104": {
     "id": "1030104",
@@ -1843,8 +1853,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T18:17:40.449188+00:00",
+    "winner": "Gabriel Debru",
+    "score": "Yanaki Milev 2–3 Gabriel Debru (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T18:17:40.449235+00:00"
   },
   "1029938": {
     "id": "1029938",
@@ -1859,8 +1874,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-15T18:17:41.055499+00:00",
+    "winner": "Robin Bertrand",
+    "score": "Edouard Villoslada 0–2 Robin Bertrand (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T18:17:41.055541+00:00"
   },
   "1029995": {
     "id": "1029995",
@@ -1907,8 +1927,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-15T18:17:40.835547+00:00",
+    "winner": "Giulio Perego",
+    "score": "Peter Makk 2–3 Giulio Perego (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-15T18:17:40.835583+00:00"
   },
   "1030124": {
     "id": "1030124",
