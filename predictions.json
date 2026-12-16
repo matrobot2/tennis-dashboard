@@ -1212,7 +1212,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T15:01:53.747307+00:00"
+    "stats_checked_at": "2026-12-16T21:22:59.974859+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -2070,7 +2070,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T15:01:54.252530+00:00"
+    "stats_checked_at": "2026-12-16T21:23:00.028427+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -2087,7 +2087,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T15:01:53.541014+00:00"
+    "stats_checked_at": "2026-12-16T21:22:59.922653+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3066,8 +3066,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau (BRA)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T21:22:59.883250+00:00",
+    "winner": "Oriol Roca Batalla",
+    "score": "Oriol Roca Batalla 2–0 Nicolas Oliveira (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T21:22:59.883312+00:00"
   },
   "1031578": {
     "id": "1031578",
@@ -3972,8 +3977,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Dominican Republic",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T21:22:59.827617+00:00",
+    "winner": "Nathan Cox",
+    "score": "Nathan Cox 2–0 Yassine Dlimi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T21:22:59.827693+00:00"
   },
   "1032299": {
     "id": "1032299",
