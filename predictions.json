@@ -3733,8 +3733,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T22:11:16.598267+00:00",
+    "winner": "Margaux Rouvroy",
+    "score": "Gaia Maduzzi 0–2 Margaux Rouvroy (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:11:16.598333+00:00"
   },
   "1030992": {
     "id": "1030992",
@@ -3770,8 +3775,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Peru",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T22:11:16.827143+00:00",
+    "winner": "Allegra Korpanec Davies",
+    "score": "Allegra Korpanec Davies 2–0 Luciana Moyano (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:11:16.827202+00:00"
   },
   "1031193": {
     "id": "1031193",
@@ -3786,8 +3796,13 @@
     "tour": "ITF",
     "tournament": "W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T22:11:16.916949+00:00",
+    "winner": "Victoria Rodriguez",
+    "score": "Victoria Rodriguez 2–1 Michela Castro Zunino (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:11:16.917022+00:00"
   },
   "1031357": {
     "id": "1031357",
@@ -3844,8 +3859,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Peru",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T22:11:17.113975+00:00",
+    "winner": "Ava Rodriguez",
+    "score": "Ava Rodriguez 2–0 Francesca Maguina Bunikowska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:11:17.114029+00:00"
   },
   "1031178": {
     "id": "1031178",
@@ -3860,8 +3880,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Peru",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T22:11:17.008729+00:00",
+    "winner": "Bianca Jolie Fernandez",
+    "score": "Yuliana Lizarazo 0–2 Bianca Jolie Fernandez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:11:17.008776+00:00"
   },
   "1033598": {
     "id": "1033598",
