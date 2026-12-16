@@ -2630,8 +2630,13 @@
     "tour": "ITF",
     "tournament": "ITF Women New Zealand",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T05:25:44.834629+00:00",
+    "winner": "Ashley Lahey",
+    "score": "Mika Buchnik 0–2 Ashley Lahey (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T05:25:44.834699+00:00"
   },
   "1031315": {
     "id": "1031315",
@@ -2694,8 +2699,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T05:25:45.449839+00:00",
+    "winner": "Yushan Shao",
+    "score": "Saily Prashantkumar Thakkar 0–2 Yushan Shao (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T05:25:45.449906+00:00"
   },
   "1031459": {
     "id": "1031459",
@@ -2854,8 +2864,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T05:25:45.043569+00:00",
+    "winner": "Yeongseok Jeong",
+    "score": "Yeongseok Jeong 2–0 Michael Dylan Jimenez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T05:25:45.043627+00:00"
   },
   "1029947": {
     "id": "1029947",
@@ -2870,8 +2885,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T05:25:45.250363+00:00",
+    "winner": "Calvin Mueller",
+    "score": "Duckhee Lee 1–2 Calvin Mueller (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T05:25:45.250421+00:00"
   },
   "1029487": {
     "id": "1029487",
