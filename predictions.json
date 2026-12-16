@@ -2556,8 +2556,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T17:30:25.304359+00:00",
+    "winner": "Thiago Cigarran",
+    "score": "Thiago Cigarran 2–1 Tsz Fu Wong (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T17:30:25.304419+00:00"
   },
   "1030767": {
     "id": "1030767",
@@ -3581,8 +3586,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T17:30:25.102453+00:00",
+    "winner": "Hibah Shaikh",
+    "score": "Hibah Shaikh 2–0 Georgina Hays (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T17:30:25.102517+00:00"
   },
   "1032146": {
     "id": "1032146",
