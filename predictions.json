@@ -1285,8 +1285,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T15:38:30.095258+00:00",
+    "winner": "Sara Sorribes Tormo",
+    "score": "Sara Sorribes Tormo 2–1 Elsa Jacquemot (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T15:38:30.095312+00:00"
   },
   "1029103": {
     "id": "1029103",
@@ -2994,8 +2999,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T15:38:29.955710+00:00",
+    "winner": "Buvaysar Gadamauri",
+    "score": "Benjamin Willwerth 1–2 Buvaysar Gadamauri (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T15:38:29.955777+00:00"
   },
   "1031610": {
     "id": "1031610",
@@ -3545,8 +3555,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T15:38:29.811431+00:00",
+    "winner": "Marie Villet",
+    "score": "Marie Villet 2–0 Lisa Claeys (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T15:38:29.811496+00:00"
   },
   "1031109": {
     "id": "1031109",
