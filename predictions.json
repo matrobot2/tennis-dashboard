@@ -1763,8 +1763,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T18:42:57.298876+00:00",
+    "winner": "Meritxell Teixido Garcia",
+    "score": "Meritxell Teixido Garcia 2–1 Beatris Spasova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T18:42:57.298956+00:00"
   },
   "1029972": {
     "id": "1029972",
@@ -3724,8 +3729,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Peru",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T18:42:57.465192+00:00",
+    "winner": "Manuel Plunger",
+    "score": "Luis Jose Nakamine 0–2 Manuel Plunger (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T18:42:57.465277+00:00"
   },
   "1031180": {
     "id": "1031180",
