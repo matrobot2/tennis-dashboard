@@ -973,7 +973,8 @@
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T13:14:21.025970+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -2233,8 +2234,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T13:14:20.884835+00:00",
+    "winner": "Juan Cruz Martin Manzano",
+    "score": "Juan Cruz Martin Manzano 2–1 Andrea Colombo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T13:14:20.884875+00:00"
   },
   "1030144": {
     "id": "1030144",
@@ -3328,8 +3334,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T13:14:20.768527+00:00",
+    "winner": "Katarina Kujovic",
+    "score": "Abigayel Vosloo 1–2 Katarina Kujovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T13:14:20.768586+00:00"
   },
   "1032112": {
     "id": "1032112",
@@ -3365,8 +3376,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T13:14:20.825278+00:00",
+    "winner": "Maja Pawelska",
+    "score": "Maja Pawelska 3–1 Isabel Pascual Montalvo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T13:14:20.825324+00:00"
   },
   "1032161": {
     "id": "1032161",
@@ -3423,8 +3439,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T13:14:20.954280+00:00",
+    "winner": "Leonardo Rossi",
+    "score": "Leonardo Rossi 2–0 Antoine Ghibaudo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T13:14:20.954322+00:00"
   },
   "1032154": {
     "id": "1032154",
