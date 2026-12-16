@@ -2736,8 +2736,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T07:17:03.274341+00:00",
+    "winner": "Jiho Shin",
+    "score": "Moeka Miyata 0–2 Jiho Shin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T07:17:03.274396+00:00"
   },
   "1029496": {
     "id": "1029496",
@@ -2752,8 +2757,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T07:17:03.396709+00:00",
+    "winner": "Thasaporn Naklo",
+    "score": "Thasaporn Naklo 2–0 Sun Min Ha (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T07:17:03.396766+00:00"
   },
   "1029497": {
     "id": "1029497",
@@ -2768,8 +2778,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Thailand",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T07:17:03.530349+00:00",
+    "winner": "Kamonwan Yodpetch",
+    "score": "Kamonwan Yodpetch 2–0 Sevil Yuldasheva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T07:17:03.530417+00:00"
   },
   "1031268": {
     "id": "1031268",
@@ -2906,8 +2921,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T07:17:02.961128+00:00",
+    "winner": "Maximilian Marterer",
+    "score": "Maximilian Marterer 2–0 Nathan Anthony Barki (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T07:17:02.961197+00:00"
   },
   "1029488": {
     "id": "1029488",
@@ -2922,8 +2942,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T07:17:03.119740+00:00",
+    "winner": "Ty Host",
+    "score": "Ty Host 2–1 Noritaka Koizumi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T07:17:03.119801+00:00"
   },
   "1031609": {
     "id": "1031609",
