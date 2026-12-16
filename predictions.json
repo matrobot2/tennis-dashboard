@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T10:50:43.186599+00:00"
+    "stats_checked_at": "2026-12-16T16:58:12.241199+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -956,8 +956,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T16:58:12.098985+00:00",
+    "winner": "Jessika Ponchet",
+    "score": "Amandine Monnot 0–2 Jessika Ponchet (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T16:58:12.099055+00:00"
   },
   "1025456": {
     "id": "1025456",
@@ -1594,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T10:50:43.605597+00:00"
+    "stats_checked_at": "2026-12-16T16:58:12.519184+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -1727,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T10:50:43.375564+00:00"
+    "stats_checked_at": "2026-12-16T16:58:12.367566+00:00"
   },
   "1029636": {
     "id": "1029636",
