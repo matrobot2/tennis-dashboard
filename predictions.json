@@ -2320,7 +2320,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T11:30:29.359190+00:00"
+    "stats_checked_at": "2026-12-16T18:04:01.160171+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -3030,8 +3030,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T18:04:00.968795+00:00",
+    "winner": "Giorgio Tabacco",
+    "score": "Loann Massard 1–2 Giorgio Tabacco (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T18:04:00.968846+00:00"
   },
   "1031698": {
     "id": "1031698",
