@@ -3106,8 +3106,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T14:09:24.880818+00:00",
+    "winner": "Gabriel Debru",
+    "score": "Gabriel Debru 2–0 Matisse Bobichon (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T14:09:24.880866+00:00"
   },
   "1030090": {
     "id": "1030090",
@@ -3476,8 +3481,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T14:09:24.732601+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Yasmin Ezzat 0–2 Gala Ivanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T14:09:24.732662+00:00"
   },
   "1032162": {
     "id": "1032162",
@@ -3492,8 +3502,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T14:09:24.681787+00:00",
+    "winner": "Ferdinand Livet Novkirichka",
+    "score": "Artur Kukasian 0–2 Ferdinand Livet Novkirichka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T14:09:24.681857+00:00"
   },
   "1032164": {
     "id": "1032164",
@@ -3509,7 +3524,8 @@
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T14:09:24.614991+00:00"
   },
   "1030236": {
     "id": "1030236",
