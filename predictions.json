@@ -2820,8 +2820,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Thailand",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T09:09:57.685898+00:00",
+    "winner": "Arina Arifullina",
+    "score": "Tiana Tian Deng 0–2 Arina Arifullina (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T09:09:57.685970+00:00"
   },
   "1029492": {
     "id": "1029492",
@@ -3160,8 +3165,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T09:09:57.802567+00:00",
+    "winner": "Hugo Car",
+    "score": "Hugo Car 2–0 Aaron Funk (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T09:09:57.802620+00:00"
   },
   "1032029": {
     "id": "1032029",
