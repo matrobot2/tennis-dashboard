@@ -935,8 +935,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T02:26:49.775039+00:00",
+    "winner": "Greet Minnen",
+    "score": "Greet Minnen 2–0 Gina Feistel (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T02:26:49.775083+00:00"
   },
   "1025452": {
     "id": "1025452",
@@ -1211,8 +1216,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz (BOL)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T02:26:49.383621+00:00",
+    "winner": "Alan Magadan",
+    "score": "Radu David Turcanu 1–2 Alan Magadan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T02:26:49.383683+00:00"
   },
   "1029102": {
     "id": "1029102",
@@ -2155,8 +2165,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz (BOL)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T02:26:49.518176+00:00",
+    "winner": "Juan Sebastian Osorio",
+    "score": "Juan Sebastian Osorio 2–1 Boris Arias (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T02:26:49.518248+00:00"
   },
   "1030366": {
     "id": "1030366",
@@ -2171,8 +2186,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T02:26:49.640466+00:00",
+    "winner": "Sergio Luis Hernandez Ramirez",
+    "score": "Matteo Covato 0–2 Sergio Luis Hernandez Ramirez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T02:26:49.640513+00:00"
   },
   "1030368": {
     "id": "1030368",
@@ -2542,8 +2562,13 @@
     "tour": "ITF",
     "tournament": "ITF Women New Zealand",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T02:26:49.909362+00:00",
+    "winner": "Yuki Naito",
+    "score": "Yuki Naito 2–0 Elyse Tse (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T02:26:49.909408+00:00"
   },
   "1029544": {
     "id": "1029544",
