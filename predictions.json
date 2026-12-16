@@ -311,7 +311,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T16:18:21.329431+00:00"
+    "stats_checked_at": "2026-12-16T23:15:10.796905+00:00"
   },
   "1025839": {
     "id": "1025839",
@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T16:58:12.241199+00:00"
+    "stats_checked_at": "2026-12-16T23:15:12.120207+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -1392,7 +1392,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T16:18:21.468572+00:00"
+    "stats_checked_at": "2026-12-16T23:15:11.908361+00:00"
   },
   "1029185": {
     "id": "1029185",
@@ -1599,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T16:58:12.519184+00:00"
+    "stats_checked_at": "2026-12-16T23:15:12.532206+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -1732,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T16:58:12.367566+00:00"
+    "stats_checked_at": "2026-12-16T23:15:12.332551+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -5138,5 +5138,149 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1037698": {
+    "id": "1037698",
+    "home": "Sara Gvozdenovic",
+    "away": "Klara Veldman",
+    "pick": "Klara Veldman",
+    "probability": 0.5829398221294881,
+    "odds": -2500,
+    "marketFavorite": "Klara Veldman",
+    "start": "2026-12-17T02:30:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Phan Thiet VNM",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1038555": {
+    "id": "1038555",
+    "home": "Michelle Dzjachangirova",
+    "away": "Sophia Biolay",
+    "pick": "Sophia Biolay",
+    "probability": 0.7543473860426944,
+    "odds": -2000,
+    "marketFavorite": "Sophia Biolay",
+    "start": "2026-12-17T10:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1034106": {
+    "id": "1034106",
+    "home": "Anais Gabriel",
+    "away": "Demi Tran",
+    "pick": "Demi Tran",
+    "probability": 0.5720128188337137,
+    "odds": -130,
+    "marketFavorite": "Demi Tran",
+    "start": "2026-12-17T14:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W35 Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1039404": {
+    "id": "1039404",
+    "home": "Valentino Grippo",
+    "away": "Manuel Plunger",
+    "pick": "Manuel Plunger",
+    "probability": 0.5778790256820616,
+    "odds": -1400,
+    "marketFavorite": "Manuel Plunger",
+    "start": "2026-12-17T14:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1039989": {
+    "id": "1039989",
+    "home": "Gabriele Crivellaro",
+    "away": "Salvador Price",
+    "pick": "Salvador Price",
+    "probability": 0.5487458272711352,
+    "odds": 390,
+    "marketFavorite": "Gabriele Crivellaro",
+    "start": "2026-12-17T15:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1040874": {
+    "id": "1040874",
+    "home": "Bianca Jolie Fernandez",
+    "away": "Allegra Korpanec Davies",
+    "pick": "Allegra Korpanec Davies",
+    "probability": 0.5804185475132344,
+    "odds": -330,
+    "marketFavorite": "Allegra Korpanec Davies",
+    "start": "2026-12-17T15:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1034823": {
+    "id": "1034823",
+    "home": "Luna Maria Cinalli",
+    "away": "Annabelle Xu",
+    "pick": "Luna Maria Cinalli",
+    "probability": 0.5605330472721862,
+    "odds": -185,
+    "marketFavorite": "Luna Maria Cinalli",
+    "start": "2026-12-17T17:30:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W35 Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1041007": {
+    "id": "1041007",
+    "home": "Victoria Rodriguez",
+    "away": "Ava Rodriguez",
+    "pick": "Victoria Rodriguez",
+    "probability": 0.6430831082673111,
+    "odds": -2000,
+    "marketFavorite": "Victoria Rodriguez",
+    "start": "2026-12-18T05:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Lima",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1040901": {
+    "id": "1040901",
+    "home": "Lisa Pigato",
+    "away": "Greet Minnen",
+    "pick": "Lisa Pigato",
+    "probability": 0.5385205990316929,
+    "odds": 214,
+    "marketFavorite": "Greet Minnen",
+    "start": "2026-12-18T09:00:00Z",
+    "recorded": "2026-12-16T23:15:09.722117+00:00",
+    "tour": "WTA",
+    "tournament": "WTA Limoges",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
