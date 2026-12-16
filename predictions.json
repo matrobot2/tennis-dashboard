@@ -1583,7 +1583,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-15T19:45:31.474393+00:00"
+    "stats_checked_at": "2026-12-16T04:42:16.747493+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -2299,7 +2299,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-15T20:54:59.963205+00:00"
+    "stats_checked_at": "2026-12-16T04:42:16.953971+00:00"
   },
   "1030580": {
     "id": "1030580",
