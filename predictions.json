@@ -311,7 +311,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-15T04:56:14.374886+00:00"
+    "stats_checked_at": "2026-12-16T03:56:32.351023+00:00"
   },
   "1025839": {
     "id": "1025839",
@@ -370,7 +370,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-15T04:56:14.250902+00:00"
+    "stats_checked_at": "2026-12-16T03:56:32.287076+00:00"
   },
   "1028532": {
     "id": "1028532",
@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-15T12:02:41.791956+00:00"
+    "stats_checked_at": "2026-12-16T03:56:32.475661+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -1376,7 +1376,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-15T10:25:29.989307+00:00"
+    "stats_checked_at": "2026-12-16T03:56:32.414443+00:00"
   },
   "1029185": {
     "id": "1029185",
@@ -1716,7 +1716,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-15T15:14:56.862861+00:00"
+    "stats_checked_at": "2026-12-16T03:56:32.521551+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -3848,5 +3848,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1033413": {
+    "id": "1033413",
+    "home": "Rodrigo Alujas",
+    "away": "Lautaro Rocha",
+    "pick": "Lautaro Rocha",
+    "probability": 0.5309875688794947,
+    "odds": 200,
+    "marketFavorite": "Rodrigo Alujas",
+    "start": "2026-12-16T15:15:00Z",
+    "recorded": "2026-12-16T03:56:31.307199+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men - Santiago (CHI)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
