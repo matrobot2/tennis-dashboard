@@ -3901,8 +3901,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T23:46:28.740099+00:00",
+    "winner": "Alberto Odiseo Alvarado Berrospi",
+    "score": "Lorenzo Bocchi 1–2 Alberto Odiseo Alvarado Berrospi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T23:46:28.740161+00:00"
   },
   "1030094": {
     "id": "1030094",
@@ -5282,5 +5287,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1020819": {
+    "id": "1020819",
+    "home": "Amina Salibayeva",
+    "away": "Denise Hrdinkova",
+    "pick": "Denise Hrdinkova",
+    "probability": 0.5639758707626868,
+    "odds": -700,
+    "marketFavorite": "Denise Hrdinkova",
+    "start": "2026-12-17T02:30:00Z",
+    "recorded": "2026-12-16T23:46:27.795402+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Phan Thiet VNM",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
