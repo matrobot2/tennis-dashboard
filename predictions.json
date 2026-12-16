@@ -140,7 +140,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T16:18:21.008177+00:00"
+    "stats_checked_at": "2026-12-16T22:48:30.105519+00:00"
   },
   "1027229": {
     "id": "1027229",
@@ -157,7 +157,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T16:18:21.120130+00:00"
+    "stats_checked_at": "2026-12-16T22:48:30.303697+00:00"
   },
   "1026779": {
     "id": "1026779",
@@ -370,7 +370,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T16:18:21.222827+00:00"
+    "stats_checked_at": "2026-12-16T22:48:30.898545+00:00"
   },
   "1028532": {
     "id": "1028532",
@@ -3986,8 +3986,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Dominican Republic",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T22:48:29.633343+00:00",
+    "winner": "Carolina Bohrer Martins",
+    "score": "Rachael Smith 0–2 Carolina Bohrer Martins (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:48:29.633411+00:00"
   },
   "1031300": {
     "id": "1031300",
@@ -4044,8 +4049,13 @@
     "tour": "WTA",
     "tournament": "WTA Limoges",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T22:48:29.907867+00:00",
+    "winner": "Greet Minnen",
+    "score": "Greet Minnen 2–0 Maria Timofeeva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T22:48:29.907925+00:00"
   },
   "1033675": {
     "id": "1033675",
@@ -5080,5 +5090,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1038445": {
+    "id": "1038445",
+    "home": "Amine Jamji",
+    "away": "Lorenzo Carboni",
+    "pick": "Lorenzo Carboni",
+    "probability": 0.7803270185258279,
+    "odds": -1400,
+    "marketFavorite": "Lorenzo Carboni",
+    "start": "2026-12-17T08:30:00Z",
+    "recorded": "2026-12-16T22:48:28.648580+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1034282": {
+    "id": "1034282",
+    "home": "Francesco Ferrari",
+    "away": "Tadeo Meneo",
+    "pick": "Francesco Ferrari",
+    "probability": 0.6210664441598391,
+    "odds": -400,
+    "marketFavorite": "Francesco Ferrari",
+    "start": "2026-12-17T13:00:00Z",
+    "recorded": "2026-12-16T22:48:28.648580+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Chile",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1040217": {
+    "id": "1040217",
+    "home": "Oriol Roca Batalla",
+    "away": "Pedro Henrique Chabalgoity",
+    "pick": "Oriol Roca Batalla",
+    "probability": 0.8274083109713994,
+    "odds": -1100,
+    "marketFavorite": "Oriol Roca Batalla",
+    "start": "2026-12-17T15:10:00Z",
+    "recorded": "2026-12-16T22:48:28.648580+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
