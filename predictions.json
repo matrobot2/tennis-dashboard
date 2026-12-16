@@ -3665,8 +3665,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Dominican Republic",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T19:24:26.141485+00:00",
+    "winner": "Alexander Weis",
+    "score": "Alexander Weis 2–0 Lucca Liu (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T19:24:26.141546+00:00"
   },
   "1033272": {
     "id": "1033272",
@@ -3782,8 +3787,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Dominican Republic",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T19:24:26.381426+00:00",
+    "winner": "Maximilian Figl",
+    "score": "Maximilian Figl 2–1 Leonardo Angeloni (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T19:24:26.381482+00:00"
   },
   "1031359": {
     "id": "1031359",
@@ -3798,8 +3808,13 @@
     "tour": "ITF",
     "tournament": "M25 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T19:24:26.836889+00:00",
+    "winner": "Garrett Johns",
+    "score": "Obrad Markovski 0–2 Garrett Johns (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T19:24:26.836938+00:00"
   },
   "1031176": {
     "id": "1031176",
@@ -3894,8 +3909,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T19:24:27.041918+00:00",
+    "winner": "Bruno Fernandez",
+    "score": "Andrey Chepelev 0–2 Bruno Fernandez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T19:24:27.041969+00:00"
   },
   "1030820": {
     "id": "1030820",
@@ -4054,8 +4074,13 @@
     "tour": "ITF",
     "tournament": "ITF Men - Santiago (CHI)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T19:24:26.584538+00:00",
+    "winner": "Lautaro Rocha",
+    "score": "Rodrigo Alujas 0–2 Lautaro Rocha (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T19:24:26.584589+00:00"
   },
   "1032158": {
     "id": "1032158",
