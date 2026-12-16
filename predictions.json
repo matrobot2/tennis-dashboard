@@ -2043,7 +2043,8 @@
     "tournament": "Challenger Blumenau",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T00:36:17.593567+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -2100,8 +2101,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Mogi das Cruzes",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T00:36:13.685414+00:00",
+    "winner": "Leticia Garcia Vidal",
+    "score": "Leticia Garcia Vidal 2–1 Giovana Schincariol Delatorre Barbosa (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T00:36:13.685488+00:00"
   },
   "1030190": {
     "id": "1030190",
@@ -2424,8 +2430,13 @@
     "tour": "ITF",
     "tournament": "ITF Men - Lima (PER)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-16T00:36:13.739297+00:00",
+    "winner": "Vito Antonio Darderi",
+    "score": "Vito Antonio Darderi 2–0 Vicente Monge (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T00:36:13.739350+00:00"
   },
   "1030617": {
     "id": "1030617",
@@ -2440,8 +2451,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-16T00:36:13.788147+00:00",
+    "winner": "Luiza Fullana",
+    "score": "Luiza Fullana 2–0 Angelina Wirges (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T00:36:13.788203+00:00"
   },
   "1030759": {
     "id": "1030759",
@@ -2456,8 +2472,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T00:36:17.529213+00:00",
+    "winner": "Gabriel Schenekenberg",
+    "score": "Gabriel Schenekenberg 2–1 Joao Victor Couto Loureiro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T00:36:17.529265+00:00"
   },
   "1030756": {
     "id": "1030756",
