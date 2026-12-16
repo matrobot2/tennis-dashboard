@@ -1201,7 +1201,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T01:43:16.812211+00:00"
+    "stats_checked_at": "2026-12-16T08:13:20.029904+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -2049,7 +2049,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T01:43:17.008978+00:00"
+    "stats_checked_at": "2026-12-16T08:13:20.220822+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -2066,7 +2066,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T00:36:17.593567+00:00"
+    "stats_checked_at": "2026-12-16T08:13:18.521462+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -2799,8 +2799,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-16T08:13:18.309038+00:00",
+    "winner": "Luca Castelnuovo",
+    "score": "Thijs Boogaard 2–3 Luca Castelnuovo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-16T08:13:18.309114+00:00"
   },
   "1029491": {
     "id": "1029491",
