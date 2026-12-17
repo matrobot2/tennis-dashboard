@@ -4298,8 +4298,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T01:17:31.066743+00:00",
+    "winner": "Hayden Jones",
+    "score": "Hayden Jones 2–1 Jack Loutit (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T01:17:31.066811+00:00"
   },
   "1035442": {
     "id": "1035442",
@@ -4330,8 +4335,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T01:17:31.760433+00:00",
+    "winner": "Vivian Yang",
+    "score": "Vivian Yang 2–0 Kayo Nishimura (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T01:17:31.760494+00:00"
   },
   "1035459": {
     "id": "1035459",
