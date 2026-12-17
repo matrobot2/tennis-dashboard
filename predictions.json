@@ -1599,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T23:15:12.532206+00:00"
+    "stats_checked_at": "2026-12-17T08:26:23.468392+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -2330,7 +2330,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T00:15:13.708025+00:00"
+    "stats_checked_at": "2026-12-17T08:26:23.518001+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -5678,5 +5678,85 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1042095": {
+    "id": "1042095",
+    "home": "Aleksandr Braynin",
+    "away": "Noel Larwig",
+    "pick": "Aleksandr Braynin",
+    "probability": 0.5782440755617422,
+    "odds": -240,
+    "marketFavorite": "Aleksandr Braynin",
+    "start": "2026-12-17T10:30:00Z",
+    "recorded": "2026-12-17T08:26:23.029391+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Trnava SVK",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1044914": {
+    "id": "1044914",
+    "home": "Jia-Jing Lu",
+    "away": "Vivian Yang",
+    "pick": "Jia-Jing Lu",
+    "probability": 0.6456422463885675,
+    "odds": -215,
+    "marketFavorite": "Jia-Jing Lu",
+    "start": "2026-12-17T22:00:00Z",
+    "recorded": "2026-12-17T08:26:23.029391+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1044915": {
+    "id": "1044915",
+    "home": "Tahlia Kokkinis",
+    "away": "Valentina Ivanov",
+    "pick": "Valentina Ivanov",
+    "probability": 0.5160550097503859,
+    "odds": -120,
+    "marketFavorite": "Valentina Ivanov",
+    "start": "2026-12-18T00:00:00Z",
+    "recorded": "2026-12-17T08:26:23.029391+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1044922": {
+    "id": "1044922",
+    "home": "Yuki Naito",
+    "away": "Astra Sharma",
+    "pick": "Yuki Naito",
+    "probability": 0.5784827158227636,
+    "odds": 240,
+    "marketFavorite": "Astra Sharma",
+    "start": "2026-12-18T03:00:00Z",
+    "recorded": "2026-12-17T08:26:23.029391+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1044903": {
+    "id": "1044903",
+    "home": "Hayato Matsuoka",
+    "away": "Hiroki Moriya",
+    "pick": "Hayato Matsuoka",
+    "probability": 0.5665504316656305,
+    "odds": -240,
+    "marketFavorite": "Hayato Matsuoka",
+    "start": "2026-12-18T04:00:00Z",
+    "recorded": "2026-12-17T08:26:23.029391+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Nonthaburi Challenger",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
