@@ -4882,7 +4882,8 @@
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T11:56:38.527522+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -4945,8 +4946,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T11:56:38.256498+00:00",
+    "winner": "Sarah Boussaffir",
+    "score": "Hibah Shaikh 1–2 Sarah Boussaffir (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T11:56:38.256558+00:00"
   },
   "1039186": {
     "id": "1039186",
@@ -4961,8 +4967,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T11:56:38.436995+00:00",
+    "winner": "Marie Villet",
+    "score": "Anastasia Bertacchi 1–2 Marie Villet (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T11:56:38.437047+00:00"
   },
   "1037794": {
     "id": "1037794",
@@ -5137,8 +5148,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T11:56:38.158169+00:00",
+    "winner": "Richard Antoni",
+    "score": "Zangar Nurlanuly 1–2 Richard Antoni (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T11:56:38.158262+00:00"
   },
   "1038305": {
     "id": "1038305",
@@ -5201,8 +5217,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T11:56:38.351732+00:00",
+    "winner": "Kasra Rahmani",
+    "score": "Kasra Rahmani 2–1 Stefano D'agostino (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T11:56:38.351785+00:00"
   },
   "1038538": {
     "id": "1038538",
@@ -5936,6 +5957,54 @@
     "recorded": "2026-12-17T11:20:32.028652+00:00",
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1046541": {
+    "id": "1046541",
+    "home": "Mayuka Aikawa",
+    "away": "Yushan Shao",
+    "pick": "Yushan Shao",
+    "probability": 0.5025472127226993,
+    "odds": -175,
+    "marketFavorite": "Yushan Shao",
+    "start": "2026-12-18T01:30:00Z",
+    "recorded": "2026-12-17T11:56:37.601919+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1045817": {
+    "id": "1045817",
+    "home": "Amina Salibayeva",
+    "away": "Anastasiya Kuparev",
+    "pick": "Amina Salibayeva",
+    "probability": 0.5521787548893714,
+    "odds": -425,
+    "marketFavorite": "Amina Salibayeva",
+    "start": "2026-12-18T02:30:00Z",
+    "recorded": "2026-12-17T11:56:37.601919+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Phan Thiet VNM",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1046487": {
+    "id": "1046487",
+    "home": "Chia Yi Tsao",
+    "away": "Olga Danilova",
+    "pick": "Chia Yi Tsao",
+    "probability": 0.6886624994750239,
+    "odds": -800,
+    "marketFavorite": "Chia Yi Tsao",
+    "start": "2026-12-18T03:00:00Z",
+    "recorded": "2026-12-17T11:56:37.601919+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
