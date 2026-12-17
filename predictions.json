@@ -1392,7 +1392,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T05:40:30.659576+00:00"
+    "stats_checked_at": "2026-12-17T13:42:45.612206+00:00"
   },
   "1029185": {
     "id": "1029185",
@@ -4711,8 +4711,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T13:42:45.209759+00:00",
+    "winner": "Daniel Rincon",
+    "score": "Leonardo Rossi 0–2 Daniel Rincon (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T13:42:45.209815+00:00"
   },
   "1035834": {
     "id": "1035834",
@@ -4946,7 +4951,8 @@
     "tournament": "ITF M15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T13:42:45.061226+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5004,7 +5010,8 @@
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T13:42:45.474263+00:00"
   },
   "1032127": {
     "id": "1032127",
@@ -5258,8 +5265,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T13:42:45.343597+00:00",
+    "winner": "Luca Potenza",
+    "score": "Xavi Matas Ortega 0–2 Luca Potenza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T13:42:45.343653+00:00"
   },
   "1038445": {
     "id": "1038445",
