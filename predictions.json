@@ -1212,7 +1212,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T17:19:59.375334+00:00"
+    "stats_checked_at": "2026-12-17T23:45:11.691109+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -2075,7 +2075,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T17:19:59.525851+00:00"
+    "stats_checked_at": "2026-12-17T23:45:11.960689+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -3310,7 +3310,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T17:19:59.078555+00:00"
+    "stats_checked_at": "2026-12-17T23:45:11.405654+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -3732,8 +3732,13 @@
     "tour": "Challenger",
     "tournament": "Challenger - Blumenau",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T23:45:11.118025+00:00",
+    "winner": "Pedro Boscardin Dias",
+    "score": "Pedro Boscardin Dias 2–0 Gabriel Schenekenberg (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T23:45:11.118094+00:00"
   },
   "1033456": {
     "id": "1033456",
@@ -6516,5 +6521,149 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1048297": {
+    "id": "1048297",
+    "home": "Aleksandra Mateva",
+    "away": "Klara Veldman",
+    "pick": "Klara Veldman",
+    "probability": 0.6875135145290135,
+    "odds": -2000,
+    "marketFavorite": "Klara Veldman",
+    "start": "2026-12-18T02:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Phan Thiet VNM",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1048726": {
+    "id": "1048726",
+    "home": "Vuk Radjenovic",
+    "away": "Manuel Mazza",
+    "pick": "Manuel Mazza",
+    "probability": 0.7170664712461781,
+    "odds": -900,
+    "marketFavorite": "Manuel Mazza",
+    "start": "2026-12-18T06:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1048482": {
+    "id": "1048482",
+    "home": "Anna Snigireva",
+    "away": "Oceane Babel",
+    "pick": "Anna Snigireva",
+    "probability": 0.5566156198513699,
+    "odds": 450,
+    "marketFavorite": "Oceane Babel",
+    "start": "2026-12-18T07:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1048700": {
+    "id": "1048700",
+    "home": "Sara Victoria Balan",
+    "away": "Marianna Argyrokastriti",
+    "pick": "Marianna Argyrokastriti",
+    "probability": 0.5584474982632663,
+    "odds": -240,
+    "marketFavorite": "Marianna Argyrokastriti",
+    "start": "2026-12-18T07:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1038544": {
+    "id": "1038544",
+    "home": "Tomas Curras Abasolo",
+    "away": "Tiago Cacao",
+    "pick": "Tomas Curras Abasolo",
+    "probability": 0.5195619830375009,
+    "odds": 175,
+    "marketFavorite": "Tiago Cacao",
+    "start": "2026-12-18T10:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1050011": {
+    "id": "1050011",
+    "home": "Ekaterina Alexandrova",
+    "away": "Alice Tubello",
+    "pick": "Alice Tubello",
+    "probability": 0.5436378107317177,
+    "odds": 356,
+    "marketFavorite": "Ekaterina Alexandrova",
+    "start": "2026-12-18T14:10:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "WTA",
+    "tournament": "WTA Limoges",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1050736": {
+    "id": "1050736",
+    "home": "Rocco Valente",
+    "away": "Jeremy Gschwendtner",
+    "pick": "Jeremy Gschwendtner",
+    "probability": 0.6428055946689251,
+    "odds": -165,
+    "marketFavorite": "Jeremy Gschwendtner",
+    "start": "2026-12-18T14:15:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men - Santiago (CHI)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1050051": {
+    "id": "1050051",
+    "home": "Oriol Roca Batalla",
+    "away": "Eduardo Ribeiro",
+    "pick": "Oriol Roca Batalla",
+    "probability": 0.6478910939157898,
+    "odds": -165,
+    "marketFavorite": "Oriol Roca Batalla",
+    "start": "2026-12-18T17:00:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1050775": {
+    "id": "1050775",
+    "home": "Sergio Luis Hernandez Ramirez",
+    "away": "Mateus Alves",
+    "pick": "Mateus Alves",
+    "probability": 0.691137856195528,
+    "odds": -575,
+    "marketFavorite": "Mateus Alves",
+    "start": "2026-12-18T17:30:00Z",
+    "recorded": "2026-12-17T23:45:09.201486+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger La Paz (BOL)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
