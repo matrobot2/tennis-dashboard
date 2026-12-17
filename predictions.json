@@ -1392,7 +1392,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T13:42:45.612206+00:00"
+    "stats_checked_at": "2026-12-17T20:03:00.396195+00:00"
   },
   "1029185": {
     "id": "1029185",
@@ -4972,7 +4972,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T13:42:45.061226+00:00"
+    "stats_checked_at": "2026-12-17T20:02:59.708142+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5031,7 +5031,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T13:42:45.474263+00:00"
+    "stats_checked_at": "2026-12-17T20:02:59.921984+00:00"
   },
   "1032127": {
     "id": "1032127",
@@ -5643,8 +5643,13 @@
     "tour": "ITF",
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T20:02:59.510009+00:00",
+    "winner": "Luiza Fullana",
+    "score": "Luiza Fullana 2–1 Margaux Rouvroy (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T20:02:59.510064+00:00"
   },
   "1041283": {
     "id": "1041283",
