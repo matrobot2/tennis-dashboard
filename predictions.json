@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T02:42:36.290947+00:00"
+    "stats_checked_at": "2026-12-17T09:20:41.676869+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -1800,8 +1800,13 @@
     "tour": "ITF",
     "tournament": "M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T09:20:39.954089+00:00",
+    "winner": "Dragos Nicolae Madaras",
+    "score": "Heorhii Shylov 0–2 Dragos Nicolae Madaras (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T09:20:39.954149+00:00"
   },
   "1030135": {
     "id": "1030135",
@@ -3272,8 +3277,13 @@
     "tour": "Challenger",
     "tournament": "ATP Nonthaburi Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T09:20:40.138937+00:00",
+    "winner": "Ognjen Milic",
+    "score": "Billy Harris 1–2 Ognjen Milic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T09:20:40.139000+00:00"
   },
   "1031976": {
     "id": "1031976",
@@ -4521,7 +4531,8 @@
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T09:20:40.016135+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4652,8 +4663,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T09:20:40.075612+00:00",
+    "winner": "Yushan Shao",
+    "score": "Haruna Arakawa 1–2 Yushan Shao (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T09:20:40.075662+00:00"
   },
   "1037079": {
     "id": "1037079",
