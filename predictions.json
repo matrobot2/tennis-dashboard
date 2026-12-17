@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-16T23:15:12.120207+00:00"
+    "stats_checked_at": "2026-12-17T06:27:00.223544+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -1732,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T23:15:12.332551+00:00"
+    "stats_checked_at": "2026-12-17T06:27:00.379636+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -4462,7 +4462,8 @@
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T06:26:59.192726+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -4594,8 +4595,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T06:27:00.088060+00:00",
+    "winner": "Cheuk Ying Shek",
+    "score": "Cheuk Ying Shek 2–0 Eva Marie Desvignes (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T06:27:00.088117+00:00"
   },
   "1037021": {
     "id": "1037021",
@@ -4610,8 +4616,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T06:26:59.322507+00:00",
+    "winner": "Mayuka Aikawa",
+    "score": "Mayuka Aikawa 2–0 Jiho Shin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T06:26:59.322558+00:00"
   },
   "1037028": {
     "id": "1037028",
