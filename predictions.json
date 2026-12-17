@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T09:20:41.676869+00:00"
+    "stats_checked_at": "2026-12-17T16:38:34.121235+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -2092,7 +2092,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T10:05:27.296311+00:00"
+    "stats_checked_at": "2026-12-17T16:38:34.517958+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T10:05:27.083001+00:00"
+    "stats_checked_at": "2026-12-17T16:38:34.298234+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -5347,8 +5347,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Chile",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T16:38:33.939818+00:00",
+    "winner": "Francesco Ferrari",
+    "score": "Francesco Ferrari 2–0 Tadeo Meneo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T16:38:33.939883+00:00"
   },
   "1040217": {
     "id": "1040217",
