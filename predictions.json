@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T06:27:00.223544+00:00"
+    "stats_checked_at": "2026-12-17T15:16:21.282892+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -1732,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T06:27:00.379636+00:00"
+    "stats_checked_at": "2026-12-17T15:16:21.487909+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -4499,7 +4499,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T06:26:59.192726+00:00"
+    "stats_checked_at": "2026-12-17T15:16:21.070269+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -4700,8 +4700,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T15:16:20.867864+00:00",
+    "winner": "Alec Deckers",
+    "score": "Juan Cruz Martin Manzano 1–2 Alec Deckers (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T15:16:20.867924+00:00"
   },
   "1037080": {
     "id": "1037080",
@@ -5174,8 +5179,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T15:16:19.524787+00:00",
+    "winner": "Ustiniya Lekomtseva",
+    "score": "Kaat Coppez 1–2 Ustiniya Lekomtseva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T15:16:19.524854+00:00"
   },
   "1038246": {
     "id": "1038246",
