@@ -2092,7 +2092,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T16:38:34.517958+00:00"
+    "stats_checked_at": "2026-12-17T23:15:22.896108+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3979,8 +3979,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Mogi das Cruzes",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T23:15:22.720088+00:00",
+    "winner": "Valentina Mediorreal Arias",
+    "score": "Mariana Soares 0–2 Valentina Mediorreal Arias (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T23:15:22.720154+00:00"
   },
   "1030661": {
     "id": "1030661",
