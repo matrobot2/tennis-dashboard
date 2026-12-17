@@ -2092,7 +2092,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T03:23:46.868784+00:00"
+    "stats_checked_at": "2026-12-17T10:05:27.296311+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3595,7 +3595,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T02:42:36.574928+00:00"
+    "stats_checked_at": "2026-12-17T10:05:27.083001+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -4844,8 +4844,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T10:05:26.883420+00:00",
+    "winner": "Olga Danilova",
+    "score": "Maiko Uchijima 0–2 Olga Danilova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T10:05:26.883483+00:00"
   },
   "1038159": {
     "id": "1038159",
