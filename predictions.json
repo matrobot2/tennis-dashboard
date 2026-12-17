@@ -1599,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T08:26:23.468392+00:00"
+    "stats_checked_at": "2026-12-17T15:53:48.046720+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -2335,7 +2335,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T08:26:23.518001+00:00"
+    "stats_checked_at": "2026-12-17T15:53:48.149351+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -4548,7 +4548,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T09:20:40.016135+00:00"
+    "stats_checked_at": "2026-12-17T15:53:48.342352+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4786,7 +4786,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T07:37:06.165088+00:00"
+    "stats_checked_at": "2026-12-17T15:53:45.625391+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -5115,8 +5115,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T15:53:45.512379+00:00",
+    "winner": "Stefano Travaglia",
+    "score": "Stefano Travaglia 3–1 Oliver Bonding (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T15:53:45.512446+00:00"
   },
   "1033196": {
     "id": "1033196",
