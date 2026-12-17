@@ -4573,8 +4573,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T20:36:35.426905+00:00",
+    "winner": "Alan Magadan",
+    "score": "Adhithya Ganesan 0–2 Alan Magadan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T20:36:35.426970+00:00"
   },
   "1037062": {
     "id": "1037062",
@@ -5728,8 +5733,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T20:36:35.212095+00:00",
+    "winner": "Mateo Barreiros Reyes",
+    "score": "Alberto Odiseo Alvarado Berrospi 1–2 Mateo Barreiros Reyes (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T20:36:35.212187+00:00"
   },
   "1041505": {
     "id": "1041505",
@@ -5744,8 +5754,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T20:36:35.661096+00:00",
+    "winner": "Eduardo Ribeiro",
+    "score": "Franco Ribero 0–2 Eduardo Ribeiro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T20:36:35.661169+00:00"
   },
   "1041334": {
     "id": "1041334",
