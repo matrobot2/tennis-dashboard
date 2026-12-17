@@ -2330,7 +2330,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T18:04:01.160171+00:00"
+    "stats_checked_at": "2026-12-17T00:15:13.708025+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -4277,8 +4277,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T00:15:13.515235+00:00",
+    "winner": "Daniel Jovanovski",
+    "score": "Daniel Jovanovski 2–0 Reece Falck (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T00:15:13.515308+00:00"
   },
   "1035457": {
     "id": "1035457",
