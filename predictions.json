@@ -370,7 +370,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T04:58:33.452587+00:00"
+    "stats_checked_at": "2026-12-17T11:20:33.083572+00:00"
   },
   "1028532": {
     "id": "1028532",
@@ -3155,8 +3155,13 @@
     "tour": "WTA",
     "tournament": "WTA Limoges",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T11:20:32.910616+00:00",
+    "winner": "Joanna Garland",
+    "score": "Joanna Garland 2–0 Ekaterine Gorgodze (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T11:20:32.910680+00:00"
   },
   "1031905": {
     "id": "1031905",
@@ -5870,5 +5875,69 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1046101": {
+    "id": "1046101",
+    "home": "Maximilian Marterer",
+    "away": "Hugo Car",
+    "pick": "Maximilian Marterer",
+    "probability": 0.6107993449040231,
+    "odds": -800,
+    "marketFavorite": "Maximilian Marterer",
+    "start": "2026-12-18T01:30:00Z",
+    "recorded": "2026-12-17T11:20:32.028652+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1046110": {
+    "id": "1046110",
+    "home": "Yuichiro Inui",
+    "away": "Alexander Chang",
+    "pick": "Alexander Chang",
+    "probability": 0.741345227503401,
+    "odds": -475,
+    "marketFavorite": "Alexander Chang",
+    "start": "2026-12-18T01:30:00Z",
+    "recorded": "2026-12-17T11:20:32.028652+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1046782": {
+    "id": "1046782",
+    "home": "Ognjen Milic",
+    "away": "Jie Cui",
+    "pick": "Ognjen Milic",
+    "probability": 0.5852751353558711,
+    "odds": -165,
+    "marketFavorite": "Ognjen Milic",
+    "start": "2026-12-18T04:00:00Z",
+    "recorded": "2026-12-17T11:20:32.028652+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1046783": {
+    "id": "1046783",
+    "home": "Giorgio Tabacco",
+    "away": "Daniel Rincon",
+    "pick": "Daniel Rincon",
+    "probability": 0.7272870073571547,
+    "odds": -350,
+    "marketFavorite": "Daniel Rincon",
+    "start": "2026-12-18T09:00:00Z",
+    "recorded": "2026-12-17T11:20:32.028652+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Guanzate Challenger",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
