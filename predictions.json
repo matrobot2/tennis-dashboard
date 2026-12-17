@@ -2087,7 +2087,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T21:22:59.922653+00:00"
+    "stats_checked_at": "2026-12-17T03:23:46.868784+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -4356,8 +4356,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T03:23:46.604310+00:00",
+    "winner": "Chen Dong",
+    "score": "Chen Dong 2–0 Corban Crowther (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T03:23:46.604357+00:00"
   },
   "1035460": {
     "id": "1035460",
@@ -4372,8 +4377,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T03:23:46.343440+00:00",
+    "winner": "Yuki Naito",
+    "score": "Yuki Naito 2–0 Ashley Lahey (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T03:23:46.343507+00:00"
   },
   "1035453": {
     "id": "1035453",
@@ -4388,8 +4398,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T03:23:46.739145+00:00",
+    "winner": "Naomi McKenzie",
+    "score": "Naomi McKenzie 2–0 Rira Kosaka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T03:23:46.739200+00:00"
   },
   "1031532": {
     "id": "1031532",
@@ -4644,8 +4659,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T03:23:46.480920+00:00",
+    "winner": "Aoi Ito",
+    "score": "Aishi Das 1–2 Aoi Ito (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T03:23:46.480978+00:00"
   },
   "1035824": {
     "id": "1035824",
