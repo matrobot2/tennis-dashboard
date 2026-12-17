@@ -825,7 +825,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T15:16:21.282892+00:00"
+    "stats_checked_at": "2026-12-17T22:19:20.357467+00:00"
   },
   "1024708": {
     "id": "1024708",
@@ -1599,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T15:53:48.046720+00:00"
+    "stats_checked_at": "2026-12-17T22:19:20.962288+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -1732,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T15:16:21.487909+00:00"
+    "stats_checked_at": "2026-12-17T22:19:20.562891+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -4806,7 +4806,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T15:53:45.625391+00:00"
+    "stats_checked_at": "2026-12-17T22:19:20.765067+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -5498,8 +5498,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T22:19:20.164499+00:00",
+    "winner": "Gabriele Crivellaro",
+    "score": "Gabriele Crivellaro 2–0 Salvador Price (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T22:19:20.164563+00:00"
   },
   "1040874": {
     "id": "1040874",
