@@ -157,7 +157,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-16T22:48:30.303697+00:00"
+    "stats_checked_at": "2026-12-17T04:58:33.323926+00:00"
   },
   "1026779": {
     "id": "1026779",
@@ -370,7 +370,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-16T22:48:30.898545+00:00"
+    "stats_checked_at": "2026-12-17T04:58:33.452587+00:00"
   },
   "1028532": {
     "id": "1028532",
@@ -4547,8 +4547,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T04:58:33.185698+00:00",
+    "winner": "Maximilian Marterer",
+    "score": "Maximilian Marterer 2–0 Yeongseok Jeong (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T04:58:33.185761+00:00"
   },
   "1035245": {
     "id": "1035245",
