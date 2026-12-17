@@ -4908,7 +4908,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T11:56:38.527522+00:00"
+    "stats_checked_at": "2026-12-17T18:39:29.438914+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -5178,8 +5178,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T18:39:29.229784+00:00",
+    "winner": "Alice Tubello",
+    "score": "Alice Tubello 2–0 Sara Sorribes Tormo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T18:39:29.229855+00:00"
   },
   "1038717": {
     "id": "1038717",
@@ -5735,8 +5740,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T18:39:29.016712+00:00",
+    "winner": "Alexander Weis",
+    "score": "Alexander Weis 2–0 Maximilian Figl (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T18:39:29.016783+00:00"
   },
   "1041272": {
     "id": "1041272",
