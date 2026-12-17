@@ -5442,8 +5442,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T17:52:49.292329+00:00",
+    "winner": "Manuel Plunger",
+    "score": "Valentino Grippo 1–2 Manuel Plunger (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T17:52:49.292382+00:00"
   },
   "1039989": {
     "id": "1039989",
