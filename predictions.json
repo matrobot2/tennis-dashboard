@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T16:38:34.121235+00:00"
+    "stats_checked_at": "2026-12-17T22:50:11.390324+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -2335,7 +2335,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T15:53:48.149351+00:00"
+    "stats_checked_at": "2026-12-17T22:50:10.241727+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T16:38:34.298234+00:00"
+    "stats_checked_at": "2026-12-17T22:50:12.321282+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -4563,7 +4563,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T15:53:48.342352+00:00"
+    "stats_checked_at": "2026-12-17T22:50:11.192244+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -5832,8 +5832,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T22:50:10.059720+00:00",
+    "winner": "Dune Vaissaud",
+    "score": "Dune Vaissaud 2–1 Aurora Zantedeschi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T22:50:10.059787+00:00"
   },
   "1041273": {
     "id": "1041273",
