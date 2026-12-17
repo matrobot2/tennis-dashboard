@@ -2761,8 +2761,13 @@
     "tour": "Challenger",
     "tournament": "ATP Nonthaburi Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T07:37:06.399594+00:00",
+    "winner": "Hiroki Moriya",
+    "score": "Hiroki Moriya 2–0 S D Prajwal Dev (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T07:37:06.399677+00:00"
   },
   "1029490": {
     "id": "1029490",
@@ -3087,8 +3092,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T07:37:06.292216+00:00",
+    "winner": "Hayato Matsuoka",
+    "score": "Hayato Matsuoka 2–1 Max Purcell (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T07:37:06.292278+00:00"
   },
   "1029357": {
     "id": "1029357",
@@ -4542,8 +4552,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T07:37:06.231053+00:00",
+    "winner": "Pierre Yves Bailly",
+    "score": "Pierre Yves Bailly 2–0 Imran Daniel Abdul Hazli (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T07:37:06.231119+00:00"
   },
   "1037069": {
     "id": "1037069",
@@ -4728,7 +4743,8 @@
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T07:37:06.165088+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -4759,8 +4775,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T07:37:06.342418+00:00",
+    "winner": "Gyeong Seo Lee",
+    "score": "Gyeong Seo Lee 2–0 Anchisa Chanta (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T07:37:06.342471+00:00"
   },
   "1036542": {
     "id": "1036542",
@@ -5625,5 +5646,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1038342": {
+    "id": "1038342",
+    "home": "Vojtech Vales",
+    "away": "Tadeas Paroulek",
+    "pick": "Tadeas Paroulek",
+    "probability": 0.6331269553098434,
+    "odds": -400,
+    "marketFavorite": "Tadeas Paroulek",
+    "start": "2026-12-17T08:00:00Z",
+    "recorded": "2026-12-17T07:37:05.720369+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Trnava SVK",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1038554": {
+    "id": "1038554",
+    "home": "Stefania Bojica",
+    "away": "Madalena Matias",
+    "pick": "Stefania Bojica",
+    "probability": 0.6414695503131403,
+    "odds": -1200,
+    "marketFavorite": "Stefania Bojica",
+    "start": "2026-12-17T13:00:00Z",
+    "recorded": "2026-12-17T07:37:05.720369+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
