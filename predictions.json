@@ -3197,8 +3197,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T14:30:30.637768+00:00",
+    "winner": "Giannicola Misasi",
+    "score": "Alessandro Spadola 1–2 Giannicola Misasi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T14:30:30.637835+00:00"
   },
   "1030302": {
     "id": "1030302",
@@ -5026,8 +5031,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T14:30:31.926341+00:00",
+    "winner": "Lavinia Luciano",
+    "score": "Lavinia Luciano 2–0 Maria Andrienko (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T14:30:31.926395+00:00"
   },
   "1039091": {
     "id": "1039091",
@@ -5042,8 +5052,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T14:30:30.701134+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Gala Ivanovic 2–0 Yiru Chen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T14:30:30.701207+00:00"
   },
   "1039255": {
     "id": "1039255",
@@ -5058,8 +5073,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T14:30:31.646518+00:00",
+    "winner": "Yasmine Mansouri",
+    "score": "Katarina Kujovic 0–2 Yasmine Mansouri (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T14:30:31.646576+00:00"
   },
   "1039329": {
     "id": "1039329",
@@ -5228,8 +5248,13 @@
     "tour": "ITF",
     "tournament": "ITF Women - Antalya (TUR)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T14:30:31.874750+00:00",
+    "winner": "Marianna Argyrokastriti",
+    "score": "Anna Zyryanova 0–2 Marianna Argyrokastriti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T14:30:31.874805+00:00"
   },
   "1039099": {
     "id": "1039099",
