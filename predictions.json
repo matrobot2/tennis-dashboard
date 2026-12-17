@@ -1212,7 +1212,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T04:14:55.136105+00:00"
+    "stats_checked_at": "2026-12-17T10:43:54.521093+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -2075,7 +2075,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T04:14:56.807237+00:00"
+    "stats_checked_at": "2026-12-17T10:43:54.643443+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -3299,7 +3299,8 @@
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T10:43:54.395766+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -4775,8 +4776,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T10:43:54.246312+00:00",
+    "winner": "Thasaporn Naklo",
+    "score": "Thasaporn Naklo 2–1 Sera Nishimoto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T10:43:54.246368+00:00"
   },
   "1036525": {
     "id": "1036525",
@@ -4828,8 +4834,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T10:43:54.097050+00:00",
+    "winner": "Merel Hoedt",
+    "score": "Merel Hoedt 2–0 Sara Yoshida (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T10:43:54.097110+00:00"
   },
   "1036990": {
     "id": "1036990",
@@ -5779,5 +5790,85 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1038550": {
+    "id": "1038550",
+    "home": "Polina Leykina",
+    "away": "Mia Chudejova",
+    "pick": "Polina Leykina",
+    "probability": 0.6592296851965139,
+    "odds": -165,
+    "marketFavorite": "Polina Leykina",
+    "start": "2026-12-17T13:30:00Z",
+    "recorded": "2026-12-17T10:43:53.332260+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1044959": {
+    "id": "1044959",
+    "home": "Isaac Becroft",
+    "away": "Harrison Satara",
+    "pick": "Isaac Becroft",
+    "probability": 0.5173343940891643,
+    "odds": -650,
+    "marketFavorite": "Isaac Becroft",
+    "start": "2026-12-17T21:00:00Z",
+    "recorded": "2026-12-17T10:43:53.332260+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1045028": {
+    "id": "1045028",
+    "home": "Hayden Jones",
+    "away": "Daniel Jovanovski",
+    "pick": "Hayden Jones",
+    "probability": 0.5068929274058758,
+    "odds": -350,
+    "marketFavorite": "Hayden Jones",
+    "start": "2026-12-17T22:00:00Z",
+    "recorded": "2026-12-17T10:43:53.332260+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1045002": {
+    "id": "1045002",
+    "home": "Chen Dong",
+    "away": "Jacob Bradshaw",
+    "pick": "Jacob Bradshaw",
+    "probability": 0.7025917334643357,
+    "odds": -350,
+    "marketFavorite": "Jacob Bradshaw",
+    "start": "2026-12-18T00:00:00Z",
+    "recorded": "2026-12-17T10:43:53.332260+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1040980": {
+    "id": "1040980",
+    "home": "Olivia Center",
+    "away": "Gabriella Vannessa Lindgren",
+    "pick": "Gabriella Vannessa Lindgren",
+    "probability": 0.563735211367127,
+    "odds": 150,
+    "marketFavorite": "Olivia Center",
+    "start": "2026-12-18T02:30:00Z",
+    "recorded": "2026-12-17T10:43:53.332260+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Newport Beach USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
