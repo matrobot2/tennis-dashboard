@@ -3748,8 +3748,13 @@
     "tour": "Challenger",
     "tournament": "Challenger - Blumenau",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T21:51:28.492276+00:00",
+    "winner": "Vladyslav Orlov",
+    "score": "Vladyslav Orlov 3–2 Nicolas Kicker (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:51:28.492337+00:00"
   },
   "1030866": {
     "id": "1030866",
@@ -4509,7 +4514,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T15:16:21.070269+00:00"
+    "stats_checked_at": "2026-12-17T21:51:30.468226+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -5172,8 +5177,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T21:51:30.044956+00:00",
+    "winner": "Vladyslav Orlov",
+    "score": "Vladyslav Orlov 3–2 Nicolas Kicker (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:51:30.045008+00:00"
   },
   "1038773": {
     "id": "1038773",
@@ -5712,8 +5722,13 @@
     "tour": "ITF",
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T21:51:29.623470+00:00",
+    "winner": "Daria Egorova",
+    "score": "Daria Egorova 2–1 Ana Carmen Zamburek (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:51:29.623527+00:00"
   },
   "1041282": {
     "id": "1041282",
@@ -5728,8 +5743,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T21:51:30.226708+00:00",
+    "winner": "Sofia Johnson",
+    "score": "Sofia Johnson 3–1 Carolina Bohrer Martins (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:51:30.226761+00:00"
   },
   "1040909": {
     "id": "1040909",
