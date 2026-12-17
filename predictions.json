@@ -4117,8 +4117,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T12:45:10.305937+00:00",
+    "winner": "Alejo Sanchez Quilez",
+    "score": "Federico Iannaccone 0–2 Alejo Sanchez Quilez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T12:45:10.305991+00:00"
   },
   "1032877": {
     "id": "1032877",
@@ -4898,8 +4903,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T12:45:08.760989+00:00",
+    "winner": "Ryan Peniston",
+    "score": "Ryan Peniston 2–0 Gabriele Bosio (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T12:45:08.761040+00:00"
   },
   "1038294": {
     "id": "1038294",
@@ -4914,8 +4924,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T12:45:09.596805+00:00",
+    "winner": "Matilde Paoletti",
+    "score": "Matilde Paoletti 2–0 Maja Pawelska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T12:45:09.596857+00:00"
   },
   "1038477": {
     "id": "1038477",
@@ -5169,8 +5184,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T12:45:10.096231+00:00",
+    "winner": "Pavel Lagutin",
+    "score": "Pavel Lagutin 2–0 Ammar Elamin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T12:45:10.096287+00:00"
   },
   "1038681": {
     "id": "1038681",
@@ -5254,8 +5274,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T12:45:08.503311+00:00",
+    "winner": "Lorenzo Carboni",
+    "score": "Amine Jamji 1–2 Lorenzo Carboni (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T12:45:08.503379+00:00"
   },
   "1034282": {
     "id": "1034282",
