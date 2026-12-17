@@ -5504,8 +5504,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-17T21:14:59.483948+00:00",
+    "winner": "Allegra Korpanec Davies",
+    "score": "Bianca Jolie Fernandez 1–2 Allegra Korpanec Davies (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:14:59.484003+00:00"
   },
   "1034823": {
     "id": "1034823",
@@ -5669,8 +5674,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T21:14:59.265965+00:00",
+    "winner": "Ksenia Efremova",
+    "score": "Arantxa Rus 1–2 Ksenia Efremova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T21:14:59.266027+00:00"
   },
   "1034331": {
     "id": "1034331",
@@ -5686,7 +5696,8 @@
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T21:14:59.315671+00:00"
   },
   "1039381": {
     "id": "1039381",
