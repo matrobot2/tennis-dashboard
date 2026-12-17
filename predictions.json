@@ -3953,8 +3953,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Mogi das Cruzes",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-17T19:27:28.086073+00:00",
+    "winner": "Miriana Tona",
+    "score": "Miriana Tona 2–0 Catarina Melleiro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T19:27:28.086156+00:00"
   },
   "1030400": {
     "id": "1030400",
@@ -5383,8 +5388,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T19:27:28.312067+00:00",
+    "winner": "Oriol Roca Batalla",
+    "score": "Oriol Roca Batalla 2–1 Pedro Henrique Chabalgoity (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T19:27:28.312118+00:00"
   },
   "1037698": {
     "id": "1037698",
@@ -5431,8 +5441,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-17T19:27:28.209674+00:00",
+    "winner": "Demi Tran",
+    "score": "Anais Gabriel 0–2 Demi Tran (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-17T19:27:28.209728+00:00"
   },
   "1039404": {
     "id": "1039404",
