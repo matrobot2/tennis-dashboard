@@ -3310,7 +3310,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T12:46:33.517519+00:00"
+    "stats_checked_at": "2026-12-18T19:01:57.262696+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -6964,8 +6964,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T19:01:56.880815+00:00",
+    "winner": "Sofia Johnson",
+    "score": "Sofia Johnson 2–0 Daria Yesypchuk (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T19:01:56.880877+00:00"
   },
   "1052309": {
     "id": "1052309",
@@ -6980,8 +6985,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T19:01:56.928280+00:00",
+    "winner": "Thaisa Grana Pedretti",
+    "score": "Thaisa Grana Pedretti 2–0 Dune Vaissaud (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T19:01:56.928334+00:00"
   },
   "1034311": {
     "id": "1034311",
@@ -7049,8 +7059,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T19:01:57.187525+00:00",
+    "winner": "Gabriela Ce",
+    "score": "Victoria Rodriguez 0–2 Gabriela Ce (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T19:01:57.187595+00:00"
   },
   "1050711": {
     "id": "1050711",
