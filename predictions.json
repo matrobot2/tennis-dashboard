@@ -6383,7 +6383,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T14:30:19.625359+00:00"
+    "stats_checked_at": "2026-12-18T20:53:30.127629+00:00"
   },
   "1046472": {
     "id": "1046472",
@@ -7106,8 +7106,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T20:53:29.320194+00:00",
+    "winner": "Noah Lopez",
+    "score": "Mateo Barreiros Reyes 1–2 Noah Lopez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T20:53:29.320260+00:00"
   },
   "1051099": {
     "id": "1051099",
@@ -7159,8 +7164,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T20:53:29.533971+00:00",
+    "winner": "Luna Maria Cinalli",
+    "score": "Luna Maria Cinalli 2–0 Marie Vogt (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T20:53:29.534031+00:00"
   },
   "1051602": {
     "id": "1051602",
@@ -7175,8 +7185,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T20:53:29.801635+00:00",
+    "winner": "Lan Mi",
+    "score": "Lan Mi 2–0 Allegra Korpanec Davies (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T20:53:29.801692+00:00"
   },
   "1051335": {
     "id": "1051335",
