@@ -5737,7 +5737,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T03:26:15.228272+00:00"
+    "stats_checked_at": "2026-12-18T10:00:28.193267+00:00"
   },
   "1039381": {
     "id": "1039381",
@@ -6222,8 +6222,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T10:00:26.457967+00:00",
+    "winner": "Yushan Shao",
+    "score": "Mayuka Aikawa 0–2 Yushan Shao (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:00:26.458028+00:00"
   },
   "1045817": {
     "id": "1045817",
@@ -6254,8 +6259,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T10:00:26.663566+00:00",
+    "winner": "Chia Yi Tsao",
+    "score": "Chia Yi Tsao 2–0 Olga Danilova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:00:26.663621+00:00"
   },
   "1043496": {
     "id": "1043496",
@@ -6409,8 +6419,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T10:00:27.337003+00:00",
+    "winner": "Ali Yazdani",
+    "score": "Ali Yazdani 2–0 Alessandro Bellifemine (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:00:27.337056+00:00"
   },
   "1048104": {
     "id": "1048104",
@@ -6441,8 +6456,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T10:00:27.547121+00:00",
+    "winner": "Iannis Miletich",
+    "score": "Iannis Miletich 2–0 Matthias Ujvary (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:00:27.547171+00:00"
   },
   "1048716": {
     "id": "1048716",
@@ -7115,5 +7135,69 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1055273": {
+    "id": "1055273",
+    "home": "Yuki Naito",
+    "away": "Jia-Jing Lu",
+    "pick": "Yuki Naito",
+    "probability": 0.5927997634206966,
+    "odds": -175,
+    "marketFavorite": "Yuki Naito",
+    "start": "2026-12-18T23:00:00Z",
+    "recorded": "2026-12-18T10:00:25.362018+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1055249": {
+    "id": "1055249",
+    "home": "Valentina Ivanov",
+    "away": "Aoi Ito",
+    "pick": "Aoi Ito",
+    "probability": 0.5937026512884116,
+    "odds": -600,
+    "marketFavorite": "Aoi Ito",
+    "start": "2026-12-18T23:30:00Z",
+    "recorded": "2026-12-18T10:00:25.362018+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1055346": {
+    "id": "1055346",
+    "home": "Oscar Brown",
+    "away": "Chen Dong",
+    "pick": "Oscar Brown",
+    "probability": 0.5108204602822123,
+    "odds": -275,
+    "marketFavorite": "Oscar Brown",
+    "start": "2026-12-19T00:00:00Z",
+    "recorded": "2026-12-18T10:00:25.362018+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1055312": {
+    "id": "1055312",
+    "home": "Isaac Becroft",
+    "away": "Hayden Jones",
+    "pick": "Isaac Becroft",
+    "probability": 0.5970724115509884,
+    "odds": -150,
+    "marketFavorite": "Isaac Becroft",
+    "start": "2026-12-19T00:30:00Z",
+    "recorded": "2026-12-18T10:00:25.362018+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
