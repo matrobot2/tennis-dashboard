@@ -5051,7 +5051,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T15:50:47.542078+00:00"
+    "stats_checked_at": "2026-12-18T22:32:33.744450+00:00"
   },
   "1032127": {
     "id": "1032127",
@@ -5742,7 +5742,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T16:22:26.959935+00:00"
+    "stats_checked_at": "2026-12-18T22:32:34.022238+00:00"
   },
   "1039381": {
     "id": "1039381",
@@ -6811,8 +6811,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T22:32:32.681964+00:00",
+    "winner": "Oriol Roca Batalla",
+    "score": "Oriol Roca Batalla 2–1 Eduardo Ribeiro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T22:32:32.682023+00:00"
   },
   "1050775": {
     "id": "1050775",
