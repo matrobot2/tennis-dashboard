@@ -4933,7 +4933,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T01:16:52.786788+00:00"
+    "stats_checked_at": "2026-12-18T07:30:34.620025+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -6016,8 +6016,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T07:30:34.179149+00:00",
+    "winner": "Yuki Naito",
+    "score": "Yuki Naito 2–1 Astra Sharma (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T07:30:34.179217+00:00"
   },
   "1044903": {
     "id": "1044903",
@@ -6032,8 +6037,13 @@
     "tour": "Challenger",
     "tournament": "ATP Nonthaburi Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T07:30:34.423676+00:00",
+    "winner": "Hiroki Moriya",
+    "score": "Hayato Matsuoka 0–2 Hiroki Moriya (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T07:30:34.423733+00:00"
   },
   "1038550": {
     "id": "1038550",
