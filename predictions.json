@@ -1212,7 +1212,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-18T06:22:12.409113+00:00"
+    "stats_checked_at": "2026-12-18T12:46:33.810275+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -3310,7 +3310,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T06:22:12.208688+00:00"
+    "stats_checked_at": "2026-12-18T12:46:33.517519+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -5597,8 +5597,13 @@
     "tour": "WTA",
     "tournament": "WTA Limoges",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T12:46:33.322056+00:00",
+    "winner": "Greet Minnen",
+    "score": "Lisa Pigato 0–2 Greet Minnen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T12:46:33.322106+00:00"
   },
   "1020819": {
     "id": "1020819",
@@ -6211,8 +6216,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T12:46:32.927164+00:00",
+    "winner": "Giorgio Tabacco",
+    "score": "Giorgio Tabacco 2–1 Daniel Rincon (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T12:46:32.927227+00:00"
   },
   "1046541": {
     "id": "1046541",
@@ -6524,8 +6534,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate, Italy Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T12:46:33.119915+00:00",
+    "winner": "Gabriel Debru",
+    "score": "Gabriel Debru 2–1 Alec Deckers (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T12:46:33.119966+00:00"
   },
   "1048042": {
     "id": "1048042",
