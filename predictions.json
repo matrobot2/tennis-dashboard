@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T22:50:11.390324+00:00"
+    "stats_checked_at": "2026-12-18T05:39:53.386313+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -2092,7 +2092,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T23:15:22.896108+00:00"
+    "stats_checked_at": "2026-12-18T05:39:53.767662+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T22:50:12.321282+00:00"
+    "stats_checked_at": "2026-12-18T05:39:53.577185+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -5995,8 +5995,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T05:39:51.939198+00:00",
+    "winner": "Valentina Ivanov",
+    "score": "Tahlia Kokkinis 0–2 Valentina Ivanov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T05:39:51.939264+00:00"
   },
   "1044922": {
     "id": "1044922",
