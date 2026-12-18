@@ -1599,7 +1599,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T22:19:20.962288+00:00"
+    "stats_checked_at": "2026-12-18T05:02:08.833374+00:00"
   },
   "1029331": {
     "id": "1029331",
@@ -1732,7 +1732,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T22:19:20.562891+00:00"
+    "stats_checked_at": "2026-12-18T05:02:08.429037+00:00"
   },
   "1029636": {
     "id": "1029636",
@@ -2335,7 +2335,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T22:50:10.241727+00:00"
+    "stats_checked_at": "2026-12-18T05:02:09.036567+00:00"
   },
   "1030580": {
     "id": "1030580",
@@ -4573,7 +4573,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-17T22:50:11.192244+00:00"
+    "stats_checked_at": "2026-12-18T05:02:09.265143+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4816,7 +4816,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T22:19:20.765067+00:00"
+    "stats_checked_at": "2026-12-18T05:02:08.634839+00:00"
   },
   "1036680": {
     "id": "1036680",
