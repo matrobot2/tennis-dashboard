@@ -4524,7 +4524,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-18T04:18:58.465211+00:00"
+    "stats_checked_at": "2026-12-18T10:40:41.323950+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -6440,8 +6440,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-18T10:40:40.738246+00:00",
+    "winner": "Giannicola Misasi",
+    "score": "Enrico Baldisserri 0–2 Giannicola Misasi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:40:40.738302+00:00"
   },
   "1048690": {
     "id": "1048690",
@@ -6637,8 +6642,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T10:40:40.956318+00:00",
+    "winner": "Manuel Mazza",
+    "score": "Vuk Radjenovic 1–2 Manuel Mazza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:40:40.956367+00:00"
   },
   "1048482": {
     "id": "1048482",
@@ -6653,8 +6663,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T10:40:41.145754+00:00",
+    "winner": "Oceane Babel",
+    "score": "Anna Snigireva 0–2 Oceane Babel (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T10:40:41.145801+00:00"
   },
   "1048700": {
     "id": "1048700",
