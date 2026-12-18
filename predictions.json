@@ -1212,7 +1212,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-17T23:45:11.691109+00:00"
+    "stats_checked_at": "2026-12-18T06:22:12.409113+00:00"
   },
   "1028163": {
     "id": "1028163",
@@ -2075,7 +2075,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T23:45:11.960689+00:00"
+    "stats_checked_at": "2026-12-18T06:22:12.615831+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -3310,7 +3310,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T23:45:11.405654+00:00"
+    "stats_checked_at": "2026-12-18T06:22:12.208688+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -6309,8 +6309,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T06:22:11.985965+00:00",
+    "winner": "Jiaqi Wang",
+    "score": "Kamonwan Yodpetch 1–2 Jiaqi Wang (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T06:22:11.986029+00:00"
   },
   "1046351": {
     "id": "1046351",
