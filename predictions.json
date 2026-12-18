@@ -4992,7 +4992,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-18T15:50:47.249023+00:00"
+    "stats_checked_at": "2026-12-18T22:03:47.861199+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5922,7 +5922,8 @@
     "tournament": "La Paz Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T22:03:47.232780+00:00"
   },
   "1038342": {
     "id": "1038342",
@@ -6558,7 +6559,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T15:50:46.874346+00:00"
+    "stats_checked_at": "2026-12-18T22:03:47.652439+00:00"
   },
   "1047461": {
     "id": "1047461",
@@ -6826,8 +6827,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz (BOL)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-18T22:03:47.432165+00:00",
+    "winner": "Mateus Alves",
+    "score": "Sergio Luis Hernandez Ramirez 0–2 Mateus Alves (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T22:03:47.432223+00:00"
   },
   "1046080": {
     "id": "1046080",
@@ -7011,8 +7017,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Mogi das Cruzes",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T22:03:47.023952+00:00",
+    "winner": "Leticia Garcia Vidal",
+    "score": "Leticia Garcia Vidal 2–1 Ana Victoria Gobbi Monllau (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T22:03:47.024021+00:00"
   },
   "1051621": {
     "id": "1051621",
@@ -7605,6 +7616,22 @@
     "recorded": "2026-12-18T21:31:30.874760+00:00",
     "tour": "WTA",
     "tournament": "WTA Limoges 125",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1066340": {
+    "id": "1066340",
+    "home": "Juan Pablo Ficovich",
+    "away": "Bruno Fernandez",
+    "pick": "Juan Pablo Ficovich",
+    "probability": 0.6343428611569345,
+    "odds": -450,
+    "marketFavorite": "Juan Pablo Ficovich",
+    "start": "2026-12-19T14:00:00Z",
+    "recorded": "2026-12-18T22:03:45.672368+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger La Paz",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
