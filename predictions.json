@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T11:57:47.513735+00:00"
+    "stats_checked_at": "2026-12-18T18:16:14.217833+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T11:57:47.644439+00:00"
+    "stats_checked_at": "2026-12-18T18:16:14.268337+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -4573,7 +4573,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-18T11:21:01.823473+00:00"
+    "stats_checked_at": "2026-12-18T18:16:14.174286+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4816,7 +4816,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T11:21:00.788178+00:00"
+    "stats_checked_at": "2026-12-18T18:16:14.125081+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -6885,8 +6885,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-18T18:16:13.463995+00:00",
+    "winner": "Gabriele Crivellaro",
+    "score": "Gabriele Crivellaro 2–0 Mattia Nannelli (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T18:16:13.464057+00:00"
   },
   "1046911": {
     "id": "1046911",
