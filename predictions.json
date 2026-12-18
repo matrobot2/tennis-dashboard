@@ -4933,7 +4933,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T13:37:58.686943+00:00"
+    "stats_checked_at": "2026-12-18T19:41:16.789185+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -5905,7 +5905,8 @@
     "tournament": "La Paz Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T19:41:16.376905+00:00"
   },
   "1040924": {
     "id": "1040924",
@@ -6651,9 +6652,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
+    "result": "Win",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T13:37:58.247318+00:00"
+    "stats_checked_at": "2026-12-18T19:41:16.594517+00:00",
+    "winner": "Joanna Garland",
+    "score": "Joanna Garland 2–0 Jessika Ponchet (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T19:41:16.594578+00:00"
   },
   "1048297": {
     "id": "1048297",
