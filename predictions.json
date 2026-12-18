@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T05:39:53.386313+00:00"
+    "stats_checked_at": "2026-12-18T11:57:47.513735+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -2092,7 +2092,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-18T05:39:53.767662+00:00"
+    "stats_checked_at": "2026-12-18T11:57:47.702231+00:00"
   },
   "1030196": {
     "id": "1030196",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T05:39:53.577185+00:00"
+    "stats_checked_at": "2026-12-18T11:57:47.644439+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -6503,8 +6503,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T11:57:47.396734+00:00",
+    "winner": "Nicolas Tepmahc",
+    "score": "Nicolas Tepmahc 2–0 Ferdinand Livet Novkirichka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T11:57:47.396795+00:00"
   },
   "1047623": {
     "id": "1047623",
@@ -6583,8 +6588,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir 2",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T11:57:47.450504+00:00",
+    "winner": "Ryan Peniston",
+    "score": "Tomasz Berkieta 1–2 Ryan Peniston (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T11:57:47.450546+00:00"
   },
   "1048713": {
     "id": "1048713",
