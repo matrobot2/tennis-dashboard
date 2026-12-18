@@ -7143,8 +7143,13 @@
     "tour": "ITF",
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T23:02:57.998259+00:00",
+    "winner": "Ksenia Efremova",
+    "score": "Ksenia Efremova 2–1 Marie Mettraux (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T23:02:57.998326+00:00"
   },
   "1051448": {
     "id": "1051448",
