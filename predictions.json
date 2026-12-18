@@ -2075,7 +2075,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T06:22:12.615831+00:00"
+    "stats_checked_at": "2026-12-18T13:37:58.472181+00:00"
   },
   "1029921": {
     "id": "1029921",
@@ -4933,7 +4933,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T07:30:34.620025+00:00"
+    "stats_checked_at": "2026-12-18T13:37:58.686943+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -6641,7 +6641,8 @@
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T13:37:58.247318+00:00"
   },
   "1048297": {
     "id": "1048297",
@@ -6714,8 +6715,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T13:37:58.059155+00:00",
+    "winner": "Sara Victoria Balan",
+    "score": "Sara Victoria Balan 2–0 Marianna Argyrokastriti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T13:37:58.059242+00:00"
   },
   "1038544": {
     "id": "1038544",
