@@ -5576,8 +5576,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T08:23:18.909661+00:00",
+    "winner": "Victoria Rodriguez",
+    "score": "Victoria Rodriguez 2–0 Ava Rodriguez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T08:23:18.909719+00:00"
   },
   "1040901": {
     "id": "1040901",
@@ -6341,7 +6346,8 @@
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T08:23:17.786559+00:00"
   },
   "1046472": {
     "id": "1046472",
@@ -6356,8 +6362,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T08:23:18.018637+00:00",
+    "winner": "Thasaporn Naklo",
+    "score": "Thasaporn Naklo 2–1 Yuka Matsumoto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T08:23:18.018696+00:00"
   },
   "1046872": {
     "id": "1046872",
