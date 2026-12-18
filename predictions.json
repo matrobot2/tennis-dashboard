@@ -7138,8 +7138,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T20:18:30.933497+00:00",
+    "winner": "Nicolas Kicker",
+    "score": "Pedro Boscardin Dias 1–2 Nicolas Kicker (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T20:18:30.933537+00:00"
   },
   "1051591": {
     "id": "1051591",
