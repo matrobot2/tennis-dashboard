@@ -4992,7 +4992,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-18T09:18:25.984711+00:00"
+    "stats_checked_at": "2026-12-18T15:50:47.249023+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5051,7 +5051,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T09:18:26.148851+00:00"
+    "stats_checked_at": "2026-12-18T15:50:47.542078+00:00"
   },
   "1032127": {
     "id": "1032127",
@@ -6556,7 +6556,8 @@
     "tournament": "WTA Limoges",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T15:50:46.874346+00:00"
   },
   "1047461": {
     "id": "1047461",
