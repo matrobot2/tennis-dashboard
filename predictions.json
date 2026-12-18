@@ -6039,8 +6039,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-18T00:12:38.311775+00:00",
+    "winner": "Isaac Becroft",
+    "score": "Isaac Becroft 2–0 Harrison Satara (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T00:12:38.311844+00:00"
   },
   "1045028": {
     "id": "1045028",
