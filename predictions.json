@@ -4933,7 +4933,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-17T18:39:29.438914+00:00"
+    "stats_checked_at": "2026-12-18T01:16:52.786788+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -5171,8 +5171,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T01:16:52.529583+00:00",
+    "winner": "Pedro Boscardin Dias",
+    "score": "Pedro Boscardin Dias 2–0 Gabriel Schenekenberg (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T01:16:52.529637+00:00"
   },
   "1033480": {
     "id": "1033480",
@@ -5550,8 +5555,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-18T01:16:52.170621+00:00",
+    "winner": "Luna Maria Cinalli",
+    "score": "Luna Maria Cinalli 2–1 Annabelle Xu (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T01:16:52.170693+00:00"
   },
   "1041007": {
     "id": "1041007",
@@ -5863,8 +5873,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-18T01:16:52.353601+00:00",
+    "winner": "Thaisa Grana Pedretti",
+    "score": "Jule Niemeier 0–2 Thaisa Grana Pedretti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-18T01:16:52.353682+00:00"
   },
   "1040923": {
     "id": "1040923",
