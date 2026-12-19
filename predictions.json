@@ -4573,7 +4573,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-19T07:13:56.466019+00:00"
+    "stats_checked_at": "2026-12-19T13:37:17.931336+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4816,7 +4816,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T07:13:56.324468+00:00"
+    "stats_checked_at": "2026-12-19T13:37:17.495039+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -8136,5 +8136,69 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1073460": {
+    "id": "1073460",
+    "home": "Patsy Daughters",
+    "away": "Olivia Center",
+    "pick": "Olivia Center",
+    "probability": 0.6675078596126581,
+    "odds": -200,
+    "marketFavorite": "Olivia Center",
+    "start": "2026-12-19T22:30:00Z",
+    "recorded": "2026-12-19T13:37:16.501422+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Newport Beach USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1069381": {
+    "id": "1069381",
+    "home": "Omar Jasika",
+    "away": "Enzo Aguiard",
+    "pick": "Enzo Aguiard",
+    "probability": 0.6623264215231839,
+    "odds": 150,
+    "marketFavorite": "Omar Jasika",
+    "start": "2026-12-19T23:00:00Z",
+    "recorded": "2026-12-19T13:37:16.501422+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Craigieburn AUS",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1069380": {
+    "id": "1069380",
+    "home": "Stefan Vujic",
+    "away": "Pavle Marinkov",
+    "pick": "Pavle Marinkov",
+    "probability": 0.6898091658035377,
+    "odds": -150,
+    "marketFavorite": "Pavle Marinkov",
+    "start": "2026-12-20T01:15:00Z",
+    "recorded": "2026-12-19T13:37:16.501422+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Craigieburn AUS",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1076050": {
+    "id": "1076050",
+    "home": "Vignesh Gogineni",
+    "away": "Maximilian Marterer",
+    "pick": "Maximilian Marterer",
+    "probability": 0.6159321938877558,
+    "odds": -380,
+    "marketFavorite": "Maximilian Marterer",
+    "start": "2026-12-20T02:00:00Z",
+    "recorded": "2026-12-19T13:37:16.501422+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Singapore",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
