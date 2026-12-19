@@ -8059,5 +8059,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1071305": {
+    "id": "1071305",
+    "home": "Yuki Naito",
+    "away": "Aoi Ito",
+    "pick": "Aoi Ito",
+    "probability": 0.5015398489126598,
+    "odds": -215,
+    "marketFavorite": "Aoi Ito",
+    "start": "2026-12-19T22:00:00Z",
+    "recorded": "2026-12-19T08:36:45.564155+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
