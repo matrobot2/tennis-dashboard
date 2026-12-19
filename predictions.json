@@ -7979,8 +7979,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Mogi das Cruzes",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T17:43:53.649578+00:00",
+    "winner": "Josefina Estevez",
+    "score": "Josefina Estevez 2–1 Ana Candiotto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T17:43:53.649666+00:00"
   },
   "1064037": {
     "id": "1064037",
