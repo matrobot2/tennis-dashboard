@@ -7628,8 +7628,13 @@
     "tour": "WTA",
     "tournament": "WTA 125K Limoges, France Women Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T19:31:44.720789+00:00",
+    "winner": "Joanna Garland",
+    "score": "Joanna Garland 2–0 Greet Minnen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T19:31:44.720846+00:00"
   },
   "1060431": {
     "id": "1060431",
@@ -8005,8 +8010,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T19:31:44.521960+00:00",
+    "winner": "Noah Lopez",
+    "score": "Noah Lopez 2–0 Gabriele Crivellaro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T19:31:44.522027+00:00"
   },
   "1065941": {
     "id": "1065941",
