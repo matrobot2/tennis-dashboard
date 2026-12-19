@@ -4524,7 +4524,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-19T12:14:29.975222+00:00"
+    "stats_checked_at": "2026-12-19T18:54:31.265112+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -7963,8 +7963,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T18:54:30.685268+00:00",
+    "winner": "Alexander Weis",
+    "score": "Garrett Johns 1–3 Alexander Weis (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T18:54:30.685336+00:00"
   },
   "1067749": {
     "id": "1067749",
@@ -8032,8 +8037,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T18:54:30.872473+00:00",
+    "winner": "Ana Sofia Sanchez",
+    "score": "Ana Sofia Sanchez 2–0 Lan Mi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T18:54:30.872532+00:00"
   },
   "1066218": {
     "id": "1066218",
@@ -8048,8 +8058,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T18:54:31.073728+00:00",
+    "winner": "Gabriela Ce",
+    "score": "Luna Maria Cinalli 0–2 Gabriela Ce (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T18:54:31.073801+00:00"
   },
   "1066510": {
     "id": "1066510",
@@ -8258,5 +8273,69 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1086847": {
+    "id": "1086847",
+    "home": "Filip Cristian Jianu",
+    "away": "Iannis Miletich",
+    "pick": "Filip Cristian Jianu",
+    "probability": 0.811596077855748,
+    "odds": -350,
+    "marketFavorite": "Filip Cristian Jianu",
+    "start": "2026-12-20T08:00:00Z",
+    "recorded": "2026-12-19T18:54:29.787995+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1088526": {
+    "id": "1088526",
+    "home": "Maria Sara Popa",
+    "away": "Oceane Babel",
+    "pick": "Maria Sara Popa",
+    "probability": 0.5783563814201972,
+    "odds": -165,
+    "marketFavorite": "Maria Sara Popa",
+    "start": "2026-12-20T08:00:00Z",
+    "recorded": "2026-12-19T18:54:29.787995+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1085473": {
+    "id": "1085473",
+    "home": "Matilde Paoletti",
+    "away": "Gala Ivanovic",
+    "pick": "Matilde Paoletti",
+    "probability": 0.6777743395677677,
+    "odds": -600,
+    "marketFavorite": "Matilde Paoletti",
+    "start": "2026-12-20T09:00:00Z",
+    "recorded": "2026-12-19T18:54:29.787995+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1089761": {
+    "id": "1089761",
+    "home": "Svyatoslav Gulin",
+    "away": "Giorgio Tabacco",
+    "pick": "Svyatoslav Gulin",
+    "probability": 0.702026083880232,
+    "odds": -165,
+    "marketFavorite": "Svyatoslav Gulin",
+    "start": "2026-12-20T09:00:00Z",
+    "recorded": "2026-12-19T18:54:29.787995+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Guanzate",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
