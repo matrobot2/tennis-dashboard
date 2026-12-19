@@ -5742,7 +5742,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T22:32:34.022238+00:00"
+    "stats_checked_at": "2026-12-19T05:10:31.779638+00:00"
   },
   "1039381": {
     "id": "1039381",
@@ -7370,8 +7370,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T05:10:31.643411+00:00",
+    "winner": "Isaac Becroft",
+    "score": "Isaac Becroft 3–1 Hayden Jones (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T05:10:31.643468+00:00"
   },
   "1053353": {
     "id": "1053353",
