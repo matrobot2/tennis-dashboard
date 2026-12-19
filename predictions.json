@@ -5051,7 +5051,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T17:15:02.289380+00:00"
+    "stats_checked_at": "2026-12-19T23:24:41.544733+00:00"
   },
   "1032127": {
     "id": "1032127",
@@ -5742,7 +5742,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T17:15:02.430685+00:00"
+    "stats_checked_at": "2026-12-19T23:24:43.101704+00:00"
   },
   "1039381": {
     "id": "1039381",
@@ -7714,7 +7714,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T17:15:02.141827+00:00"
+    "stats_checked_at": "2026-12-19T23:24:41.369361+00:00"
   },
   "1066340": {
     "id": "1066340",
@@ -8423,6 +8423,38 @@
     "recorded": "2026-12-19T22:27:36.828250+00:00",
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1098322": {
+    "id": "1098322",
+    "home": "Oriol Roca Batalla",
+    "away": "Nicolas Kicker",
+    "pick": "Oriol Roca Batalla",
+    "probability": 0.6884279487671702,
+    "odds": -225,
+    "marketFavorite": "Oriol Roca Batalla",
+    "start": "2026-12-20T14:00:00Z",
+    "recorded": "2026-12-19T23:24:40.558116+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1098218": {
+    "id": "1098218",
+    "home": "Mateus Alves",
+    "away": "Juan Pablo Ficovich",
+    "pick": "Mateus Alves",
+    "probability": 0.5084468053662033,
+    "odds": -120,
+    "marketFavorite": "Mateus Alves",
+    "start": "2026-12-20T16:00:00Z",
+    "recorded": "2026-12-19T23:24:40.558116+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
