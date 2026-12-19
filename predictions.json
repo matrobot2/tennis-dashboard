@@ -7528,8 +7528,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T13:00:13.986202+00:00",
+    "winner": "Ryan Peniston",
+    "score": "Nicolas Tepmahc 0–2 Ryan Peniston (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T13:00:13.986260+00:00"
   },
   "1060118": {
     "id": "1060118",
@@ -7650,8 +7655,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T13:00:14.030616+00:00",
+    "winner": "Maria Sara Popa",
+    "score": "Maria Sara Popa 2–0 Sara Victoria Balan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T13:00:14.030665+00:00"
   },
   "1061902": {
     "id": "1061902",
@@ -7666,8 +7676,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T13:00:13.903475+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Marie Villet 0–2 Gala Ivanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T13:00:13.903565+00:00"
   },
   "1062754": {
     "id": "1062754",
@@ -7810,8 +7825,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-19T13:00:13.472382+00:00",
+    "winner": "Matilde Paoletti",
+    "score": "Sarah Boussaffir 0–2 Matilde Paoletti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T13:00:13.472451+00:00"
   },
   "1061140": {
     "id": "1061140",
