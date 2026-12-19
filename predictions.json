@@ -979,7 +979,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T00:50:07.190035+00:00"
+    "stats_checked_at": "2026-12-19T07:13:56.636424+00:00"
   },
   "1025458": {
     "id": "1025458",
@@ -3606,7 +3606,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T00:50:07.389774+00:00"
+    "stats_checked_at": "2026-12-19T07:13:56.792374+00:00"
   },
   "1030236": {
     "id": "1030236",
@@ -4573,7 +4573,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-19T00:50:01.224747+00:00"
+    "stats_checked_at": "2026-12-19T07:13:56.466019+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4816,7 +4816,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T00:50:00.909605+00:00"
+    "stats_checked_at": "2026-12-19T07:13:56.324468+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -7460,8 +7460,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T07:13:56.187159+00:00",
+    "winner": "Patcharin Cheapchandej",
+    "score": "Patcharin Cheapchandej 2–1 Jiaqi Wang (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T07:13:56.187224+00:00"
   },
   "1056761": {
     "id": "1056761",
