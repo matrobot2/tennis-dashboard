@@ -6384,7 +6384,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T16:15:02.440351+00:00"
+    "stats_checked_at": "2026-12-19T22:27:37.674583+00:00"
   },
   "1046472": {
     "id": "1046472",
@@ -8375,6 +8375,54 @@
     "recorded": "2026-12-19T19:58:19.400093+00:00",
     "tour": "WTA",
     "tournament": "WTA Limoges 125K Series",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1075679": {
+    "id": "1075679",
+    "home": "Isaac Becroft",
+    "away": "Chen Dong",
+    "pick": "Isaac Becroft",
+    "probability": 0.5410516997570084,
+    "odds": -650,
+    "marketFavorite": "Isaac Becroft",
+    "start": "2026-12-19T23:17:00Z",
+    "recorded": "2026-12-19T22:27:36.828250+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1078535": {
+    "id": "1078535",
+    "home": "Hiroki Moriya",
+    "away": "Marat Sharipov",
+    "pick": "Marat Sharipov",
+    "probability": 0.6651657481661418,
+    "odds": -575,
+    "marketFavorite": "Marat Sharipov",
+    "start": "2026-12-20T04:00:00Z",
+    "recorded": "2026-12-19T22:27:36.828250+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1085245": {
+    "id": "1085245",
+    "home": "Lorenzo Carboni",
+    "away": "Cesar Bouchelaghem",
+    "pick": "Lorenzo Carboni",
+    "probability": 0.576713106476957,
+    "odds": -110,
+    "marketFavorite": "Cesar Bouchelaghem",
+    "start": "2026-12-20T09:00:00Z",
+    "recorded": "2026-12-19T22:27:36.828250+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
