@@ -4524,7 +4524,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-19T05:50:05.003053+00:00"
+    "stats_checked_at": "2026-12-19T12:14:29.975222+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -7544,8 +7544,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T12:14:29.851089+00:00",
+    "winner": "Cesar Bouchelaghem",
+    "score": "Kasra Rahmani 0–2 Cesar Bouchelaghem (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T12:14:29.851145+00:00"
   },
   "1061878": {
     "id": "1061878",
@@ -7560,8 +7565,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T12:14:29.713733+00:00",
+    "winner": "Lorenzo Carboni",
+    "score": "Lorenzo Carboni 2–0 Luca Potenza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T12:14:29.713791+00:00"
   },
   "1058528": {
     "id": "1058528",
