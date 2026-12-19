@@ -8031,8 +8031,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-19T20:58:55.208019+00:00",
+    "winner": "Juan Ignacio Gallego",
+    "score": "Vito Antonio Darderi 2–3 Juan Ignacio Gallego (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T20:58:55.208092+00:00"
   },
   "1066001": {
     "id": "1066001",
