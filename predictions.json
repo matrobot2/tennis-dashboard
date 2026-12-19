@@ -3310,7 +3310,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T01:41:21.434527+00:00"
+    "stats_checked_at": "2026-12-19T07:56:31.512583+00:00"
   },
   "1031604": {
     "id": "1031604",
@@ -4933,7 +4933,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T01:41:22.502122+00:00"
+    "stats_checked_at": "2026-12-19T07:56:31.934479+00:00"
   },
   "1038202": {
     "id": "1038202",
@@ -5906,7 +5906,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T01:41:22.430623+00:00"
+    "stats_checked_at": "2026-12-19T07:56:31.730469+00:00"
   },
   "1040924": {
     "id": "1040924",
@@ -7979,5 +7979,85 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1066510": {
+    "id": "1066510",
+    "home": "Oriol Roca Batalla",
+    "away": "Alvaro Guillen Meza",
+    "pick": "Oriol Roca Batalla",
+    "probability": 0.5757572578294478,
+    "odds": -250,
+    "marketFavorite": "Oriol Roca Batalla",
+    "start": "2026-12-19T15:10:00Z",
+    "recorded": "2026-12-19T07:56:30.651855+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1068283": {
+    "id": "1068283",
+    "home": "Miriana Tona",
+    "away": "Sol Ailin Larraya Guidi",
+    "pick": "Miriana Tona",
+    "probability": 0.6371821736614656,
+    "odds": -330,
+    "marketFavorite": "Miriana Tona",
+    "start": "2026-12-19T15:30:00Z",
+    "recorded": "2026-12-19T07:56:30.651855+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Mogi das Cruzes",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1067279": {
+    "id": "1067279",
+    "home": "Ilya Snitari",
+    "away": "Noah Johnston",
+    "pick": "Ilya Snitari",
+    "probability": 0.6481536914996954,
+    "odds": -275,
+    "marketFavorite": "Ilya Snitari",
+    "start": "2026-12-19T16:00:00Z",
+    "recorded": "2026-12-19T07:56:30.651855+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Tennis Series USA - Nashville",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1070213": {
+    "id": "1070213",
+    "home": "Maria Sholokhova",
+    "away": "Mia Yamakita",
+    "pick": "Maria Sholokhova",
+    "probability": 0.7904359876395185,
+    "odds": -2000,
+    "marketFavorite": "Maria Sholokhova",
+    "start": "2026-12-19T16:00:00Z",
+    "recorded": "2026-12-19T07:56:30.651855+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women College Grove USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1067132": {
+    "id": "1067132",
+    "home": "Yerassyl Yerdilda",
+    "away": "Kanan Gasimov",
+    "pick": "Yerassyl Yerdilda",
+    "probability": 0.5264406494856376,
+    "odds": 110,
+    "marketFavorite": "Kanan Gasimov",
+    "start": "2026-12-19T19:00:00Z",
+    "recorded": "2026-12-19T07:56:30.651855+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women College Grove USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
