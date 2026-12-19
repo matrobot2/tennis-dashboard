@@ -8099,8 +8099,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Blumenau, Brazil Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T21:58:21.386833+00:00",
+    "winner": "Oriol Roca Batalla",
+    "score": "Oriol Roca Batalla 3–1 Alvaro Guillen Meza (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T21:58:21.386898+00:00"
   },
   "1068283": {
     "id": "1068283",
