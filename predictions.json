@@ -4992,7 +4992,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-19T10:46:34.474444+00:00"
+    "stats_checked_at": "2026-12-19T16:51:04.613642+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5923,7 +5923,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-19T10:46:34.209180+00:00"
+    "stats_checked_at": "2026-12-19T16:51:03.783634+00:00"
   },
   "1038342": {
     "id": "1038342",
@@ -6559,7 +6559,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T10:46:34.343824+00:00"
+    "stats_checked_at": "2026-12-19T16:51:04.358673+00:00"
   },
   "1047461": {
     "id": "1047461",
@@ -7920,8 +7920,13 @@
     "tour": "ITF",
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T16:51:03.220814+00:00",
+    "winner": "Sofia Johnson",
+    "score": "Sofia Johnson 2–0 Thaisa Grana Pedretti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T16:51:03.220882+00:00"
   },
   "1065168": {
     "id": "1065168",
@@ -7936,8 +7941,13 @@
     "tour": "ITF",
     "tournament": "ITF W50 Punta Cana",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T16:51:03.453849+00:00",
+    "winner": "Ksenia Efremova",
+    "score": "Ksenia Efremova 2–0 Daria Egorova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T16:51:03.453927+00:00"
   },
   "1066169": {
     "id": "1066169",
