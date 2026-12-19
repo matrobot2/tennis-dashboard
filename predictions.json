@@ -7729,8 +7729,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T21:26:57.098125+00:00",
+    "winner": "Juan Pablo Ficovich",
+    "score": "Juan Pablo Ficovich 2–1 Bruno Fernandez (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T21:26:57.098192+00:00"
   },
   "1057670": {
     "id": "1057670",
