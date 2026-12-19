@@ -7591,8 +7591,13 @@
     "tour": "Challenger",
     "tournament": "ATP Guanzate Challenger",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T14:46:57.041589+00:00",
+    "winner": "Giorgio Tabacco",
+    "score": "Giorgio Tabacco 2–1 Gabriel Debru (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T14:46:57.041659+00:00"
   },
   "1060695": {
     "id": "1060695",
