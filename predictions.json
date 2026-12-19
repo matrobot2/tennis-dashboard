@@ -4524,7 +4524,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-18T23:28:16.461939+00:00"
+    "stats_checked_at": "2026-12-19T05:50:05.003053+00:00"
   },
   "1037020": {
     "id": "1037020",
@@ -7439,8 +7439,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-19T05:50:04.703320+00:00",
+    "winner": "Vignesh Gogineni",
+    "score": "Yuichiro Inui 0–2 Vignesh Gogineni (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T05:50:04.703382+00:00"
   },
   "1057878": {
     "id": "1057878",
