@@ -7423,8 +7423,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T09:10:37.147437+00:00",
+    "winner": "Yushan Shao",
+    "score": "Yushan Shao 2–0 Cheuk Ying Shek (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T09:10:37.147510+00:00"
   },
   "1057067": {
     "id": "1057067",
@@ -7481,8 +7486,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Singapore",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-19T09:10:37.353589+00:00",
+    "winner": "Maximilian Marterer",
+    "score": "Maximilian Marterer 2–1 Pierre Yves Bailly (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T09:10:37.353649+00:00"
   },
   "1057898": {
     "id": "1057898",
@@ -7497,8 +7507,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T09:10:37.566046+00:00",
+    "winner": "Hiroki Moriya",
+    "score": "Ognjen Milic 0–2 Hiroki Moriya (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T09:10:37.566103+00:00"
   },
   "1058198": {
     "id": "1058198",
@@ -8072,6 +8087,22 @@
     "recorded": "2026-12-19T08:36:45.564155+00:00",
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1076905": {
+    "id": "1076905",
+    "home": "Thasaporn Naklo",
+    "away": "Patcharin Cheapchandej",
+    "pick": "Patcharin Cheapchandej",
+    "probability": 0.7633948365043741,
+    "odds": -120,
+    "marketFavorite": "Patcharin Cheapchandej",
+    "start": "2026-12-20T03:00:00Z",
+    "recorded": "2026-12-19T09:10:36.165219+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
