@@ -6384,7 +6384,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-18T20:53:30.127629+00:00"
+    "stats_checked_at": "2026-12-19T03:12:25.562100+00:00"
   },
   "1046472": {
     "id": "1046472",
@@ -7307,8 +7307,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T03:12:24.547264+00:00",
+    "winner": "Yuki Naito",
+    "score": "Yuki Naito 2–0 Jia-Jing Lu (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T03:12:24.547331+00:00"
   },
   "1055249": {
     "id": "1055249",
@@ -7323,8 +7328,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tauranga",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-19T03:12:25.330192+00:00",
+    "winner": "Aoi Ito",
+    "score": "Valentina Ivanov 0–2 Aoi Ito (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-19T03:12:25.330252+00:00"
   },
   "1055346": {
     "id": "1055346",
