@@ -4573,7 +4573,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-19T13:37:17.931336+00:00"
+    "stats_checked_at": "2026-12-19T19:58:20.102348+00:00"
   },
   "1033854": {
     "id": "1033854",
@@ -4816,7 +4816,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T13:37:17.495039+00:00"
+    "stats_checked_at": "2026-12-19T19:58:20.035290+00:00"
   },
   "1036680": {
     "id": "1036680",
@@ -8344,6 +8344,22 @@
     "recorded": "2026-12-19T18:54:29.787995+00:00",
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1098075": {
+    "id": "1098075",
+    "home": "Ekaterina Alexandrova",
+    "away": "Joanna Garland",
+    "pick": "Ekaterina Alexandrova",
+    "probability": 0.5307438515214656,
+    "odds": -271,
+    "marketFavorite": "Ekaterina Alexandrova",
+    "start": "2026-12-20T10:00:00Z",
+    "recorded": "2026-12-19T19:58:19.400093+00:00",
+    "tour": "WTA",
+    "tournament": "WTA Limoges 125K Series",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
