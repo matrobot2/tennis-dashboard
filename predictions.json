@@ -4992,7 +4992,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-19T22:57:45.445588+00:00"
+    "stats_checked_at": "2026-12-20T05:09:10.521427+00:00"
   },
   "1039097": {
     "id": "1039097",
@@ -5923,7 +5923,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-19T22:57:45.221179+00:00"
+    "stats_checked_at": "2026-12-20T05:09:09.066422+00:00"
   },
   "1038342": {
     "id": "1038342",
@@ -6384,7 +6384,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T22:27:37.674583+00:00"
+    "stats_checked_at": "2026-12-20T05:09:08.867976+00:00"
   },
   "1046472": {
     "id": "1046472",
@@ -6559,7 +6559,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-19T22:57:45.271497+00:00"
+    "stats_checked_at": "2026-12-20T05:09:10.243393+00:00"
   },
   "1047461": {
     "id": "1047461",
@@ -8708,5 +8708,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1098361": {
+    "id": "1098361",
+    "home": "Ezekiel Clark",
+    "away": "Yerassyl Yerdilda",
+    "pick": "Yerassyl Yerdilda",
+    "probability": 0.5685425496201661,
+    "odds": 225,
+    "marketFavorite": "Ezekiel Clark",
+    "start": "2026-12-20T16:10:00Z",
+    "recorded": "2026-12-20T05:09:07.878905+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women College Grove USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
