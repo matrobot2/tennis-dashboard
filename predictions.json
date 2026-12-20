@@ -8676,5 +8676,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1098273": {
+    "id": "1098273",
+    "home": "Maria Sholokhova",
+    "away": "Nada Fouad",
+    "pick": "Maria Sholokhova",
+    "probability": 0.5322059316526484,
+    "odds": -2000,
+    "marketFavorite": "Maria Sholokhova",
+    "start": "2026-12-20T15:00:00Z",
+    "recorded": "2026-12-20T04:23:36.912032+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women College Grove USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1098357": {
+    "id": "1098357",
+    "home": "Ilya Snitari",
+    "away": "Igor Kudriashov",
+    "pick": "Igor Kudriashov",
+    "probability": 0.5155230679666178,
+    "odds": -125,
+    "marketFavorite": "Igor Kudriashov",
+    "start": "2026-12-20T15:00:00Z",
+    "recorded": "2026-12-20T04:23:36.912032+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women College Grove USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
