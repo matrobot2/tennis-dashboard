@@ -8517,8 +8517,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger La Paz 2, Bolivia Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T19:17:06.848988+00:00",
+    "winner": "Juan Pablo Ficovich",
+    "score": "Mateus Alves 1–2 Juan Pablo Ficovich (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T19:17:06.849059+00:00"
   },
   "1078625": {
     "id": "1078625",
