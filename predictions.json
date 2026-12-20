@@ -8724,8 +8724,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Lima",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T20:22:53.059269+00:00",
+    "winner": "Gabriela Ce",
+    "score": "Ana Sofia Sanchez 0–2 Gabriela Ce (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T20:22:53.059327+00:00"
   },
   "1098157": {
     "id": "1098157",
