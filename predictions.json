@@ -8295,8 +8295,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Qual. Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-20T10:15:37.713953+00:00",
+    "winner": "Karl Kazuma Lee",
+    "score": "Karl Kazuma Lee 2–0 Hiroki Sakagawa (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T10:15:37.714026+00:00"
   },
   "1085260": {
     "id": "1085260",
