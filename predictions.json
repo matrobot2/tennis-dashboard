@@ -8348,8 +8348,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T11:46:32.059069+00:00",
+    "winner": "Maria Sara Popa",
+    "score": "Maria Sara Popa 2–0 Oceane Babel (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T11:46:32.059137+00:00"
   },
   "1085473": {
     "id": "1085473",
