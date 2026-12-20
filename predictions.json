@@ -8744,5 +8744,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1098898": {
+    "id": "1098898",
+    "home": "Jessica Bernales",
+    "away": "Olivia Center",
+    "pick": "Jessica Bernales",
+    "probability": 0.5560330699055542,
+    "odds": 100,
+    "marketFavorite": "Olivia Center",
+    "start": "2026-12-20T18:00:00Z",
+    "recorded": "2026-12-20T10:47:56.228006+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Newport Beach USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
