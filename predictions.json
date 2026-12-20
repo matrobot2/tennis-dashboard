@@ -5906,7 +5906,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-20T15:23:00.444644+00:00"
+    "stats_checked_at": "2026-12-20T22:02:05.073118+00:00"
   },
   "1040924": {
     "id": "1040924",
@@ -8923,5 +8923,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1100305": {
+    "id": "1100305",
+    "home": "Sara Borkop",
+    "away": "Alessia Popescu",
+    "pick": "Alessia Popescu",
+    "probability": 0.5556067161284775,
+    "odds": -150,
+    "marketFavorite": "Alessia Popescu",
+    "start": "2026-12-20T23:00:00Z",
+    "recorded": "2026-12-20T22:02:01.868364+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
