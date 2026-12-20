@@ -8205,8 +8205,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Hua Hin",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T07:14:41.403641+00:00",
+    "winner": "Thasaporn Naklo",
+    "score": "Thasaporn Naklo 2–0 Patcharin Cheapchandej (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T07:14:41.403706+00:00"
   },
   "1073460": {
     "id": "1073460",
@@ -8423,8 +8428,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T07:14:41.598145+00:00",
+    "winner": "Marat Sharipov",
+    "score": "Hiroki Moriya 1–2 Marat Sharipov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T07:14:41.598193+00:00"
   },
   "1085245": {
     "id": "1085245",
