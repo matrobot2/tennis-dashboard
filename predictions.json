@@ -8374,8 +8374,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-20T13:04:31.124616+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Matilde Paoletti 0–2 Gala Ivanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T13:04:31.124679+00:00"
   },
   "1089761": {
     "id": "1089761",
