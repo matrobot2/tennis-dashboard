@@ -8395,8 +8395,13 @@
     "tour": "Challenger",
     "tournament": "ATP Challenger Guanzate",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T13:52:14.621013+00:00",
+    "winner": "Giorgio Tabacco",
+    "score": "Svyatoslav Gulin 2–3 Giorgio Tabacco (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T13:52:14.621079+00:00"
   },
   "1098075": {
     "id": "1098075",
@@ -8469,8 +8474,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T13:52:15.546514+00:00",
+    "winner": "Lorenzo Carboni",
+    "score": "Lorenzo Carboni 2–1 Cesar Bouchelaghem (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T13:52:15.546571+00:00"
   },
   "1098322": {
     "id": "1098322",
