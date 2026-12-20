@@ -5742,7 +5742,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-20T05:49:03.433014+00:00"
+    "stats_checked_at": "2026-12-20T12:14:08.168601+00:00"
   },
   "1039381": {
     "id": "1039381",
@@ -7714,7 +7714,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-20T05:49:02.817504+00:00"
+    "stats_checked_at": "2026-12-20T12:14:07.988132+00:00"
   },
   "1066340": {
     "id": "1066340",
@@ -8332,8 +8332,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-20T12:14:07.800595+00:00",
+    "winner": "Filip Cristian Jianu",
+    "score": "Filip Cristian Jianu 2–1 Iannis Miletich (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-20T12:14:07.800665+00:00"
   },
   "1088526": {
     "id": "1088526",
