@@ -5923,7 +5923,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-21T07:40:46.229881+00:00"
+    "stats_checked_at": "2026-12-21T14:18:53.076620+00:00"
   },
   "1038342": {
     "id": "1038342",
@@ -8851,8 +8851,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-21T14:18:51.458684+00:00",
+    "winner": "Yuka Matsumoto",
+    "score": "Akanksha Dileep Nitture 1–2 Yuka Matsumoto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-21T14:18:51.458734+00:00"
   },
   "1099836": {
     "id": "1099836",
@@ -8868,7 +8873,8 @@
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-21T14:18:51.571935+00:00"
   },
   "1099651": {
     "id": "1099651",
@@ -8883,8 +8889,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-21T14:18:51.696495+00:00",
+    "winner": "Hiroko Kuwata",
+    "score": "Sevil Yuldasheva 0–2 Hiroko Kuwata (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-21T14:18:51.696532+00:00"
   },
   "1099798": {
     "id": "1099798",
@@ -8900,7 +8911,8 @@
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-21T14:18:51.826477+00:00"
   },
   "1100179": {
     "id": "1100179",
