@@ -8316,8 +8316,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Bali INA Q",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-21T09:40:22.786726+00:00",
+    "winner": "Riku Takahata",
+    "score": "Riku Takahata 2–0 Lucky Candra Kurniawan (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-21T09:40:22.786790+00:00"
   },
   "1086847": {
     "id": "1086847",
@@ -8825,8 +8830,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Bali INA Q",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-21T09:40:22.983926+00:00",
+    "winner": "Yu Tanaka",
+    "score": "Alexander Chang 0–2 Yu Tanaka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-21T09:40:22.983978+00:00"
   },
   "1099660": {
     "id": "1099660",
@@ -8939,5 +8949,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1100745": {
+    "id": "1100745",
+    "home": "Miguel Avendano Cadena",
+    "away": "Stijn Paardekooper",
+    "pick": "Stijn Paardekooper",
+    "probability": 0.5297831767093522,
+    "odds": -200,
+    "marketFavorite": "Stijn Paardekooper",
+    "start": "2026-12-21T10:30:00Z",
+    "recorded": "2026-12-21T09:40:21.827900+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1100748": {
+    "id": "1100748",
+    "home": "Victoria Borodulina",
+    "away": "Alessia Popescu",
+    "pick": "Victoria Borodulina",
+    "probability": 0.5072382461855796,
+    "odds": -165,
+    "marketFavorite": "Victoria Borodulina",
+    "start": "2026-12-21T13:30:00Z",
+    "recorded": "2026-12-21T09:40:21.827900+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Carvoeiro PRT",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
