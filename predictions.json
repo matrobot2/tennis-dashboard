@@ -9326,7 +9326,8 @@
     "tournament": "ITF Men - Antalya (TUR) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-22T13:35:06.458821+00:00"
   },
   "1101647": {
     "id": "1101647",
@@ -9341,8 +9342,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-22T13:35:06.572444+00:00",
+    "winner": "Alexander Wagner",
+    "score": "Alexander Wagner 2–0 Evangelos Kypriotis (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T13:35:06.572467+00:00"
   },
   "1101781": {
     "id": "1101781",
@@ -9389,8 +9395,13 @@
     "tour": "ITF",
     "tournament": "ITF Women - Monastir (TUN) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-22T13:35:06.256353+00:00",
+    "winner": "Eva Zabolotnaia",
+    "score": "Alexia Lavinia Puiac 1–2 Eva Zabolotnaia (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T13:35:06.256408+00:00"
   },
   "1101802": {
     "id": "1101802",
