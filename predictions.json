@@ -9199,8 +9199,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-22T05:48:45.662617+00:00",
+    "winner": "Kriish Tyagi",
+    "score": "Yuto Oki 1–2 Kriish Tyagi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T05:48:45.662683+00:00"
   },
   "1101410": {
     "id": "1101410",
