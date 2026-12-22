@@ -10038,5 +10038,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1104153": {
+    "id": "1104153",
+    "home": "Thomas Drayton",
+    "away": "Michael Shaw",
+    "pick": "Thomas Drayton",
+    "probability": 0.5980137657693436,
+    "odds": 120,
+    "marketFavorite": "Michael Shaw",
+    "start": "2026-12-23T10:15:00Z",
+    "recorded": "2026-12-22T23:18:21.471157+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Loughborough GBR",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1104009": {
+    "id": "1104009",
+    "home": "Sean Hodkin",
+    "away": "Phoenix Weir",
+    "pick": "Phoenix Weir",
+    "probability": 0.5084899664521774,
+    "odds": -120,
+    "marketFavorite": "Phoenix Weir",
+    "start": "2026-12-23T11:30:00Z",
+    "recorded": "2026-12-22T23:18:21.471157+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Loughborough GBR",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
