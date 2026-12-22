@@ -9862,5 +9862,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1103557": {
+    "id": "1103557",
+    "home": "Eda Numanoglu",
+    "away": "Doga Turkmen",
+    "pick": "Eda Numanoglu",
+    "probability": 0.5915207590034574,
+    "odds": 425,
+    "marketFavorite": "Doga Turkmen",
+    "start": "2026-12-23T07:30:00Z",
+    "recorded": "2026-12-22T17:29:01.722865+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Türkiye",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
