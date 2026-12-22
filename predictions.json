@@ -8874,7 +8874,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-22T02:24:27.939334+00:00"
+    "stats_checked_at": "2026-12-22T08:35:27.694056+00:00"
   },
   "1099651": {
     "id": "1099651",
@@ -8912,7 +8912,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-22T02:24:28.002669+00:00"
+    "stats_checked_at": "2026-12-22T08:35:27.866703+00:00"
   },
   "1100179": {
     "id": "1100179",
@@ -9257,8 +9257,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-22T08:35:27.519039+00:00",
+    "winner": "Maiko Uchijima",
+    "score": "Maiko Uchijima 2–0 Madhurima Sawant (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T08:35:27.519106+00:00"
   },
   "1101656": {
     "id": "1101656",
