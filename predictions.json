@@ -8423,7 +8423,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-22T01:27:19.894476+00:00"
+    "stats_checked_at": "2026-12-22T07:43:39.924685+00:00"
   },
   "1075679": {
     "id": "1075679",
@@ -9220,8 +9220,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-22T07:43:39.874570+00:00",
+    "winner": "Reina Goto",
+    "score": "Sandeepti Singh Rao 0–2 Reina Goto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T07:43:39.874624+00:00"
   },
   "1101411": {
     "id": "1101411",
@@ -9462,5 +9467,69 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1101247": {
+    "id": "1101247",
+    "home": "Arthur Weber",
+    "away": "Pierre Delage",
+    "pick": "Arthur Weber",
+    "probability": 0.5894049112654103,
+    "odds": -350,
+    "marketFavorite": "Arthur Weber",
+    "start": "2026-12-23T00:30:00Z",
+    "recorded": "2026-12-22T07:43:39.433330+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Indonesia",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1101614": {
+    "id": "1101614",
+    "home": "Pawit Sornlaksup",
+    "away": "Aaron Funk",
+    "pick": "Pawit Sornlaksup",
+    "probability": 0.6264297005705548,
+    "odds": -135,
+    "marketFavorite": "Pawit Sornlaksup",
+    "start": "2026-12-23T00:30:00Z",
+    "recorded": "2026-12-22T07:43:39.433330+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Indonesia",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1101248": {
+    "id": "1101248",
+    "home": "Florent Bax",
+    "away": "Sam Ryan Ziegann",
+    "pick": "Florent Bax",
+    "probability": 0.8573960716354918,
+    "odds": -900,
+    "marketFavorite": "Florent Bax",
+    "start": "2026-12-23T01:30:00Z",
+    "recorded": "2026-12-22T07:43:39.433330+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Indonesia",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1101335": {
+    "id": "1101335",
+    "home": "Nathan Anthony Barki",
+    "away": "Robert Strombachs",
+    "pick": "Robert Strombachs",
+    "probability": 0.8196968663406567,
+    "odds": -900,
+    "marketFavorite": "Robert Strombachs",
+    "start": "2026-12-23T03:00:00Z",
+    "recorded": "2026-12-22T07:43:39.433330+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Bali",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
