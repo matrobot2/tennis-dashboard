@@ -7714,7 +7714,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-22T04:09:17.881970+00:00"
+    "stats_checked_at": "2026-12-22T10:58:22.133952+00:00"
   },
   "1066340": {
     "id": "1066340",
@@ -9241,8 +9241,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-22T10:58:21.634392+00:00",
+    "winner": "Victoria Milovanova",
+    "score": "Zeel Desai 1–2 Victoria Milovanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T10:58:21.634464+00:00"
   },
   "1101412": {
     "id": "1101412",
@@ -9278,8 +9283,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-22T10:58:21.932641+00:00",
+    "winner": "Ella Seidel",
+    "score": "Ella Seidel 2–0 Polina Kuharenko (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T10:58:21.932691+00:00"
   },
   "1101664": {
     "id": "1101664",
@@ -9294,8 +9304,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-22T10:58:21.779479+00:00",
+    "winner": "Dalila Jakupovic",
+    "score": "Sonal Patil 0–2 Dalila Jakupovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T10:58:21.779539+00:00"
   },
   "1101961": {
     "id": "1101961",
