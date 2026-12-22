@@ -9454,7 +9454,8 @@
     "tournament": "ITF Women - Antalya (TUR) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-22T12:25:46.899208+00:00"
   },
   "1102347": {
     "id": "1102347",
