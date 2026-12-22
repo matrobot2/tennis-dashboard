@@ -8874,7 +8874,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-22T08:35:27.694056+00:00"
+    "stats_checked_at": "2026-12-22T15:19:24.329807+00:00"
   },
   "1099651": {
     "id": "1099651",
@@ -8912,7 +8912,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-22T08:35:27.866703+00:00"
+    "stats_checked_at": "2026-12-22T15:19:24.510039+00:00"
   },
   "1100179": {
     "id": "1100179",
@@ -9363,8 +9363,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-22T15:19:24.170368+00:00",
+    "winner": "Beatris Spasova",
+    "score": "Beatris Spasova 2–0 Nala Kovacic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T15:19:24.170456+00:00"
   },
   "1101844": {
     "id": "1101844",
@@ -9380,7 +9385,8 @@
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-22T15:19:24.101809+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -9416,8 +9422,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-22T15:19:24.253753+00:00",
+    "winner": "Ustiniya Lekomtseva",
+    "score": "Klara Vaja 0–2 Ustiniya Lekomtseva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-22T15:19:24.253810+00:00"
   },
   "1102211": {
     "id": "1102211",
@@ -9643,5 +9654,85 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1101767": {
+    "id": "1101767",
+    "home": "Sahaja Yamalapalli",
+    "away": "Yashaswini Panwar",
+    "pick": "Sahaja Yamalapalli",
+    "probability": 0.7797442792909941,
+    "odds": -10000,
+    "marketFavorite": "Sahaja Yamalapalli",
+    "start": "2026-12-23T04:00:00Z",
+    "recorded": "2026-12-22T15:19:23.608689+00:00",
+    "tour": "ITF",
+    "tournament": "W35 Pune",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1101609": {
+    "id": "1101609",
+    "home": "Alyssa Reguer",
+    "away": "Zuzanna Bednarz",
+    "pick": "Zuzanna Bednarz",
+    "probability": 0.5380055514491835,
+    "odds": -120,
+    "marketFavorite": "Alyssa Reguer",
+    "start": "2026-12-23T05:00:00Z",
+    "recorded": "2026-12-22T15:19:23.608689+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Pune",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1101611": {
+    "id": "1101611",
+    "home": "Franziska Sziedat",
+    "away": "Sevil Yuldasheva",
+    "pick": "Franziska Sziedat",
+    "probability": 0.6468266604219491,
+    "odds": -600,
+    "marketFavorite": "Franziska Sziedat",
+    "start": "2026-12-23T05:00:00Z",
+    "recorded": "2026-12-22T15:19:23.608689+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women India",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1101619": {
+    "id": "1101619",
+    "home": "Arina Arifullina",
+    "away": "Zuzanna Pawlikowska",
+    "pick": "Zuzanna Pawlikowska",
+    "probability": 0.6717992776712891,
+    "odds": -425,
+    "marketFavorite": "Zuzanna Pawlikowska",
+    "start": "2026-12-23T05:00:00Z",
+    "recorded": "2026-12-22T15:19:23.608689+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women India",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1101654": {
+    "id": "1101654",
+    "home": "Ikumi Yamazaki",
+    "away": "Jennifer Luikham",
+    "pick": "Ikumi Yamazaki",
+    "probability": 0.6884032535925724,
+    "odds": -2500,
+    "marketFavorite": "Ikumi Yamazaki",
+    "start": "2026-12-23T07:00:00Z",
+    "recorded": "2026-12-22T15:19:23.608689+00:00",
+    "tour": "ITF",
+    "tournament": "W35 Pune",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
