@@ -9645,8 +9645,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T11:02:23.544612+00:00",
+    "winner": "Egor Agafonov",
+    "score": "Hao Sheng Koay 1–3 Egor Agafonov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:02:23.544673+00:00"
   },
   "1103006": {
     "id": "1103006",
@@ -9682,8 +9687,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T11:02:24.503678+00:00",
+    "winner": "Yu Tanaka",
+    "score": "Yu Tanaka 2–1 Pierre Yves Bailly (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:02:24.503763+00:00"
   },
   "1101767": {
     "id": "1101767",
@@ -9835,8 +9845,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T11:02:23.799302+00:00",
+    "winner": "Ilay Yoruk",
+    "score": "Defne Cirpanli 1–2 Ilay Yoruk (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:02:23.799361+00:00"
   },
   "1101648": {
     "id": "1101648",
@@ -9851,8 +9866,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T11:02:24.748316+00:00",
+    "winner": "Ali Yazdani",
+    "score": "Ali Yazdani 2–0 Nikola Jovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:02:24.748369+00:00"
   },
   "1101768": {
     "id": "1101768",
@@ -9883,8 +9903,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T11:02:24.955289+00:00",
+    "winner": "Duru Soke",
+    "score": "Ksenia Krupenina 0–2 Duru Soke (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:02:24.955344+00:00"
   },
   "1101922": {
     "id": "1101922",
