@@ -9729,8 +9729,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T13:34:44.498787+00:00",
+    "winner": "Zuzanna Bednarz",
+    "score": "Alyssa Reguer 1–2 Zuzanna Bednarz (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T13:34:44.498881+00:00"
   },
   "1101611": {
     "id": "1101611",
@@ -9787,8 +9792,13 @@
     "tour": "ITF",
     "tournament": "W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T13:34:45.008890+00:00",
+    "winner": "Ikumi Yamazaki",
+    "score": "Ikumi Yamazaki 2–0 Jennifer Luikham (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T13:34:45.008976+00:00"
   },
   "1101792": {
     "id": "1101792",
@@ -9888,7 +9898,8 @@
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T13:34:45.196482+00:00"
   },
   "1101769": {
     "id": "1101769",
