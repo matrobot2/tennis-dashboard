@@ -9956,8 +9956,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T11:40:04.867949+00:00",
+    "winner": "Doga Turkmen",
+    "score": "Eda Numanoglu 0–2 Doga Turkmen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T11:40:04.867988+00:00"
   },
   "1101766": {
     "id": "1101766",
