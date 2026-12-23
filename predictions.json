@@ -9477,7 +9477,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-23T01:28:20.574753+00:00"
+    "stats_checked_at": "2026-12-23T07:43:25.065621+00:00"
   },
   "1102347": {
     "id": "1102347",
@@ -9678,8 +9678,13 @@
     "tour": "ITF",
     "tournament": "W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T07:43:24.881406+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–0 Yashaswini Panwar (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T07:43:24.881472+00:00"
   },
   "1101609": {
     "id": "1101609",
@@ -9758,8 +9763,13 @@
     "tour": "ITF",
     "tournament": "ITF Women India",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T07:43:24.978771+00:00",
+    "winner": "Shrivalli Rashmikaa Bhamidipaty",
+    "score": "Michika Ozeki 0–2 Shrivalli Rashmikaa Bhamidipaty (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T07:43:24.978828+00:00"
   },
   "1101676": {
     "id": "1101676",
