@@ -8874,7 +8874,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-23T04:04:37.347608+00:00"
+    "stats_checked_at": "2026-12-23T10:20:00.778036+00:00"
   },
   "1099651": {
     "id": "1099651",
@@ -8912,7 +8912,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-23T04:04:37.557687+00:00"
+    "stats_checked_at": "2026-12-23T10:20:02.520550+00:00"
   },
   "1100179": {
     "id": "1100179",
@@ -9386,7 +9386,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-23T04:04:37.123778+00:00"
+    "stats_checked_at": "2026-12-23T10:20:00.589129+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -9661,8 +9661,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T10:20:00.236493+00:00",
+    "winner": "Riku Takahata",
+    "score": "Riku Takahata 2–1 Anthony Susanto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T10:20:00.236582+00:00"
   },
   "1103007": {
     "id": "1103007",
@@ -9809,8 +9814,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T10:20:00.405579+00:00",
+    "winner": "Filip Cristian Jianu",
+    "score": "Filip Cristian Jianu 2–0 Alen Mujakic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T10:20:00.405640+00:00"
   },
   "1101764": {
     "id": "1101764",
