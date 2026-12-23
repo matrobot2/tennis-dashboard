@@ -9327,7 +9327,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-23T02:22:00.903426+00:00"
+    "stats_checked_at": "2026-12-23T08:37:05.469945+00:00"
   },
   "1101647": {
     "id": "1101647",
@@ -9524,8 +9524,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T08:37:05.268050+00:00",
+    "winner": "Arthur Weber",
+    "score": "Arthur Weber 2–1 Pierre Delage (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T08:37:05.268110+00:00"
   },
   "1101614": {
     "id": "1101614",
@@ -9540,8 +9545,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T08:37:05.073981+00:00",
+    "winner": "Aaron Funk",
+    "score": "Pawit Sornlaksup 1–2 Aaron Funk (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T08:37:05.074049+00:00"
   },
   "1101248": {
     "id": "1101248",
