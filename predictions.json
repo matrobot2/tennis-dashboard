@@ -8423,7 +8423,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-23T03:07:52.434221+00:00"
+    "stats_checked_at": "2026-12-23T09:23:52.603572+00:00"
   },
   "1075679": {
     "id": "1075679",
@@ -9566,8 +9566,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T09:23:51.261487+00:00",
+    "winner": "Sam Ryan Ziegann",
+    "score": "Florent Bax 1–2 Sam Ryan Ziegann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T09:23:51.261542+00:00"
   },
   "1101335": {
     "id": "1101335",
@@ -9725,8 +9730,13 @@
     "tour": "ITF",
     "tournament": "ITF Women India",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T09:23:51.321004+00:00",
+    "winner": "Franziska Sziedat",
+    "score": "Franziska Sziedat 2–0 Sevil Yuldasheva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T09:23:51.321073+00:00"
   },
   "1101619": {
     "id": "1101619",
@@ -9741,8 +9751,13 @@
     "tour": "ITF",
     "tournament": "ITF Women India",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T09:23:51.376309+00:00",
+    "winner": "Arina Arifullina",
+    "score": "Arina Arifullina 2–1 Zuzanna Pawlikowska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T09:23:51.376349+00:00"
   },
   "1101654": {
     "id": "1101654",
