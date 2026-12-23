@@ -9477,7 +9477,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-23T07:43:25.065621+00:00"
+    "stats_checked_at": "2026-12-23T14:26:09.717377+00:00"
   },
   "1102347": {
     "id": "1102347",
@@ -9935,8 +9935,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T14:26:09.590161+00:00",
+    "winner": "Heorhii Shylov",
+    "score": "Haydar Cem Gokpinar 0–2 Heorhii Shylov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T14:26:09.590226+00:00"
   },
   "1103674": {
     "id": "1103674",
