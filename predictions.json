@@ -9327,7 +9327,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-23T15:20:09.621918+00:00"
+    "stats_checked_at": "2026-12-23T21:20:22.894431+00:00"
   },
   "1101647": {
     "id": "1101647",
@@ -10575,5 +10575,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1105898": {
+    "id": "1105898",
+    "home": "Filip Cristian Jianu",
+    "away": "Aleksa Ciric",
+    "pick": "Filip Cristian Jianu",
+    "probability": 0.7841998450614999,
+    "odds": -750,
+    "marketFavorite": "Filip Cristian Jianu",
+    "start": "2026-12-24T07:00:00Z",
+    "recorded": "2026-12-23T21:20:22.401154+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
