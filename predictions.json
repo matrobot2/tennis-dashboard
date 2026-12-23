@@ -9940,8 +9940,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T12:25:51.761519+00:00",
+    "winner": "Lucie Pawlak",
+    "score": "Lucie Pawlak 2–1 Anna Zyryanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T12:25:51.761549+00:00"
   },
   "1103557": {
     "id": "1103557",
@@ -9977,8 +9982,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T12:25:51.602101+00:00",
+    "winner": "Sapfo Sakellaridi",
+    "score": "Sapfo Sakellaridi 2–1 Maja Pawelska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T12:25:51.602143+00:00"
   },
   "1101866": {
     "id": "1101866",
@@ -9993,8 +10003,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-23T12:25:51.657951+00:00",
+    "winner": "Sydney Zick",
+    "score": "Sydney Zick 2–1 Nicolas Tepmahc (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T12:25:51.657985+00:00"
   },
   "1101881": {
     "id": "1101881",
@@ -10009,8 +10024,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T12:25:51.709775+00:00",
+    "winner": "Ada Kumru",
+    "score": "Ke Ren 1–2 Ada Kumru (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T12:25:51.709806+00:00"
   },
   "1101765": {
     "id": "1101765",
