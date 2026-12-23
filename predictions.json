@@ -9588,8 +9588,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-23T04:52:30.977490+00:00",
+    "winner": "Ryotaro Taguchi",
+    "score": "Ryotaro Taguchi 2–0 Daniil Sarksian (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T04:52:30.977551+00:00"
   },
   "1103008": {
     "id": "1103008",
@@ -9604,8 +9609,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-23T04:52:30.904002+00:00",
+    "winner": "Thijs Boogaard",
+    "score": "Azuma Visaya 0–2 Thijs Boogaard (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-23T04:52:30.904078+00:00"
   },
   "1103005": {
     "id": "1103005",
