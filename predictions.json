@@ -9327,7 +9327,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-24T10:06:22.859071+00:00"
+    "stats_checked_at": "2026-12-24T16:46:19.014070+00:00"
   },
   "1101647": {
     "id": "1101647",
@@ -10082,8 +10082,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T16:46:18.793906+00:00",
+    "winner": "Georgina Hays",
+    "score": "Meriem Ben Ezzedine 1–3 Georgina Hays (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T16:46:18.793985+00:00"
   },
   "1101923": {
     "id": "1101923",
