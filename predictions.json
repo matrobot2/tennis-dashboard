@@ -10679,8 +10679,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T16:04:10.064335+00:00",
+    "winner": "Amir Omarkhanov",
+    "score": "Amir Omarkhanov 2–0 Remy Dugardin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T16:04:10.064403+00:00"
   },
   "1105898": {
     "id": "1105898",
