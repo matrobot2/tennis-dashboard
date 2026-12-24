@@ -10061,8 +10061,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T13:33:24.254211+00:00",
+    "winner": "Valeriia Artemeva",
+    "score": "Valeriia Artemeva 2–1 Dominika Podhajecka (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T13:33:24.254270+00:00"
   },
   "1101786": {
     "id": "1101786",
@@ -10615,8 +10620,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir TUN",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T13:33:24.300155+00:00",
+    "winner": "Sarah Boussaffir",
+    "score": "Sana Garakani 0–2 Sarah Boussaffir (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T13:33:24.300209+00:00"
   },
   "1105559": {
     "id": "1105559",
