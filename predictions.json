@@ -9327,7 +9327,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-24T03:33:40.216903+00:00"
+    "stats_checked_at": "2026-12-24T10:06:22.859071+00:00"
   },
   "1101647": {
     "id": "1101647",
@@ -10410,8 +10410,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T10:06:22.293996+00:00",
+    "winner": "Arina Arifullina",
+    "score": "Yuka Matsumoto 0–2 Arina Arifullina (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T10:06:22.294058+00:00"
   },
   "1105437": {
     "id": "1105437",
@@ -10426,8 +10431,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T10:06:22.477149+00:00",
+    "winner": "Reina Goto",
+    "score": "Reina Goto 2–0 Elina Nepliy (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T10:06:22.477192+00:00"
   },
   "1105417": {
     "id": "1105417",
@@ -10458,8 +10468,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T10:06:22.669027+00:00",
+    "winner": "Sara Victoria Balan",
+    "score": "Sara Victoria Balan 2–0 Ustiniya Lekomtseva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T10:06:22.669081+00:00"
   },
   "1105553": {
     "id": "1105553",
