@@ -10557,8 +10557,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T12:26:32.993655+00:00",
+    "winner": "Heorhii Shylov",
+    "score": "Gokberk Saritas 1–2 Heorhii Shylov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T12:26:32.993706+00:00"
   },
   "1105894": {
     "id": "1105894",
@@ -10573,8 +10578,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T12:26:32.655050+00:00",
+    "winner": "Valeria Garnevska",
+    "score": "Valeria Garnevska 3–1 Anna Snigireva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T12:26:32.655112+00:00"
   },
   "1106193": {
     "id": "1106193",
