@@ -9899,7 +9899,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-24T01:57:19.158273+00:00"
+    "stats_checked_at": "2026-12-24T08:31:02.405250+00:00"
   },
   "1101769": {
     "id": "1101769",
@@ -10326,8 +10326,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T08:31:01.570708+00:00",
+    "winner": "Victoria Milovanova",
+    "score": "Maiko Uchijima 0–2 Victoria Milovanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T08:31:01.570775+00:00"
   },
   "1105408": {
     "id": "1105408",
@@ -10342,8 +10347,13 @@
     "tour": "ITF",
     "tournament": "W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T08:31:01.777263+00:00",
+    "winner": "Ella Seidel",
+    "score": "Ella Seidel 2–0 Ikumi Yamazaki (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T08:31:01.777323+00:00"
   },
   "1105409": {
     "id": "1105409",
@@ -10358,8 +10368,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T08:31:01.982716+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–0 Kamilla Bartone (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T08:31:01.982765+00:00"
   },
   "1105516": {
     "id": "1105516",
@@ -10374,8 +10389,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T08:31:02.196126+00:00",
+    "winner": "Shrivalli Rashmikaa Bhamidipaty",
+    "score": "Shrivalli Rashmikaa Bhamidipaty 2–0 Dalila Jakupovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T08:31:02.196183+00:00"
   },
   "1105372": {
     "id": "1105372",
