@@ -10289,8 +10289,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T07:32:08.193069+00:00",
+    "winner": "Thijs Boogaard",
+    "score": "Aaron Funk 0–2 Thijs Boogaard (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T07:32:08.193133+00:00"
   },
   "1105498": {
     "id": "1105498",
