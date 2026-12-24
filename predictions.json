@@ -9477,7 +9477,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-24T09:19:13.902434+00:00"
+    "stats_checked_at": "2026-12-24T15:19:29.669561+00:00"
   },
   "1102347": {
     "id": "1102347",
@@ -9899,7 +9899,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-24T08:31:02.405250+00:00"
+    "stats_checked_at": "2026-12-24T15:19:29.584711+00:00"
   },
   "1101769": {
     "id": "1101769",
@@ -10099,7 +10099,8 @@
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T15:19:29.406809+00:00"
   },
   "1103994": {
     "id": "1103994",
@@ -10604,8 +10605,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir 2",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T15:19:29.498162+00:00",
+    "winner": "Samir Hamza Reguig",
+    "score": "Ruslan Serazhetdinov 0–2 Samir Hamza Reguig (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T15:19:29.498332+00:00"
   },
   "1106199": {
     "id": "1106199",
