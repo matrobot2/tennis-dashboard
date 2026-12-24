@@ -10673,8 +10673,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T19:40:56.097496+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Selina Dal 0–2 Gala Ivanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T19:40:56.097554+00:00"
   },
   "1105836": {
     "id": "1105836",
@@ -10829,5 +10834,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1108015": {
+    "id": "1108015",
+    "home": "Beatris Spasova",
+    "away": "Ilay Yoruk",
+    "pick": "Ilay Yoruk",
+    "probability": 0.5998943016867349,
+    "odds": -600,
+    "marketFavorite": "Ilay Yoruk",
+    "start": "2026-12-25T07:00:00Z",
+    "recorded": "2026-12-24T19:40:55.620927+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1108050": {
+    "id": "1108050",
+    "home": "Andreea Prisacariu",
+    "away": "Lucie Pawlak",
+    "pick": "Andreea Prisacariu",
+    "probability": 0.5918267213391512,
+    "odds": -150,
+    "marketFavorite": "Andreea Prisacariu",
+    "start": "2026-12-25T07:00:00Z",
+    "recorded": "2026-12-24T19:40:55.620927+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1108011": {
+    "id": "1108011",
+    "home": "Sara Victoria Balan",
+    "away": "Valeria Garnevska",
+    "pick": "Sara Victoria Balan",
+    "probability": 0.526612857288806,
+    "odds": -700,
+    "marketFavorite": "Sara Victoria Balan",
+    "start": "2026-12-25T08:00:00Z",
+    "recorded": "2026-12-24T19:40:55.620927+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Antalya",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
