@@ -9386,7 +9386,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-24T05:23:40.499060+00:00"
+    "stats_checked_at": "2026-12-24T11:43:34.325211+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -10536,8 +10536,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T11:43:34.141314+00:00",
+    "winner": "Duru Soke",
+    "score": "Nehir Dogan 0–2 Duru Soke (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T11:43:34.141381+00:00"
   },
   "1105840": {
     "id": "1105840",
@@ -10671,5 +10676,37 @@
     "score": "Filip Cristian Jianu 2–0 Aleksa Ciric (sets)",
     "source": "PropLine final sets_won",
     "settled": "2026-12-24T10:54:36.363984+00:00"
+  },
+  "1107524": {
+    "id": "1107524",
+    "home": "Ryotaro Taguchi",
+    "away": "Thijs Boogaard",
+    "pick": "Thijs Boogaard",
+    "probability": 0.5770503281566959,
+    "odds": -400,
+    "marketFavorite": "Thijs Boogaard",
+    "start": "2026-12-25T01:00:00Z",
+    "recorded": "2026-12-24T11:43:33.363064+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Bali",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1107525": {
+    "id": "1107525",
+    "home": "Arthur Weber",
+    "away": "Oleg Prihodko",
+    "pick": "Arthur Weber",
+    "probability": 0.5275598859395204,
+    "odds": -150,
+    "marketFavorite": "Arthur Weber",
+    "start": "2026-12-25T02:00:00Z",
+    "recorded": "2026-12-24T11:43:33.363064+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Bali",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
