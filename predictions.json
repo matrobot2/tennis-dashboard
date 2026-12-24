@@ -9386,7 +9386,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-24T11:43:34.325211+00:00"
+    "stats_checked_at": "2026-12-24T18:09:27.250711+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -10652,8 +10652,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T18:09:27.067177+00:00",
+    "winner": "Amarni Banks",
+    "score": "Sapfo Sakellaridi 1–2 Amarni Banks (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T18:09:27.067257+00:00"
   },
   "1105834": {
     "id": "1105834",
