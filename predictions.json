@@ -9386,7 +9386,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-23T23:22:30.357988+00:00"
+    "stats_checked_at": "2026-12-24T05:23:40.499060+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -10205,8 +10205,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T05:23:40.361991+00:00",
+    "winner": "Ryuki Matsuda",
+    "score": "Sam Ryan Ziegann 0–2 Ryuki Matsuda (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T05:23:40.362047+00:00"
   },
   "1105452": {
     "id": "1105452",
@@ -10221,8 +10226,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-24T05:23:40.317954+00:00",
+    "winner": "Ryotaro Taguchi",
+    "score": "Manas Dhamne 0–2 Ryotaro Taguchi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T05:23:40.318016+00:00"
   },
   "1105503": {
     "id": "1105503",
@@ -10237,8 +10247,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-24T05:23:40.413858+00:00",
+    "winner": "Oleg Prihodko",
+    "score": "Riku Takahata 1–2 Oleg Prihodko (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T05:23:40.413932+00:00"
   },
   "1105499": {
     "id": "1105499",
@@ -10253,8 +10268,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-24T05:23:40.451751+00:00",
+    "winner": "Robert Strombachs",
+    "score": "Yu Tanaka 0–2 Robert Strombachs (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-24T05:23:40.451800+00:00"
   },
   "1105494": {
     "id": "1105494",
