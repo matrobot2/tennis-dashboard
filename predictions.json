@@ -11119,5 +11119,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1109665": {
+    "id": "1109665",
+    "home": "Yuta Kawahashi",
+    "away": "Yuta Kikuchi",
+    "pick": "Yuta Kawahashi",
+    "probability": 0.518958451389978,
+    "odds": 120,
+    "marketFavorite": "Yuta Kikuchi",
+    "start": "2026-12-26T01:10:00Z",
+    "recorded": "2026-12-25T18:59:11.498006+00:00",
+    "tour": "UTR",
+    "tournament": "UTR PTT Hyogo Men 03",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1109858": {
+    "id": "1109858",
+    "home": "Sera Nishimoto",
+    "away": "Ramu Ueda",
+    "pick": "Sera Nishimoto",
+    "probability": 0.5162275236556452,
+    "odds": -185,
+    "marketFavorite": "Sera Nishimoto",
+    "start": "2026-12-26T02:30:00Z",
+    "recorded": "2026-12-25T18:59:11.498006+00:00",
+    "tour": "UTR",
+    "tournament": "UTR PTT Hyogo Women 02",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
