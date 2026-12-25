@@ -10738,7 +10738,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-25T07:01:21.259409+00:00"
+    "stats_checked_at": "2026-12-25T13:16:27.818149+00:00"
   },
   "1107525": {
     "id": "1107525",
@@ -10964,8 +10964,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Türkiye",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T13:16:27.145361+00:00",
+    "winner": "Dmitry Popko",
+    "score": "Dmitry Popko 2–0 Arda Azkara (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T13:16:27.145425+00:00"
   },
   "1108306": {
     "id": "1108306",
@@ -11028,7 +11033,12 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-25T13:16:27.370844+00:00",
+    "winner": "Sophia Biolay",
+    "score": "Sophia Biolay 2–0 Sarah Boussaffir (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T13:16:27.370899+00:00"
   }
 }
