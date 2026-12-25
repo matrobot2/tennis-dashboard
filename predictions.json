@@ -10907,8 +10907,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-25T10:58:12.986377+00:00",
+    "winner": "Heorhii Shylov",
+    "score": "Heorhii Shylov 2–1 Daniil Stepanov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T10:58:12.986440+00:00"
   },
   "1108221": {
     "id": "1108221",
