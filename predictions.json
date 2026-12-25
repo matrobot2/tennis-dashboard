@@ -9386,7 +9386,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-25T00:21:53.696919+00:00"
+    "stats_checked_at": "2026-12-25T07:01:21.392924+00:00"
   },
   "1102257": {
     "id": "1102257",
@@ -10737,7 +10737,8 @@
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-25T07:01:21.259409+00:00"
   },
   "1107525": {
     "id": "1107525",
