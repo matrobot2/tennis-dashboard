@@ -9477,7 +9477,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-24T21:52:09.233726+00:00"
+    "stats_checked_at": "2026-12-25T04:14:30.902957+00:00"
   },
   "1102347": {
     "id": "1102347",
@@ -9899,7 +9899,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-24T21:52:09.042243+00:00"
+    "stats_checked_at": "2026-12-25T04:14:30.652964+00:00"
   },
   "1101769": {
     "id": "1101769",
@@ -10105,7 +10105,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-24T21:52:08.401170+00:00"
+    "stats_checked_at": "2026-12-25T04:14:30.461393+00:00"
   },
   "1103994": {
     "id": "1103994",
