@@ -10785,8 +10785,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T12:21:27.325433+00:00",
+    "winner": "Ella Seidel",
+    "score": "Ella Seidel 2–0 Reina Goto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T12:21:27.325507+00:00"
   },
   "1107881": {
     "id": "1107881",
@@ -10801,8 +10806,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T12:21:27.495218+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–1 Shrivalli Rashmikaa Bhamidipaty (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T12:21:27.495289+00:00"
   },
   "1107873": {
     "id": "1107873",
@@ -10817,8 +10827,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T12:21:27.677394+00:00",
+    "winner": "Franziska Sziedat",
+    "score": "Franziska Sziedat 2–1 Arina Arifullina (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T12:21:27.677455+00:00"
   },
   "1107883": {
     "id": "1107883",
@@ -10833,8 +10848,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-25T12:21:27.947951+00:00",
+    "winner": "Victoria Milovanova",
+    "score": "Zuzanna Bednarz 0–2 Victoria Milovanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T12:21:27.948009+00:00"
   },
   "1108015": {
     "id": "1108015",
