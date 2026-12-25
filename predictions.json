@@ -11151,5 +11151,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1109731": {
+    "id": "1109731",
+    "home": "Gala Ivanovic",
+    "away": "Sophia Biolay",
+    "pick": "Sophia Biolay",
+    "probability": 0.6835299833764579,
+    "odds": 100,
+    "marketFavorite": "Gala Ivanovic",
+    "start": "2026-12-26T09:00:00Z",
+    "recorded": "2026-12-25T20:54:57.416241+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1109770": {
+    "id": "1109770",
+    "home": "Amarni Banks",
+    "away": "Ada Kumru",
+    "pick": "Amarni Banks",
+    "probability": 0.6917273737159098,
+    "odds": -240,
+    "marketFavorite": "Amarni Banks",
+    "start": "2026-12-26T09:00:00Z",
+    "recorded": "2026-12-25T20:54:57.416241+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W15 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
