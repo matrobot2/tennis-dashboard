@@ -9899,7 +9899,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-25T04:14:30.652964+00:00"
+    "stats_checked_at": "2026-12-25T10:17:51.671013+00:00"
   },
   "1101769": {
     "id": "1101769",
@@ -10105,7 +10105,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-25T04:14:30.461393+00:00"
+    "stats_checked_at": "2026-12-25T10:17:51.016773+00:00"
   },
   "1103994": {
     "id": "1103994",
@@ -10849,8 +10849,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T10:17:50.601722+00:00",
+    "winner": "Ilay Yoruk",
+    "score": "Beatris Spasova 0–2 Ilay Yoruk (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T10:17:50.601789+00:00"
   },
   "1108050": {
     "id": "1108050",
@@ -10865,8 +10870,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Antalya",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T10:17:50.821326+00:00",
+    "winner": "Andreea Prisacariu",
+    "score": "Andreea Prisacariu 2–0 Lucie Pawlak (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T10:17:50.821381+00:00"
   },
   "1108011": {
     "id": "1108011",
