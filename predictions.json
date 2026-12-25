@@ -10985,8 +10985,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T14:01:52.091348+00:00",
+    "winner": "Ada Kumru",
+    "score": "Valeriia Artemeva 1–2 Ada Kumru (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T14:01:52.091413+00:00"
   },
   "1108307": {
     "id": "1108307",
@@ -11001,8 +11006,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-25T14:01:53.116656+00:00",
+    "winner": "Arvid Nordquist",
+    "score": "Yassine Smiej 0–2 Arvid Nordquist (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T14:01:53.116720+00:00"
   },
   "1108364": {
     "id": "1108364",
@@ -11017,8 +11027,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-25T14:01:52.499748+00:00",
+    "winner": "Gala Ivanovic",
+    "score": "Gala Ivanovic 2–1 Georgina Hays (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-25T14:01:52.499806+00:00"
   },
   "1108392": {
     "id": "1108392",
@@ -11040,5 +11055,69 @@
     "score": "Sophia Biolay 2–0 Sarah Boussaffir (sets)",
     "source": "PropLine final sets_won",
     "settled": "2026-12-25T13:16:27.370899+00:00"
+  },
+  "1109065": {
+    "id": "1109065",
+    "home": "Arthur Weber",
+    "away": "Robert Strombachs",
+    "pick": "Robert Strombachs",
+    "probability": 0.5508688284036323,
+    "odds": -185,
+    "marketFavorite": "Robert Strombachs",
+    "start": "2026-12-26T01:00:00Z",
+    "recorded": "2026-12-25T14:01:51.421245+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Bali",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1109068": {
+    "id": "1109068",
+    "home": "Ryuki Matsuda",
+    "away": "Thijs Boogaard",
+    "pick": "Thijs Boogaard",
+    "probability": 0.6487573258278765,
+    "odds": -380,
+    "marketFavorite": "Thijs Boogaard",
+    "start": "2026-12-26T01:00:00Z",
+    "recorded": "2026-12-25T14:01:51.421245+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Bali",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1109296": {
+    "id": "1109296",
+    "home": "Sahaja Yamalapalli",
+    "away": "Franziska Sziedat",
+    "pick": "Sahaja Yamalapalli",
+    "probability": 0.5877042649079562,
+    "odds": -450,
+    "marketFavorite": "Sahaja Yamalapalli",
+    "start": "2026-12-26T04:30:00Z",
+    "recorded": "2026-12-25T14:01:51.421245+00:00",
+    "tour": "ITF",
+    "tournament": "ITF W35 Pune",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1109297": {
+    "id": "1109297",
+    "home": "Ella Seidel",
+    "away": "Victoria Milovanova",
+    "pick": "Ella Seidel",
+    "probability": 0.5472629440249517,
+    "odds": -250,
+    "marketFavorite": "Ella Seidel",
+    "start": "2026-12-26T04:30:00Z",
+    "recorded": "2026-12-25T14:01:51.421245+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Pune",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
