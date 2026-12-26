@@ -11111,8 +11111,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-26T10:50:00.218401+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–0 Franziska Sziedat (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-26T10:50:00.218481+00:00"
   },
   "1109297": {
     "id": "1109297",
@@ -11127,8 +11132,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-26T10:50:00.421548+00:00",
+    "winner": "Victoria Milovanova",
+    "score": "Ella Seidel 2–3 Victoria Milovanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-26T10:50:00.421602+00:00"
   },
   "1109665": {
     "id": "1109665",
