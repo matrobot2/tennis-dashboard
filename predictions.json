@@ -11183,5 +11183,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1109732": {
+    "id": "1109732",
+    "home": "Ammar Elamin",
+    "away": "Petr Nesterov",
+    "pick": "Petr Nesterov",
+    "probability": 0.8686395574120025,
+    "odds": -1200,
+    "marketFavorite": "Petr Nesterov",
+    "start": "2026-12-26T09:00:00Z",
+    "recorded": "2026-12-26T02:58:10.278263+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
