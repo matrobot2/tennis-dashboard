@@ -11069,8 +11069,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-26T06:48:32.107374+00:00",
+    "winner": "Robert Strombachs",
+    "score": "Arthur Weber 1–3 Robert Strombachs (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-26T06:48:32.107463+00:00"
   },
   "1109068": {
     "id": "1109068",
@@ -11085,8 +11090,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-26T06:48:31.961386+00:00",
+    "winner": "Thijs Boogaard",
+    "score": "Ryuki Matsuda 1–3 Thijs Boogaard (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-26T06:48:31.961468+00:00"
   },
   "1109296": {
     "id": "1109296",
