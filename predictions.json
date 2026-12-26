@@ -11186,7 +11186,8 @@
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-26T18:57:24.534018+00:00"
   },
   "1109770": {
     "id": "1109770",
@@ -11223,7 +11224,8 @@
     "tournament": "ITF M15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-26T18:57:24.710185+00:00"
   },
   "1111263": {
     "id": "1111263",
