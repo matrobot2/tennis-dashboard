@@ -11201,8 +11201,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-26T13:02:21.263715+00:00",
+    "winner": "Amarni Banks",
+    "score": "Amarni Banks 2–0 Ada Kumru (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-26T13:02:21.263757+00:00"
   },
   "1109732": {
     "id": "1109732",
