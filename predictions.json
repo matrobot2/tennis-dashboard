@@ -11261,8 +11261,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-27T10:49:04.788551+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Victoria Milovanova 1–2 Sahaja Yamalapalli (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-27T10:49:04.788614+00:00"
   },
   "1112470": {
     "id": "1112470",
