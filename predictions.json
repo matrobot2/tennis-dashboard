@@ -11290,5 +11290,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1113874": {
+    "id": "1113874",
+    "home": "Amarni Banks",
+    "away": "Gala Ivanovic",
+    "pick": "Amarni Banks",
+    "probability": 0.7173700222869676,
+    "odds": -165,
+    "marketFavorite": "Amarni Banks",
+    "start": "2026-12-27T09:00:00Z",
+    "recorded": "2026-12-27T02:27:55.925133+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Tunisia",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
