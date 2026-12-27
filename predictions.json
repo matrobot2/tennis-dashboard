@@ -10738,7 +10738,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-27T03:19:46.356705+00:00"
+    "stats_checked_at": "2026-12-27T09:35:29.139718+00:00"
   },
   "1107525": {
     "id": "1107525",
@@ -11311,5 +11311,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1115645": {
+    "id": "1115645",
+    "home": "Shachf Lieberman",
+    "away": "Leena Bennetto",
+    "pick": "Shachf Lieberman",
+    "probability": 0.5569991653932317,
+    "odds": -500,
+    "marketFavorite": "Shachf Lieberman",
+    "start": "2026-12-28T16:10:00Z",
+    "recorded": "2026-12-27T09:35:28.621883+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Series (W)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1115778": {
+    "id": "1115778",
+    "home": "Allie Bittner",
+    "away": "Scarlett Nicholson",
+    "pick": "Scarlett Nicholson",
+    "probability": 0.5329797518357031,
+    "odds": -400,
+    "marketFavorite": "Scarlett Nicholson",
+    "start": "2026-12-28T20:10:00Z",
+    "recorded": "2026-12-27T09:35:28.621883+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Series (W)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
