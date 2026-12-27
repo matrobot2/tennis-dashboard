@@ -11240,8 +11240,13 @@
     "tour": "ITF",
     "tournament": "ITF M15 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-27T05:40:17.517650+00:00",
+    "winner": "Robert Strombachs",
+    "score": "Thijs Boogaard 0–2 Robert Strombachs (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-27T05:40:17.517713+00:00"
   },
   "1112027": {
     "id": "1112027",
