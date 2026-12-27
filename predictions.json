@@ -11314,8 +11314,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-27T12:47:16.363459+00:00",
+    "winner": "Amarni Banks",
+    "score": "Amarni Banks 2–0 Gala Ivanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-27T12:47:16.363526+00:00"
   },
   "1115645": {
     "id": "1115645",
