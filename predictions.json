@@ -11367,8 +11367,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Qual. Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-28T08:09:54.916014+00:00",
+    "winner": "Egor Agafonov",
+    "score": "Egor Agafonov 2–1 Arjun Mehrotra (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T08:09:54.916097+00:00"
   },
   "1116100": {
     "id": "1116100",
@@ -11384,7 +11389,8 @@
     "tournament": "ITF Men Qual. Bali",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-28T08:09:55.110943+00:00"
   },
   "1116355": {
     "id": "1116355",
@@ -11497,5 +11503,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1117753": {
+    "id": "1117753",
+    "home": "Rachael Smith",
+    "away": "Isabella Basson",
+    "pick": "Rachael Smith",
+    "probability": 0.6087035901610005,
+    "odds": -700,
+    "marketFavorite": "Rachael Smith",
+    "start": "2026-12-28T18:10:00Z",
+    "recorded": "2026-12-28T08:09:54.188603+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Series (W)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
