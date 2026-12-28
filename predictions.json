@@ -11485,7 +11485,8 @@
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-28T12:53:22.965535+00:00"
   },
   "1116437": {
     "id": "1116437",
@@ -11516,8 +11517,13 @@
     "tour": "ITF",
     "tournament": "W35 Pune Qualifiers",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-28T12:53:22.888687+00:00",
+    "winner": "Shihomi Li Xuan Leong",
+    "score": "Shihomi Li Xuan Leong 2–0 Lakshmi Gowda (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T12:53:22.888758+00:00"
   },
   "1117753": {
     "id": "1117753",
