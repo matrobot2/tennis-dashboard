@@ -11501,8 +11501,13 @@
     "tour": "ITF",
     "tournament": "ITF Women - Pune (IND) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-28T14:00:01.364295+00:00",
+    "winner": "Hiroko Kuwata",
+    "score": "Vidhi Jani 0–2 Hiroko Kuwata (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T14:00:01.364372+00:00"
   },
   "1116520": {
     "id": "1116520",
