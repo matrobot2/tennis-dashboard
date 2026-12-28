@@ -11421,8 +11421,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Qual. Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-28T09:19:01.352486+00:00",
+    "winner": "Azuma Visaya",
+    "score": "Azuma Visaya 2–0 Jake Dembo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T09:19:01.352528+00:00"
   },
   "1116359": {
     "id": "1116359",
@@ -11437,8 +11442,13 @@
     "tour": "ITF",
     "tournament": "ITF Women - Pune (IND) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-28T09:19:01.149647+00:00",
+    "winner": "Polina Kuharenko",
+    "score": "Polina Kuharenko 2–0 Sahira Singh (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T09:19:01.149707+00:00"
   },
   "1116360": {
     "id": "1116360",
@@ -11453,8 +11463,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-28T09:19:01.265568+00:00",
+    "winner": "Saily Prashantkumar Thakkar",
+    "score": "Saily Prashantkumar Thakkar 2–1 Jennifer Luikham (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-28T09:19:01.265621+00:00"
   },
   "1116426": {
     "id": "1116426",
