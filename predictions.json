@@ -11777,8 +11777,13 @@
     "tour": "ITF",
     "tournament": "ITF Women - Monastir (TUN) - Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-29T12:51:10.076867+00:00",
+    "winner": "Margot Phanthala",
+    "score": "Sana Garakani 0–2 Margot Phanthala (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T12:51:10.076931+00:00"
   },
   "1118764": {
     "id": "1118764",
@@ -11794,7 +11799,8 @@
     "tournament": "ITF Women Qual. Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-29T12:51:10.137261+00:00"
   },
   "1118895": {
     "id": "1118895",
