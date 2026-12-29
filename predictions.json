@@ -11390,7 +11390,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-28T20:55:33.740396+00:00"
+    "stats_checked_at": "2026-12-29T04:51:55.937518+00:00"
   },
   "1116355": {
     "id": "1116355",
@@ -11559,8 +11559,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-29T04:51:55.318918+00:00",
+    "winner": "Sam Ryan Ziegann",
+    "score": "Aaron Funk 1–2 Sam Ryan Ziegann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T04:51:55.318981+00:00"
   },
   "1118076": {
     "id": "1118076",
@@ -11575,8 +11580,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-29T04:51:55.518000+00:00",
+    "winner": "Calvin Mueller",
+    "score": "Calvin Mueller 2–0 Hao Sheng Koay (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T04:51:55.518055+00:00"
   },
   "1118085": {
     "id": "1118085",
@@ -11591,8 +11601,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-29T04:51:55.734009+00:00",
+    "winner": "Pawit Sornlaksup",
+    "score": "Oleg Prihodko 1–2 Pawit Sornlaksup (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T04:51:55.734054+00:00"
   },
   "1118267": {
     "id": "1118267",
