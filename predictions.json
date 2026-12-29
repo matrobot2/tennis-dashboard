@@ -11709,8 +11709,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-29T10:26:02.693749+00:00",
+    "winner": "Zuzanna Pawlikowska",
+    "score": "Michika Ozeki 0–2 Zuzanna Pawlikowska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T10:26:02.693831+00:00"
   },
   "1118294": {
     "id": "1118294",
