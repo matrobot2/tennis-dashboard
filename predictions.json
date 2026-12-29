@@ -11623,7 +11623,8 @@
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-29T07:37:36.226261+00:00"
   },
   "1118260": {
     "id": "1118260",
