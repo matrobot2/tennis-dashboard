@@ -12190,5 +12190,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1123689": {
+    "id": "1123689",
+    "home": "Junri Namigata",
+    "away": "Mana Kawamura",
+    "pick": "Junri Namigata",
+    "probability": 0.521329133697387,
+    "odds": -425,
+    "marketFavorite": "Junri Namigata",
+    "start": "2026-12-30T01:00:00Z",
+    "recorded": "2026-12-29T14:29:25.269908+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Kawaguchi JPN",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1125484": {
+    "id": "1125484",
+    "home": "Rio Maeda",
+    "away": "Mua Shigeta",
+    "pick": "Rio Maeda",
+    "probability": 0.6029301004732551,
+    "odds": 125,
+    "marketFavorite": "Mua Shigeta",
+    "start": "2026-12-30T01:00:00Z",
+    "recorded": "2026-12-29T14:29:25.269908+00:00",
+    "tour": "UTR",
+    "tournament": "UTR PTT Saitama Women 01",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1118910": {
+    "id": "1118910",
+    "home": "Nathan Anthony Barki",
+    "away": "Gunawan Trismuwantara",
+    "pick": "Nathan Anthony Barki",
+    "probability": 0.5292812434406772,
+    "odds": -140,
+    "marketFavorite": "Nathan Anthony Barki",
+    "start": "2026-12-30T04:00:00Z",
+    "recorded": "2026-12-29T14:29:25.269908+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Indonesia",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
