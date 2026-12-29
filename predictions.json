@@ -11486,7 +11486,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-29T02:40:07.827718+00:00"
+    "stats_checked_at": "2026-12-29T09:36:19.229296+00:00"
   },
   "1116437": {
     "id": "1116437",
@@ -11655,8 +11655,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-29T09:36:18.500872+00:00",
+    "winner": "Shihomi Li Xuan Leong",
+    "score": "Shihomi Li Xuan Leong 2–1 Soha Sadiq (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T09:36:18.500975+00:00"
   },
   "1118387": {
     "id": "1118387",
@@ -11672,7 +11677,8 @@
     "tournament": "ITF Women Qual. Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Low"
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-29T09:36:18.706230+00:00"
   },
   "1118292": {
     "id": "1118292",
@@ -11719,8 +11725,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-29T09:36:18.895383+00:00",
+    "winner": "Thasaporn Naklo",
+    "score": "Thasaporn Naklo 2–1 Zuzanna Bednarz (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T09:36:18.895439+00:00"
   },
   "1118315": {
     "id": "1118315",
