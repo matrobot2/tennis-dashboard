@@ -11693,8 +11693,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-29T11:59:57.574808+00:00",
+    "winner": "Ikumi Yamazaki",
+    "score": "Akanksha Dileep Nitture 0–2 Ikumi Yamazaki (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T11:59:57.574878+00:00"
   },
   "1118293": {
     "id": "1118293",
@@ -11751,8 +11756,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-29T11:59:58.100957+00:00",
+    "winner": "Ekaterina Yashina",
+    "score": "Zeel Desai 1–2 Ekaterina Yashina (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-29T11:59:58.101016+00:00"
   },
   "1118755": {
     "id": "1118755",
