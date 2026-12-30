@@ -11920,8 +11920,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T19:59:18.759018+00:00",
+    "winner": "Alex Marti Pujolras",
+    "score": "Taha Baadi 1–2 Alex Marti Pujolras (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T19:59:18.759078+00:00"
   },
   "1119845": {
     "id": "1119845",
@@ -11936,8 +11941,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T19:59:18.902855+00:00",
+    "winner": "Calvin Hemery",
+    "score": "Calvin Hemery 2–0 Amine Jamji (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T19:59:18.902912+00:00"
   },
   "1121706": {
     "id": "1121706",
