@@ -11624,7 +11624,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-30T02:22:20.374077+00:00"
+    "stats_checked_at": "2026-12-30T08:51:21.799233+00:00"
   },
   "1118260": {
     "id": "1118260",
@@ -11800,7 +11800,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-30T01:27:50.402131+00:00"
+    "stats_checked_at": "2026-12-30T08:51:21.389353+00:00"
   },
   "1118895": {
     "id": "1118895",
@@ -12187,8 +12187,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T08:51:21.171313+00:00",
+    "winner": "Shihomi Li Xuan Leong",
+    "score": "Hiroko Kuwata 0–2 Shihomi Li Xuan Leong (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T08:51:21.171381+00:00"
   },
   "1118623": {
     "id": "1118623",
