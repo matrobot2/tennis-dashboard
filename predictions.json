@@ -12171,8 +12171,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T09:35:54.350863+00:00",
+    "winner": "Elina Nepliy",
+    "score": "Elina Nepliy 2–0 Madhurima Sawant (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T09:35:54.350926+00:00"
   },
   "1125189": {
     "id": "1125189",
@@ -12288,8 +12293,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T09:35:54.161710+00:00",
+    "winner": "Ryuki Matsuda",
+    "score": "Florent Bax 1–3 Ryuki Matsuda (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T09:35:54.161804+00:00"
   },
   "1123691": {
     "id": "1123691",
