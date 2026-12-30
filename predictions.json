@@ -12012,8 +12012,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-30T07:00:29.806737+00:00",
+    "winner": "Alexander Chang",
+    "score": "Pierre Delage 1–3 Alexander Chang (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T07:00:29.806803+00:00"
   },
   "1121717": {
     "id": "1121717",
