@@ -11996,8 +11996,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T08:01:56.396275+00:00",
+    "winner": "Robert Strombachs",
+    "score": "Robert Strombachs 2–0 Arjun Mehrotra (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T08:01:56.396329+00:00"
   },
   "1118585": {
     "id": "1118585",
@@ -12086,8 +12091,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T08:01:57.240005+00:00",
+    "winner": "Ryotaro Taguchi",
+    "score": "Ryotaro Taguchi 2–0 Pierre Yves Bailly (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T08:01:57.240056+00:00"
   },
   "1118654": {
     "id": "1118654",
@@ -12102,8 +12112,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T08:01:56.602008+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–0 Kamilla Bartone (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T08:01:56.602069+00:00"
   },
   "1120415": {
     "id": "1120415",
@@ -12118,8 +12133,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T08:01:56.847117+00:00",
+    "winner": "Reina Goto",
+    "score": "Reina Goto 2–0 Kashish Bhatia (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T08:01:56.847165+00:00"
   },
   "1125184": {
     "id": "1125184",
@@ -12135,7 +12155,8 @@
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "Moderate"
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T08:01:57.046108+00:00"
   },
   "1125183": {
     "id": "1125183",
