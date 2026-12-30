@@ -12234,8 +12234,13 @@
     "tour": "ITF",
     "tournament": "ITF Women India",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-30T11:39:14.049999+00:00",
+    "winner": "Alyssa Reguer",
+    "score": "Anya Arora 1–2 Alyssa Reguer (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T11:39:14.050064+00:00"
   },
   "1123689": {
     "id": "1123689",
