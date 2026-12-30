@@ -11624,7 +11624,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-30T08:51:21.799233+00:00"
+    "stats_checked_at": "2026-12-30T16:03:27.486450+00:00"
   },
   "1118260": {
     "id": "1118260",
@@ -12450,8 +12450,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T16:03:27.225267+00:00",
+    "winner": "Ke Ren",
+    "score": "Ke Ren 2–1 Mirjana Jovanovic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T16:03:27.225333+00:00"
   },
   "1125717": {
     "id": "1125717",
