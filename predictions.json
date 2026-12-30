@@ -11486,7 +11486,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-30T10:20:21.025535+00:00"
+    "stats_checked_at": "2026-12-30T16:44:43.530861+00:00"
   },
   "1116437": {
     "id": "1116437",
@@ -11678,7 +11678,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-30T10:20:19.841885+00:00"
+    "stats_checked_at": "2026-12-30T16:44:43.485256+00:00"
   },
   "1118292": {
     "id": "1118292",
@@ -11836,8 +11836,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Morocco",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-30T16:44:43.425475+00:00",
+    "winner": "Sean Cuenin",
+    "score": "Zangar Nurlanuly 1–2 Sean Cuenin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T16:44:43.425542+00:00"
   },
   "1120119": {
     "id": "1120119",
