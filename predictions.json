@@ -11800,7 +11800,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-30T08:51:21.389353+00:00"
+    "stats_checked_at": "2026-12-30T15:18:52.441337+00:00"
   },
   "1118895": {
     "id": "1118895",
@@ -11852,8 +11852,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T15:18:52.069210+00:00",
+    "winner": "Kirill Kivattsev",
+    "score": "Gerard Campana Lee 1–3 Kirill Kivattsev (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T15:18:52.069277+00:00"
   },
   "1119844": {
     "id": "1119844",
@@ -12461,8 +12466,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Loss",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-30T15:18:52.329395+00:00",
+    "winner": "Mia Wainwright",
+    "score": "Abigeyle Bhopal 0–2 Mia Wainwright (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T15:18:52.329467+00:00"
   },
   "1125720": {
     "id": "1125720",
@@ -12477,8 +12487,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T15:18:52.384053+00:00",
+    "winner": "Jay Clarke",
+    "score": "Jay Clarke 2–0 Gabriele Pennaforti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T15:18:52.384105+00:00"
   },
   "1125825": {
     "id": "1125825",
@@ -12493,8 +12508,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T15:18:52.128527+00:00",
+    "winner": "Ryan Nijboer",
+    "score": "Ryan Nijboer 2–1 Bruno Pujol Navarro (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T15:18:52.128608+00:00"
   },
   "1126646": {
     "id": "1126646",
