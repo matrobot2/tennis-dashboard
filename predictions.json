@@ -12213,8 +12213,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T11:01:52.943103+00:00",
+    "winner": "Ella Seidel",
+    "score": "Ella Seidel 3–1 Anchisa Chanta (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T11:01:52.943166+00:00"
   },
   "1125240": {
     "id": "1125240",
