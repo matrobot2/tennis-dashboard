@@ -11390,7 +11390,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-30T12:25:12.109712+00:00"
+    "stats_checked_at": "2026-12-30T19:07:44.128543+00:00"
   },
   "1116355": {
     "id": "1116355",
@@ -11878,8 +11878,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T19:07:43.917923+00:00",
+    "winner": "Yassine Dlimi",
+    "score": "Walid Ahouda 1–2 Yassine Dlimi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T19:07:43.917987+00:00"
   },
   "1119934": {
     "id": "1119934",
