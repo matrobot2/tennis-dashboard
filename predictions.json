@@ -12414,5 +12414,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate"
+  },
+  "1126646": {
+    "id": "1126646",
+    "home": "Ben Shelton",
+    "away": "Alexander Shevchenko",
+    "pick": "Ben Shelton",
+    "probability": 0.7520252664820365,
+    "odds": -890,
+    "marketFavorite": "Ben Shelton",
+    "start": "2027-01-02T11:00:00Z",
+    "recorded": "2026-12-30T00:20:57.252538+00:00",
+    "tour": "Team",
+    "tournament": "United Cup Men Singles - Round Robin",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1126647": {
+    "id": "1126647",
+    "home": "Yannick Hanfmann",
+    "away": "Jerome Kym",
+    "pick": "Yannick Hanfmann",
+    "probability": 0.618339621974838,
+    "odds": 103,
+    "marketFavorite": "Jerome Kym",
+    "start": "2027-01-03T02:00:00Z",
+    "recorded": "2026-12-30T00:20:57.252538+00:00",
+    "tour": "Team",
+    "tournament": "United Cup Men Singles - Round Robin",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
