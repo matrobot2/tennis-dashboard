@@ -12028,8 +12028,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T05:11:10.140885+00:00",
+    "winner": "Moez Echargui",
+    "score": "Anthony Susanto 0–2 Moez Echargui (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T05:11:10.140940+00:00"
   },
   "1121836": {
     "id": "1121836",
