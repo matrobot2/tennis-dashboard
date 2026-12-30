@@ -11884,8 +11884,13 @@
     "tour": "ITF",
     "tournament": "M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-30T14:23:46.805691+00:00",
+    "winner": "Alexandre Aubriot",
+    "score": "Iannis Miletich 0–2 Alexandre Aubriot (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T14:23:46.805784+00:00"
   },
   "1121459": {
     "id": "1121459",
@@ -12156,7 +12161,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-30T08:01:57.046108+00:00"
+    "stats_checked_at": "2026-12-30T14:23:47.201090+00:00"
   },
   "1125183": {
     "id": "1125183",
@@ -12382,8 +12387,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-30T14:23:46.983368+00:00",
+    "winner": "Jiangxue Han",
+    "score": "Jiangxue Han 2–0 Ela Plosnik (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-30T14:23:46.983430+00:00"
   },
   "1125721": {
     "id": "1125721",
