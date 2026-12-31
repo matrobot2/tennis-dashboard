@@ -12697,8 +12697,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T08:37:14.790366+00:00",
+    "winner": "Robert Strombachs",
+    "score": "Robert Strombachs 2–1 Calvin Mueller (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T08:37:14.790415+00:00"
   },
   "1127174": {
     "id": "1127174",
@@ -12713,8 +12718,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-31T08:37:14.731716+00:00",
+    "winner": "Moez Echargui",
+    "score": "Azuma Visaya 1–2 Moez Echargui (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T08:37:14.731777+00:00"
   },
   "1127286": {
     "id": "1127286",
