@@ -12186,7 +12186,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-30T20:40:00.226169+00:00"
+    "stats_checked_at": "2026-12-31T02:48:13.257442+00:00"
   },
   "1125183": {
     "id": "1125183",
@@ -13004,5 +13004,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1128033": {
+    "id": "1128033",
+    "home": "Calvin Hemery",
+    "away": "Youssef Kadiri Hassani",
+    "pick": "Calvin Hemery",
+    "probability": 0.8152651341431012,
+    "odds": -800,
+    "marketFavorite": "Calvin Hemery",
+    "start": "2026-12-31T11:00:00Z",
+    "recorded": "2026-12-31T02:48:12.748492+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
