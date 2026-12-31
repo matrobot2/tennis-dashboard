@@ -11624,7 +11624,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-31T17:29:03.760223+00:00"
+    "stats_checked_at": "2026-12-31T23:51:43.045749+00:00"
   },
   "1118260": {
     "id": "1118260",
@@ -13115,7 +13115,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-31T17:29:01.725315+00:00"
+    "stats_checked_at": "2026-12-31T23:51:42.782325+00:00"
   },
   "1128033": {
     "id": "1128033",
