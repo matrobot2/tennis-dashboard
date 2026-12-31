@@ -12739,8 +12739,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T13:32:13.588352+00:00",
+    "winner": "Elina Nepliy",
+    "score": "Elina Nepliy 2–1 Shihomi Li Xuan Leong (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T13:32:13.588405+00:00"
   },
   "1127291": {
     "id": "1127291",
@@ -12755,8 +12760,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T13:32:13.339176+00:00",
+    "winner": "Ekaterina Yashina",
+    "score": "Ekaterina Yashina 3–1 Ksenia Zaytseva (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T13:32:13.339251+00:00"
   },
   "1127355": {
     "id": "1127355",
@@ -12772,7 +12782,8 @@
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T13:32:13.465282+00:00"
   },
   "1127168": {
     "id": "1127168",
@@ -12787,8 +12798,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T13:32:13.856325+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–0 Reina Goto (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T13:32:13.856377+00:00"
   },
   "1127352": {
     "id": "1127352",
@@ -12803,8 +12819,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T13:32:13.726124+00:00",
+    "winner": "Zuzanna Pawlikowska",
+    "score": "Alyssa Reguer 0–2 Zuzanna Pawlikowska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T13:32:13.726175+00:00"
   },
   "1127363": {
     "id": "1127363",
