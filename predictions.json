@@ -12186,7 +12186,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-31T09:24:30.650521+00:00"
+    "stats_checked_at": "2026-12-31T16:01:28.150873+00:00"
   },
   "1125183": {
     "id": "1125183",
@@ -13071,8 +13071,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T16:01:28.033843+00:00",
+    "winner": "Kirill Kivattsev",
+    "score": "Kirill Kivattsev 2–1 Sean Cuenin (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T16:01:28.033903+00:00"
   },
   "1128034": {
     "id": "1128034",
@@ -13124,8 +13129,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2026-12-31T16:01:27.964879+00:00",
+    "winner": "Calvin Hemery",
+    "score": "Calvin Hemery 2–1 Youssef Kadiri Hassani (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T16:01:27.964946+00:00"
   },
   "1128150": {
     "id": "1128150",
