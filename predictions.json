@@ -11624,7 +11624,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-30T22:13:41.143141+00:00"
+    "stats_checked_at": "2026-12-31T04:29:48.848559+00:00"
   },
   "1118260": {
     "id": "1118260",
@@ -13017,6 +13017,38 @@
     "recorded": "2026-12-31T02:48:12.748492+00:00",
     "tour": "ITF",
     "tournament": "ITF Men Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1128150": {
+    "id": "1128150",
+    "home": "Alina Shcherbinina",
+    "away": "Scarlett Nicholson",
+    "pick": "Alina Shcherbinina",
+    "probability": 0.5909642822736422,
+    "odds": -900,
+    "marketFavorite": "Alina Shcherbinina",
+    "start": "2026-12-31T15:55:00Z",
+    "recorded": "2026-12-31T04:29:48.266184+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Waco USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1128708": {
+    "id": "1128708",
+    "home": "Taly Licht",
+    "away": "Leena Bennetto",
+    "pick": "Taly Licht",
+    "probability": 0.5019284054536262,
+    "odds": -900,
+    "marketFavorite": "Taly Licht",
+    "start": "2026-12-31T17:00:00Z",
+    "recorded": "2026-12-31T04:29:48.266184+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Waco USA",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
