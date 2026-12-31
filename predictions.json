@@ -11678,7 +11678,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-31T05:27:14.113585+00:00"
+    "stats_checked_at": "2026-12-31T11:42:04.619787+00:00"
   },
   "1118292": {
     "id": "1118292",
@@ -12883,8 +12883,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T11:42:04.312674+00:00",
+    "winner": "Ke Ren",
+    "score": "Louna Zoppas 0–2 Ke Ren (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T11:42:04.312733+00:00"
   },
   "1127012": {
     "id": "1127012",
