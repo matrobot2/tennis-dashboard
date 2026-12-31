@@ -12676,8 +12676,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Indonesia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T07:45:20.281928+00:00",
+    "winner": "Sam Ryan Ziegann",
+    "score": "Pawit Sornlaksup 1–2 Sam Ryan Ziegann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T07:45:20.281987+00:00"
   },
   "1127172": {
     "id": "1127172",
