@@ -12835,8 +12835,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T12:28:10.925085+00:00",
+    "winner": "Eva Zabolotnaia",
+    "score": "Jiangxue Han 0–2 Eva Zabolotnaia (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T12:28:10.925141+00:00"
   },
   "1127866": {
     "id": "1127866",
@@ -12851,8 +12856,13 @@
     "tour": "ITF",
     "tournament": "ITF W15 Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T12:28:11.107488+00:00",
+    "winner": "Astrid Cirotte",
+    "score": "Astrid Cirotte 2–1 Margot Phanthala (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T12:28:11.107543+00:00"
   },
   "1127873": {
     "id": "1127873",
@@ -12867,8 +12877,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T12:28:10.752732+00:00",
+    "winner": "Sydney Zick",
+    "score": "Sydney Zick 2–0 Timofei Derepasko (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T12:28:10.752840+00:00"
   },
   "1127888": {
     "id": "1127888",
