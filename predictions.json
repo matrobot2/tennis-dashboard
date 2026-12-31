@@ -12840,8 +12840,13 @@
     "tour": "ITF",
     "tournament": "ITF W35 Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T14:24:00.012162+00:00",
+    "winner": "Victoria Milovanova",
+    "score": "Sandeepti Singh Rao 0–2 Victoria Milovanova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T14:24:00.012222+00:00"
   },
   "1127851": {
     "id": "1127851",
@@ -12940,8 +12945,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Tunisia",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2026-12-31T14:24:01.683225+00:00",
+    "winner": "Ada Kumru",
+    "score": "Ada Kumru 2–0 Barbora Michalkova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T14:24:01.683272+00:00"
   },
   "1127865": {
     "id": "1127865",
@@ -12956,8 +12966,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T14:24:01.205812+00:00",
+    "winner": "Toufik Sahtali",
+    "score": "Omar Knani 0–2 Toufik Sahtali (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T14:24:01.205876+00:00"
   },
   "1127872": {
     "id": "1127872",
@@ -12972,8 +12987,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T14:24:01.761892+00:00",
+    "winner": "Maria Sholokhova",
+    "score": "Katerina Mandelikova 0–2 Maria Sholokhova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T14:24:01.761948+00:00"
   },
   "1127953": {
     "id": "1127953",
@@ -12988,8 +13008,13 @@
     "tour": "ITF",
     "tournament": "ITF Men - Monastir (TUN)",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Win",
+    "confidence": "Moderate",
+    "stats_checked_at": "2026-12-31T14:24:00.095791+00:00",
+    "winner": "Kasra Rahmani",
+    "score": "Kasra Rahmani 2–0 Essa Qabazard (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2026-12-31T14:24:00.095844+00:00"
   },
   "1127940": {
     "id": "1127940",
