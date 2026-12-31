@@ -11678,7 +11678,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low",
-    "stats_checked_at": "2026-12-31T11:42:04.619787+00:00"
+    "stats_checked_at": "2026-12-31T18:10:31.551381+00:00"
   },
   "1118292": {
     "id": "1118292",
@@ -13505,5 +13505,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1129716": {
+    "id": "1129716",
+    "home": "Gabriele Bosio",
+    "away": "Giovanni Ciocca",
+    "pick": "Gabriele Bosio",
+    "probability": 0.6327391116198803,
+    "odds": -900,
+    "marketFavorite": "Gabriele Bosio",
+    "start": "2027-01-01T10:00:00Z",
+    "recorded": "2026-12-31T18:10:27.934077+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M15 Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
