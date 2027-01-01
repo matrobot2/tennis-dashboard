@@ -13231,8 +13231,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T01:33:09.233247+00:00",
+    "winner": "Aliaksandra Sasnovich",
+    "score": "Aliaksandra Sasnovich 2–0 Maddison Inglis (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T01:33:09.233313+00:00"
   },
   "1129279": {
     "id": "1129279",
