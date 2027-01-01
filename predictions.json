@@ -12186,7 +12186,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-31T22:10:10.082607+00:00"
+    "stats_checked_at": "2027-01-01T04:18:33.097833+00:00"
   },
   "1125183": {
     "id": "1125183",
@@ -13289,8 +13289,13 @@
     "tour": "WTA",
     "tournament": "WTA Qual. Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T04:18:32.995151+00:00",
+    "winner": "Rebecca Sramkova",
+    "score": "Polina Kudermetova 1–2 Rebecca Sramkova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T04:18:32.995214+00:00"
   },
   "1129506": {
     "id": "1129506",
@@ -13375,7 +13380,8 @@
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T04:18:33.047612+00:00"
   },
   "1129504": {
     "id": "1129504",
