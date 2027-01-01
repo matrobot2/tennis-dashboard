@@ -13305,8 +13305,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T03:21:39.553793+00:00",
+    "winner": "Olivia Gadecki",
+    "score": "Oleksandra Oliynykova 0–2 Olivia Gadecki (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T03:21:39.553855+00:00"
   },
   "1129507": {
     "id": "1129507",
@@ -13531,5 +13536,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1130221": {
+    "id": "1130221",
+    "home": "Calvin Hemery",
+    "away": "Alex Marti Pujolras",
+    "pick": "Calvin Hemery",
+    "probability": 0.5565019637437182,
+    "odds": -150,
+    "marketFavorite": "Calvin Hemery",
+    "start": "2027-01-01T11:00:00Z",
+    "recorded": "2027-01-01T03:21:38.976039+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1130314": {
+    "id": "1130314",
+    "home": "Branko Djuric",
+    "away": "Kirill Kivattsev",
+    "pick": "Branko Djuric",
+    "probability": 0.5392215036873763,
+    "odds": -400,
+    "marketFavorite": "Branko Djuric",
+    "start": "2027-01-01T11:00:00Z",
+    "recorded": "2027-01-01T03:21:38.976039+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1130517": {
+    "id": "1130517",
+    "home": "Ryan Nijboer",
+    "away": "Tiago Pereira",
+    "pick": "Tiago Pereira",
+    "probability": 0.570095149064709,
+    "odds": -150,
+    "marketFavorite": "Tiago Pereira",
+    "start": "2027-01-01T11:00:00Z",
+    "recorded": "2027-01-01T03:21:38.976039+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
