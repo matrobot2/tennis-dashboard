@@ -14430,5 +14430,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1128732": {
+    "id": "1128732",
+    "home": "Tamara Korpatsch",
+    "away": "Belinda Bencic",
+    "pick": "Belinda Bencic",
+    "probability": 0.7301660295307272,
+    "odds": -870,
+    "marketFavorite": "Belinda Bencic",
+    "start": "2027-01-03T03:30:00Z",
+    "recorded": "2027-01-01T17:46:52.069311+00:00",
+    "tour": "Team",
+    "tournament": "United Cup Women Singles - Round Robin",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
