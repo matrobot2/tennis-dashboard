@@ -12783,7 +12783,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T09:20:04.805501+00:00"
+    "stats_checked_at": "2027-01-01T15:44:42.103732+00:00"
   },
   "1127168": {
     "id": "1127168",
@@ -13570,8 +13570,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T15:44:41.304739+00:00",
+    "winner": "Amarni Banks",
+    "score": "Eva Zabolotnaia 0–2 Amarni Banks (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T15:44:41.304794+00:00"
   },
   "1129716": {
     "id": "1129716",
@@ -13628,8 +13633,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T15:44:41.095099+00:00",
+    "winner": "Kirill Kivattsev",
+    "score": "Branko Djuric 1–3 Kirill Kivattsev (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T15:44:41.095169+00:00"
   },
   "1130517": {
     "id": "1130517",
