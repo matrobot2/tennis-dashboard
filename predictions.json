@@ -13470,8 +13470,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T13:11:11.886778+00:00",
+    "winner": "Shrivalli Rashmikaa Bhamidipaty",
+    "score": "Ella Seidel 0–2 Shrivalli Rashmikaa Bhamidipaty (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T13:11:11.886846+00:00"
   },
   "1129757": {
     "id": "1129757",
