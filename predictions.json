@@ -12186,7 +12186,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2027-01-01T04:18:33.097833+00:00"
+    "stats_checked_at": "2027-01-01T10:49:21.443485+00:00"
   },
   "1125183": {
     "id": "1125183",
@@ -13392,7 +13392,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T04:18:33.047612+00:00"
+    "stats_checked_at": "2027-01-01T10:49:21.251975+00:00"
   },
   "1129504": {
     "id": "1129504",
@@ -13428,8 +13428,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Pune",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T10:49:20.864153+00:00",
+    "winner": "Sahaja Yamalapalli",
+    "score": "Sahaja Yamalapalli 2–1 Zuzanna Pawlikowska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T10:49:20.864222+00:00"
   },
   "1129518": {
     "id": "1129518",
@@ -13444,8 +13449,13 @@
     "tour": "ITF",
     "tournament": "ITF Women India",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T10:49:21.064077+00:00",
+    "winner": "Ekaterina Yashina",
+    "score": "Elina Nepliy 1–2 Ekaterina Yashina (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T10:49:21.064142+00:00"
   },
   "1129478": {
     "id": "1129478",
