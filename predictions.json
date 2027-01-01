@@ -12783,7 +12783,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2026-12-31T19:41:19.291405+00:00"
+    "stats_checked_at": "2027-01-01T02:27:07.285702+00:00"
   },
   "1127168": {
     "id": "1127168",
@@ -13215,8 +13215,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Moderate"
+    "result": "Loss",
+    "confidence": "Moderate",
+    "stats_checked_at": "2027-01-01T02:27:06.939532+00:00",
+    "winner": "Lizette Cabrera",
+    "score": "Lizette Cabrera 2–0 Kristina Liutova (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T02:27:06.939610+00:00"
   },
   "1129503": {
     "id": "1129503",
