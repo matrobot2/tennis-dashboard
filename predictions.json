@@ -13115,7 +13115,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T12:10:50.086594+00:00"
+    "stats_checked_at": "2027-01-01T18:16:57.050915+00:00"
   },
   "1128033": {
     "id": "1128033",
@@ -14443,6 +14443,38 @@
     "recorded": "2027-01-01T17:46:52.069311+00:00",
     "tour": "Team",
     "tournament": "United Cup Women Singles - Round Robin",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1134651": {
+    "id": "1134651",
+    "home": "Maria Sholokhova",
+    "away": "Ada Kumru",
+    "pick": "Maria Sholokhova",
+    "probability": 0.6560283718408034,
+    "odds": -330,
+    "marketFavorite": "Maria Sholokhova",
+    "start": "2027-01-02T09:00:00Z",
+    "recorded": "2027-01-01T18:16:56.284772+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1134653": {
+    "id": "1134653",
+    "home": "Astrid Cirotte",
+    "away": "Amarni Banks",
+    "pick": "Amarni Banks",
+    "probability": 0.7011101078413808,
+    "odds": -750,
+    "marketFavorite": "Amarni Banks",
+    "start": "2027-01-02T09:00:00Z",
+    "recorded": "2027-01-01T18:16:56.284772+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
