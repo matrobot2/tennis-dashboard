@@ -13374,7 +13374,8 @@
     "tournament": "WTA Qual. Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T07:29:38.986026+00:00"
   },
   "1129512": {
     "id": "1129512",
@@ -13406,8 +13407,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T07:29:38.651567+00:00",
+    "winner": "Jil Teichmann",
+    "score": "Jil Teichmann 2–0 Katarzyna Kawa (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T07:29:38.651627+00:00"
   },
   "1129476": {
     "id": "1129476",
