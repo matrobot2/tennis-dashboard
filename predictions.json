@@ -14397,5 +14397,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1134555": {
+    "id": "1134555",
+    "home": "Alice Pesci",
+    "away": "Yuna Sugiyama",
+    "pick": "Alice Pesci",
+    "probability": 0.6055730730591047,
+    "odds": -120,
+    "marketFavorite": "Alice Pesci",
+    "start": "2027-01-02T01:00:00Z",
+    "recorded": "2027-01-01T16:29:54.000880+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Series (W)",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
+  },
+  "1132646": {
+    "id": "1132646",
+    "home": "Hugh Winter",
+    "away": "Stefan Vujic",
+    "pick": "Hugh Winter",
+    "probability": 0.542066412495575,
+    "odds": 250,
+    "marketFavorite": "Stefan Vujic",
+    "start": "2027-01-02T02:00:00Z",
+    "recorded": "2027-01-01T16:29:54.000880+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Craigieburn AUS",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
