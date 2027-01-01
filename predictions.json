@@ -13512,8 +13512,13 @@
     "tour": "ITF",
     "tournament": "ITF Women Monastir",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T15:00:24.764875+00:00",
+    "winner": "Astrid Cirotte",
+    "score": "Astrid Cirotte 2–1 Ke Ren (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T15:00:24.764947+00:00"
   },
   "1129903": {
     "id": "1129903",
@@ -13602,8 +13607,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T15:00:25.446412+00:00",
+    "winner": "Calvin Hemery",
+    "score": "Calvin Hemery 2–0 Alex Marti Pujolras (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T15:00:25.446472+00:00"
   },
   "1130314": {
     "id": "1130314",
@@ -13634,8 +13644,13 @@
     "tour": "ITF",
     "tournament": "ITF Men Marrakech",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T15:00:25.630242+00:00",
+    "winner": "Tiago Pereira",
+    "score": "Ryan Nijboer 1–2 Tiago Pereira (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T15:00:25.630298+00:00"
   },
   "1132370": {
     "id": "1132370",
