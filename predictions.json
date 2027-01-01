@@ -14478,5 +14478,37 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1134636": {
+    "id": "1134636",
+    "home": "Kasra Rahmani",
+    "away": "Gabriele Bosio",
+    "pick": "Kasra Rahmani",
+    "probability": 0.5539004882188779,
+    "odds": -425,
+    "marketFavorite": "Kasra Rahmani",
+    "start": "2027-01-02T09:00:00Z",
+    "recorded": "2027-01-01T19:41:05.438307+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1134650": {
+    "id": "1134650",
+    "home": "Hazem Naw",
+    "away": "Toufik Sahtali",
+    "pick": "Toufik Sahtali",
+    "probability": 0.5767412110181394,
+    "odds": 160,
+    "marketFavorite": "Hazem Naw",
+    "start": "2027-01-02T09:00:00Z",
+    "recorded": "2027-01-01T19:41:05.438307+00:00",
+    "tour": "ITF",
+    "tournament": "ITF Men Monastir",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
