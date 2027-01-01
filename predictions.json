@@ -11800,7 +11800,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Moderate",
-    "stats_checked_at": "2026-12-31T22:50:53.878385+00:00"
+    "stats_checked_at": "2027-01-01T05:16:01.881093+00:00"
   },
   "1118895": {
     "id": "1118895",
@@ -13257,8 +13257,13 @@
     "tour": "ITF",
     "tournament": "ITF M25 Bali",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T05:16:01.141904+00:00",
+    "winner": "Aziz Dougaz",
+    "score": "Sam Ryan Ziegann 0–2 Aziz Dougaz (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T05:16:01.141969+00:00"
   },
   "1127364": {
     "id": "1127364",
@@ -13331,8 +13336,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-01T05:16:01.748218+00:00",
+    "winner": "Lucia Bronzetti",
+    "score": "Tahlia Kokkinis 0–2 Lucia Bronzetti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-01T05:16:01.748287+00:00"
   },
   "1129256": {
     "id": "1129256",
