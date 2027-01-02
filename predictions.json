@@ -13115,7 +13115,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T18:16:57.050915+00:00"
+    "stats_checked_at": "2027-01-02T01:16:45.141382+00:00"
   },
   "1128033": {
     "id": "1128033",
@@ -13746,7 +13746,8 @@
     "tournament": "WTA Qual. Auckland",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T01:16:44.686905+00:00"
   },
   "1132683": {
     "id": "1132683",
