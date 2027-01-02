@@ -13853,7 +13853,8 @@
     "tournament": "ITF Men Bali",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T08:08:14.986579+00:00"
   },
   "1133131": {
     "id": "1133131",
@@ -14076,8 +14077,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "Low"
+    "result": "Win",
+    "confidence": "Low",
+    "stats_checked_at": "2027-01-02T08:08:16.300315+00:00",
+    "winner": "Ethan Quinn",
+    "score": "Ethan Quinn 2–1 Casey Hoole (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T08:08:16.300388+00:00"
   },
   "1132383": {
     "id": "1132383",
@@ -14129,8 +14135,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T08:08:16.110300+00:00",
+    "winner": "Maria Timofeeva",
+    "score": "Maria Timofeeva 3–2 Jil Teichmann (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T08:08:16.110361+00:00"
   },
   "1133811": {
     "id": "1133811",
@@ -14864,6 +14875,70 @@
     "recorded": "2027-01-02T07:22:04.816381+00:00",
     "tour": "WTA",
     "tournament": "WTA - Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1130213": {
+    "id": "1130213",
+    "home": "Stijn Paardekooper",
+    "away": "Peter Alam",
+    "pick": "Stijn Paardekooper",
+    "probability": 0.6385916217007793,
+    "odds": -275,
+    "marketFavorite": "Stijn Paardekooper",
+    "start": "2027-01-02T10:30:00Z",
+    "recorded": "2027-01-02T08:08:14.109279+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Men Arnhem NLD",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
+  },
+  "1135491": {
+    "id": "1135491",
+    "home": "Max Purcell",
+    "away": "Henrique Rocha",
+    "pick": "Henrique Rocha",
+    "probability": 0.7579138923940785,
+    "odds": 144,
+    "marketFavorite": "Max Purcell",
+    "start": "2027-01-03T00:00:00Z",
+    "recorded": "2027-01-02T08:08:14.109279+00:00",
+    "tour": "ATP",
+    "tournament": "ATP Brisbane, Australia Men Singles Qualification",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1128733": {
+    "id": "1128733",
+    "home": "Talia Gibson",
+    "away": "Emma Raducanu",
+    "pick": "Talia Gibson",
+    "probability": 0.5258522256081815,
+    "odds": 116,
+    "marketFavorite": "Emma Raducanu",
+    "start": "2027-01-03T06:30:00Z",
+    "recorded": "2027-01-02T08:08:14.109279+00:00",
+    "tour": "Team",
+    "tournament": "United Cup Women Singles - Round Robin",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135523": {
+    "id": "1135523",
+    "home": "Sinja Kraus",
+    "away": "Darja Vidmanova",
+    "pick": "Sinja Kraus",
+    "probability": 0.5886524271762725,
+    "odds": -110,
+    "marketFavorite": "Sinja Kraus",
+    "start": "2027-01-03T22:00:00Z",
+    "recorded": "2027-01-02T08:08:14.109279+00:00",
+    "tour": "WTA",
+    "tournament": "WTA Auckland",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
