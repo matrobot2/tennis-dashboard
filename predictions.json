@@ -14071,8 +14071,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T09:34:35.482909+00:00",
+    "winner": "Titouan Droguet",
+    "score": "Titouan Droguet 2–0 Philip Sekulic (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T09:34:35.482980+00:00"
   },
   "1133140": {
     "id": "1133140",
