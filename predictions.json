@@ -13809,8 +13809,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T03:25:53.830612+00:00",
+    "winner": "Max Purcell",
+    "score": "Marco Trungelliti 2–3 Max Purcell (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T03:25:53.830662+00:00"
   },
   "1133137": {
     "id": "1133137",
