@@ -13375,7 +13375,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T02:47:27.865292+00:00"
+    "stats_checked_at": "2027-01-02T08:56:27.768565+00:00"
   },
   "1129512": {
     "id": "1129512",
@@ -13837,7 +13837,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T02:47:27.715742+00:00"
+    "stats_checked_at": "2027-01-02T08:56:27.694811+00:00"
   },
   "1132439": {
     "id": "1132439",
@@ -14029,8 +14029,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T08:56:24.316032+00:00",
+    "winner": "Otto Virtanen",
+    "score": "Borna Gojo 0–2 Otto Virtanen (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T08:56:24.316131+00:00"
   },
   "1133134": {
     "id": "1133134",
@@ -14045,8 +14050,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T08:56:24.369009+00:00",
+    "winner": "Nishesh Basavareddy",
+    "score": "Sho Shimabukuro 0–2 Nishesh Basavareddy (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T08:56:24.369095+00:00"
   },
   "1133138": {
     "id": "1133138",
