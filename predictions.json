@@ -13375,7 +13375,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T20:21:01.591988+00:00"
+    "stats_checked_at": "2027-01-02T02:47:27.865292+00:00"
   },
   "1129512": {
     "id": "1129512",
@@ -13826,7 +13826,8 @@
     "tournament": "ATP Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T02:47:27.715742+00:00"
   },
   "1132439": {
     "id": "1132439",
@@ -13905,8 +13906,13 @@
     "tour": "WTA",
     "tournament": "WTA Qual. Auckland",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T02:47:27.813348+00:00",
+    "winner": "Oksana Selekhmeteva",
+    "score": "Oksana Selekhmeteva 2–0 Monique Barry (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T02:47:27.813407+00:00"
   },
   "1132385": {
     "id": "1132385",
