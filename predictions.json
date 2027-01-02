@@ -13115,7 +13115,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T07:22:05.535827+00:00"
+    "stats_checked_at": "2027-01-02T13:43:03.883139+00:00"
   },
   "1128033": {
     "id": "1128033",
@@ -13392,7 +13392,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T06:20:32.990772+00:00"
+    "stats_checked_at": "2027-01-02T13:43:03.313203+00:00"
   },
   "1129504": {
     "id": "1129504",
@@ -13556,7 +13556,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T06:20:32.843185+00:00"
+    "stats_checked_at": "2027-01-02T13:43:02.433380+00:00"
   },
   "1129890": {
     "id": "1129890",
@@ -13757,7 +13757,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T07:22:05.462502+00:00"
+    "stats_checked_at": "2027-01-02T13:43:03.504297+00:00"
   },
   "1132683": {
     "id": "1132683",
@@ -15907,6 +15907,38 @@
     "recorded": "2027-01-02T13:02:09.780652+00:00",
     "tour": "WTA",
     "tournament": "WTA Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1136210": {
+    "id": "1136210",
+    "home": "Taiyo Yamanaka",
+    "away": "Shunsuke Nakagawa",
+    "pick": "Shunsuke Nakagawa",
+    "probability": 0.504518700217951,
+    "odds": -152,
+    "marketFavorite": "Shunsuke Nakagawa",
+    "start": "2027-01-02T22:00:00Z",
+    "recorded": "2027-01-02T13:43:01.102095+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Noumea Challenger",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1136209": {
+    "id": "1136209",
+    "home": "Yusuke Kusuhara",
+    "away": "Jesse Delaney",
+    "pick": "Yusuke Kusuhara",
+    "probability": 0.6840403019965456,
+    "odds": -270,
+    "marketFavorite": "Yusuke Kusuhara",
+    "start": "2027-01-03T04:00:00Z",
+    "recorded": "2027-01-02T13:43:01.102095+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Noumea, New Caledonia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
