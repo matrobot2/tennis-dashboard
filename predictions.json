@@ -13115,7 +13115,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T01:16:45.141382+00:00"
+    "stats_checked_at": "2027-01-02T07:22:05.535827+00:00"
   },
   "1128033": {
     "id": "1128033",
@@ -13757,7 +13757,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-02T01:16:44.686905+00:00"
+    "stats_checked_at": "2027-01-02T07:22:05.462502+00:00"
   },
   "1132683": {
     "id": "1132683",
@@ -13986,8 +13986,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T07:22:05.324063+00:00",
+    "winner": "Benjamin Bonzi",
+    "score": "Aidan Mayo 0–2 Benjamin Bonzi (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T07:22:05.324135+00:00"
   },
   "1133135": {
     "id": "1133135",
@@ -14002,8 +14007,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T07:22:05.410476+00:00",
+    "winner": "Lloyd Harris",
+    "score": "Dane Sweeny 0–2 Lloyd Harris (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T07:22:05.410534+00:00"
   },
   "1133122": {
     "id": "1133122",
@@ -14758,6 +14768,102 @@
     "recorded": "2027-01-02T06:20:31.509388+00:00",
     "tour": "WTA",
     "tournament": "WTA Auckland",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135644": {
+    "id": "1135644",
+    "home": "Tatjana Maria",
+    "away": "Katie Boulter",
+    "pick": "Katie Boulter",
+    "probability": 0.6972478753751692,
+    "odds": -148,
+    "marketFavorite": "Katie Boulter",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA - Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135673": {
+    "id": "1135673",
+    "home": "Ekaterina Alexandrova",
+    "away": "Sara Bejlek",
+    "pick": "Sara Bejlek",
+    "probability": 0.6143786256604025,
+    "odds": 166,
+    "marketFavorite": "Ekaterina Alexandrova",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA - Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135677": {
+    "id": "1135677",
+    "home": "Kamilla Rakhimova",
+    "away": "Daria Kasatkina",
+    "pick": "Daria Kasatkina",
+    "probability": 0.6052017740813009,
+    "odds": -107,
+    "marketFavorite": "Kamilla Rakhimova",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135682": {
+    "id": "1135682",
+    "home": "Emerson Jones",
+    "away": "Cristina Bucsa",
+    "pick": "Emerson Jones",
+    "probability": 0.5957422240277327,
+    "odds": -143,
+    "marketFavorite": "Emerson Jones",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA - Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135683": {
+    "id": "1135683",
+    "home": "Peyton Stearns",
+    "away": "Zeynep Sonmez",
+    "pick": "Peyton Stearns",
+    "probability": 0.514847307568581,
+    "odds": -110,
+    "marketFavorite": "Peyton Stearns",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA - Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1135684": {
+    "id": "1135684",
+    "home": "Ashlyn Krueger",
+    "away": "Kimberly Birrell",
+    "pick": "Kimberly Birrell",
+    "probability": 0.5628430950365158,
+    "odds": 173,
+    "marketFavorite": "Ashlyn Krueger",
+    "start": "2027-01-03T02:00:00Z",
+    "recorded": "2027-01-02T07:22:04.816381+00:00",
+    "tour": "WTA",
+    "tournament": "WTA - Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
