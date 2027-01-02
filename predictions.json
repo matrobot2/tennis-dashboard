@@ -14071,8 +14071,13 @@
     "tour": "WTA",
     "tournament": "WTA Auckland - Qualifying",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T05:03:07.929149+00:00",
+    "winner": "Lisa Pigato",
+    "score": "Lisa Pigato 2–0 Sara Sorribes Tormo (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T05:03:07.929203+00:00"
   },
   "1132386": {
     "id": "1132386",
