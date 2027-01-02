@@ -12783,7 +12783,7 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High",
-    "stats_checked_at": "2027-01-01T22:04:54.862378+00:00"
+    "stats_checked_at": "2027-01-02T04:19:36.679596+00:00"
   },
   "1127168": {
     "id": "1127168",
@@ -13864,7 +13864,8 @@
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T04:19:36.404619+00:00"
   },
   "1133136": {
     "id": "1133136",
@@ -13895,8 +13896,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T04:19:36.557085+00:00",
+    "winner": "Jacob Fearnley",
+    "score": "Jacob Fearnley 2–1 Alexandre Muller (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T04:19:36.557156+00:00"
   },
   "1132381": {
     "id": "1132381",
@@ -13932,8 +13938,13 @@
     "tour": "WTA",
     "tournament": "WTA Qual. Auckland",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T04:19:36.123078+00:00",
+    "winner": "Nadia Podoroska",
+    "score": "Robin Montgomery 1–2 Nadia Podoroska (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T04:19:36.123160+00:00"
   },
   "1132706": {
     "id": "1132706",
@@ -14542,5 +14553,53 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1132958": {
+    "id": "1132958",
+    "home": "Stephanie Judith Visscher",
+    "away": "Diana Marcinkevica",
+    "pick": "Stephanie Judith Visscher",
+    "probability": 0.7847934949659657,
+    "odds": -475,
+    "marketFavorite": "Stephanie Judith Visscher",
+    "start": "2027-01-02T08:00:00Z",
+    "recorded": "2027-01-02T04:19:35.108525+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Pro Tennis Series Women Netherlands",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1134440": {
+    "id": "1134440",
+    "home": "Tiago Pereira",
+    "away": "Kirill Kivattsev",
+    "pick": "Tiago Pereira",
+    "probability": 0.5339109913146215,
+    "odds": -350,
+    "marketFavorite": "Tiago Pereira",
+    "start": "2027-01-02T11:00:00Z",
+    "recorded": "2027-01-02T04:19:35.108525+00:00",
+    "tour": "ITF",
+    "tournament": "ITF M25 Marrakech",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
+  },
+  "1134884": {
+    "id": "1134884",
+    "home": "Kaya Moe",
+    "away": "Alian Zack",
+    "pick": "Alian Zack",
+    "probability": 0.5496864406444766,
+    "odds": 185,
+    "marketFavorite": "Kaya Moe",
+    "start": "2027-01-02T16:10:00Z",
+    "recorded": "2027-01-02T04:19:35.108525+00:00",
+    "tour": "UTR",
+    "tournament": "UTR Women Waco USA",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Low"
   }
 }
