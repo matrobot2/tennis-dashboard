@@ -13793,8 +13793,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T05:40:40.904574+00:00",
+    "winner": "Rebecca Sramkova",
+    "score": "Rebecca Sramkova 3–2 Lucia Bronzetti (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T05:40:40.904639+00:00"
   },
   "1133132": {
     "id": "1133132",
@@ -13880,8 +13885,13 @@
     "tour": "ATP",
     "tournament": "ATP Brisbane, Australia Men Singles Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T05:40:40.961062+00:00",
+    "winner": "Grigor Dimitrov",
+    "score": "Zachary Svajda 1–2 Grigor Dimitrov (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T05:40:40.961116+00:00"
   },
   "1133139": {
     "id": "1133139",
@@ -13960,7 +13970,8 @@
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
-    "confidence": "High"
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T05:40:41.218982+00:00"
   },
   "1133121": {
     "id": "1133121",
@@ -14606,5 +14617,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "Low"
+  },
+  "1135601": {
+    "id": "1135601",
+    "home": "Denis Shapovalov",
+    "away": "Daniil Medvedev",
+    "pick": "Daniil Medvedev",
+    "probability": 0.7548483971044562,
+    "odds": -338,
+    "marketFavorite": "Daniil Medvedev",
+    "start": "2027-01-03T01:00:00Z",
+    "recorded": "2027-01-02T05:40:39.882388+00:00",
+    "tour": "ATP",
+    "tournament": "ATP Brisbane",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "High"
   }
 }
