@@ -15597,5 +15597,21 @@
     "model": "elo-v3-shrunk-expanded-archive",
     "result": "Pending",
     "confidence": "High"
+  },
+  "1136075": {
+    "id": "1136075",
+    "home": "Shinji Hazawa",
+    "away": "Adrian Arcon",
+    "pick": "Shinji Hazawa",
+    "probability": 0.70724949828133,
+    "odds": -2700,
+    "marketFavorite": "Shinji Hazawa",
+    "start": "2027-01-03T00:40:00Z",
+    "recorded": "2027-01-02T12:16:00.078746+00:00",
+    "tour": "Challenger",
+    "tournament": "ATP Challenger Noumea, New Caledonia Men Singles Qualification",
+    "model": "elo-v3-shrunk-expanded-archive",
+    "result": "Pending",
+    "confidence": "Moderate"
   }
 }
