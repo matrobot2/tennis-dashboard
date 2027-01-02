@@ -13713,8 +13713,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T02:05:02.289772+00:00",
+    "winner": "Aliaksandra Sasnovich",
+    "score": "Aliaksandra Sasnovich 2–0 Lizette Cabrera (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T02:05:02.289850+00:00"
   },
   "1132375": {
     "id": "1132375",
@@ -13729,8 +13734,13 @@
     "tour": "WTA",
     "tournament": "WTA Qual. Auckland",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Loss",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T02:05:02.143232+00:00",
+    "winner": "Elizabeth Mandlik",
+    "score": "Elizabeth Mandlik 2–1 Veronika Erjavec (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T02:05:02.143292+00:00"
   },
   "1132376": {
     "id": "1132376",
@@ -13762,8 +13772,13 @@
     "tour": "WTA",
     "tournament": "WTA Brisbane Qualification",
     "model": "elo-v3-shrunk-expanded-archive",
-    "result": "Pending",
-    "confidence": "High"
+    "result": "Win",
+    "confidence": "High",
+    "stats_checked_at": "2027-01-02T02:05:02.455354+00:00",
+    "winner": "Noma Noha Akugue",
+    "score": "Olivia Gadecki 0–2 Noma Noha Akugue (sets)",
+    "source": "PropLine final sets_won",
+    "settled": "2027-01-02T02:05:02.455400+00:00"
   },
   "1132715": {
     "id": "1132715",
